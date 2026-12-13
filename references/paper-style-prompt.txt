@@ -1,0 +1,90 @@
+REUSABLE PROMPT: SCIENTIFIC WRITING AND PAGE STYLE
+
+Write a new scientific manuscript in the writing and visual style described below. The reference is a computational neuroscience manuscript that develops a cross-modal representation, reports controlled held-out prediction, and interprets the result conservatively. Reproduce its stylistic features and argumentative structure using original language and the supplied evidence. Do not recycle its topic-specific claims.
+
+INPUTS TO SUPPLY
+Topic and central scientific question: [insert]
+Study design and independent sampling units: [insert]
+Data provenance, sample sizes, exclusions and matching rules: [insert]
+Mathematical representation and notation: [insert]
+Primary comparison, validation split and confound controls: [insert]
+Verified results, uncertainty and sensitivity checks: [insert]
+Figure content and panel mappings: [insert]
+Interpretive limits: [insert]
+Verified references, if needed: [insert]
+Desired length: [insert; for this demonstration, exactly four PDF pages]
+
+WRITING VOICE
+Use formal, explanatory scientific English with a measured, mechanism-oriented tone. The reader is scientifically trained but should not have to infer the role of a representation, transformation or control. Prefer concrete scientific objects: frequency-by-depth surfaces, regional templates, measured variables, model outputs and sampling units. Use active first-person plural for methodological actions and comparisons; use declarative sentences for observations and definitions. Keep adjective density low. Avoid promotional claims of novelty or importance unless the evidence supports them.
+
+Build coherent paragraphs around one claim. A characteristic paragraph moves from a scientific or measurement problem to its operational resolution, then states what that resolution enables. Another characteristic paragraph states a result, identifies its figure or quantitative support, and explains its restricted meaning. Mix shorter interpretive sentences with longer, carefully qualified explanatory sentences. Define an acronym at its first appearance and reuse it consistently. Repeat the central scientific object when necessary for precision, while avoiding repetitive restatements of the same conclusion.
+
+Use transitions that explain logical dependence: after defining the target, explain how predictors are constructed; after constructing the representation, explain why validation must respect the sampling unit; after giving the numerical result, explain the most plausible interpretation and remaining alternative. Suitable transition patterns include “A second challenge is…”, “Having defined…”, “We next tested…”, “This representation preserves…”, “These results support…”, and “Several limitations remain…”. Vary them naturally. Do not insert them as a formula in every paragraph.
+
+CLAIMS AND EVIDENCE
+Distinguish the observed data, the fitted mathematical representation, the predictive association and the proposed biological mechanism. State exactly how modalities or samples are matched. Specify the independent experimental unit separately from the number of rows in a model. Report the principal model and comparator together, with the metric, its difference, and uncertainty or valid null results when available. Explain which confounds the baseline captures and which the additional predictors might address. Treat a pooled gain separately from consistency across held-out groups. Interpret negative or heterogeneous findings directly.
+
+Do not invent empirical samples, numerical results, citations, uncertainty intervals or significance tests. If making an illustrative example, label the entire study as synthetic. Prefer a small reproducible computation and report its actual outputs. If no valid uncertainty or null analysis was performed, say so rather than supplying a decorative p-value. A simulation supports statements about the stipulated model, not about real organisms.
+
+TITLE AND ABSTRACT
+Use a concrete relational title that names the explanatory object, the physiological or mathematical outcome, and the study domain. Prefer a restrained verb such as “predicts”, “relates to”, “defines” or “links”. Avoid a subtitle and rhetorical questions.
+
+Write one unstructured abstract of approximately 220–280 words. Open with the scientific relationship and unresolved gap. State “Here we…” or a similar direct formulation to introduce the framework. Explain the representation and alignment or normalization step in compact prose. Give the sample size and primary held-out comparison with explicit numbers. Add one mechanistic interpretation and close with a scoped synthesis. Do not describe a secondary result as the primary analysis. Follow with a compact semicolon-separated Keywords line.
+
+ARGUMENT AND SECTION STRUCTURE
+Use numbered main sections in the order justified by the venue instructions, comparable papers and the contribution. Follow manuscript-and-release.md. Write connected scientific prose.
+
+The Introduction should narrow from a broad biological or mathematical organization to the unresolved relationship. Explain why the existing measurement summary is insufficient. Define the correct scientific object and motivate its representation. Then identify the alignment or comparability problem and the shared-structure confound. Close with a concise account of the study's sequence of analyses. Compress this arc proportionally for a short paper.
+
+Order Results by dependency: establish the quantitative representation; construct the comparable predictor space; test prediction beyond a meaningful baseline; examine group heterogeneity; interpret the supported structure. Start each subsection with its purpose. Describe what figures establish, rather than mechanically narrating every mark. Place equations in independent displayed lines with right-aligned sequential equation numbers. Define every symbol immediately afterward and explain why the equation is useful.
+
+Open Discussion with the principal result and its scope. Develop its scientific interpretation, distinguish it from generic geometry or a modeling artifact, and state what the analysis leaves unidentified. Include a concrete limitations paragraph covering design, independent samples, model assumptions, parameter identifiability and generalization. End with a brief restrained synthesis tied to the original question.
+
+Methods should make the numerical experiment or empirical analysis reproducible. State cohort or simulation construction, units, preprocessing, transformation, model fitting, validation splits, scoring, controls and exclusions. Separate prediction evaluation from mechanistic interpretation. End with a concise data/code availability statement appropriate to the actual deliverable.
+
+FIGURES AND CAPTIONS
+Use wide multi-panel figures integrated at the top of relevant pages. The reference combines explanatory schematics with quantitative surfaces, component profiles, comparator plots and sampling diagnostics. Use lowercase panel letters and refer to them consistently. Use concise sans-serif plot labels, restrained axes, light grids where useful, white backgrounds and clear legends. A plausible palette combines warm orange/pink accents, cooler blue/green accents and a neutral grey comparator; use a sequential map for power surfaces. Keep quantities and units readable at final print size.
+
+Each caption begins “Figure N:” followed by a bold declarative summary. Continue in small sans-serif text. Explain panels in order, define the coordinate convention or normalization, and state the relevant numerical finding. Explain interpretive limits when the figure could be misread. Captions should be sufficiently self-contained to recover what is plotted without reading the surrounding paragraph.
+
+PAGE DESIGN SPECIFICATION
+Create a US Letter PDF, 612 × 792 pt. Use approximately 49 pt left and right margins; the main content width is approximately 514 pt. Set the main body in two columns, each approximately 247 pt wide, with approximately 20 pt between them. Use Latin Modern Roman body text at 10 pt with approximately 12 pt line spacing, justified alignment, paragraph indentation after the first paragraph of a section and no large paragraph gaps. Use automatic hyphenation.
+
+On page one, place the title across the full width in bold Latin Modern Sans at approximately 20 pt with 23–24 pt leading, normally over two lines. Set the author line in approximately 12 pt sans-serif and affiliation/contact notes at 8 pt. Use supplied names only. For a synthetic example, use an explicit demonstration label rather than invented institutions or collaborators.
+
+Place the abstract and Keywords across the full width inside a very pale grey panel, with approximately 7–8 pt internal padding. Use an 8 pt bold sans-serif Abstract label and an approximately 8 pt roman abstract with 9.5–10 pt leading. Add a thin grey rule below the abstract block. Begin the two-column Introduction below it with clear but restrained vertical separation.
+
+Use bold sans-serif main section headings at approximately 10 pt, subsections at approximately 9 pt, and full-width sans-serif captions at approximately 8 pt. Keep figures and captions separate from the two-column body. Centre plain Arabic page numbers near the bottom of each page. Retain a predominantly black-on-white manuscript appearance. If verified references are included, use numeric superscripts and the exact reference-paper pink for clickable citations. Do not add citation numbers without a reference list.
+
+EXACT COLOUR AND LINK RULES
+The reference PDF's selectable-text colours were measured directly. Use #CD005C (RGB 205, 0, 92), a deep vivid pink, for internal cross-reference numbers, numeric superscript citations, external URLs, email addresses and author-affiliation superscripts. This is not generic LaTeX magenta (#FF00FF). Keep ordinary body text and section headings black (#000000), the title near-black (#1E1E23), and affiliation/metadata text muted grey (#505058). Use #F7F7F8 for the abstract panel and #D2D2D8 for its thin lower rule. Avoid broad coloured headings or coloured body paragraphs.
+
+All coloured cross-references must be functional PDF links to their actual targets. Link only the figure/panel number or section number where appropriate; leave surrounding prose black. Display links as coloured text without coloured bounding rectangles or underlines. In LaTeX use:
+\definecolor{paperlink}{HTML}{CD005C}
+\usepackage[colorlinks=true,linkcolor=paperlink,citecolor=paperlink,urlcolor=paperlink,filecolor=paperlink,pdfborder={0 0 0}]{hyperref}
+
+Use actual labels with \ref, \eqref or \hyperref rather than manually colouring dead references. Set citecolor explicitly, so bibliography links do not inherit another default colour. Author-affiliation superscripts may use the same pink even when they are not hyperlinks. Include green ORCID icons only for supplied, verified identifiers; do not invent researcher identities to mimic the decoration. Preserve the reference's restrained accent scheme throughout.
+
+The attached manuscript.tex is the executable layout companion for this prompt. A writing prompt specifies style but does not guarantee exact pagination or font metrics; use the template when producing the PDF. For other lengths, allow natural page flow while retaining the same typography and hierarchy.
+
+QUALITY CHECK
+Before delivery, verify all numerical statements against the supplied evidence or computed outputs. Render every page and inspect title wrapping, columns, equations, captions, figure labels, clipping, page count and footer placement. Adjust content and layout together; avoid shrinking the body font to force the requested length. Deliver the requested PDF, editable source and the final prompt. Describe the match as a reproduction of the reference's salient writing and layout features, not as pixel-identical reconstruction.
+
+DEMONSTRATION INPUTS USED HERE
+Topic: geometry and frequency-resolved filtering in passive synthetic dendritic trees.
+Design: 12 morphology families, 12 trees per family, 63 nodes per tree, six generations, 36 dimensionless angular frequencies.
+Representation: graph conductance-capacitance transfer matrix with independent unit white-current drive.
+Validation: leave one entire morphology family out, fixed ridge penalty, training-only feature standardization.
+Baseline: generation indicators and a cubic in log frequency.
+Additional predictors: six generation-level geometry summaries and their first/second-order log-frequency interactions.
+Verified pooled results: baseline R² = 0.936059; geometry R² = 0.965464; ΔR² = 0.029406. Baseline RMSE = 0.296575; geometry RMSE = 0.217961. Seven of twelve family-specific R² values improve.
+Limitations: synthetic construction; shared passive dynamics; balanced topology; dependent frequency/generation rows; no empirical validation, inferential p-values or biological resonance claims.
+
+
+VISUAL ABSTRACT OVERRIDE FOR NEW RUNS: Figure 1 is a separate scientific figure.
+The additional visual abstract is unnumbered/captionless inside the abstract box.
+Generate it only after certified complete first-draft approval. Initial draft
+compilation excludes it; final layout includes independently reviewed SVG. The
+style demo does not require an abstract-box Figure 1/caption. All three final
+whole-paper cycles review the integrated abstract. Apply the figure-production
+font defaults at final size; simplify content instead of shrinking labels.

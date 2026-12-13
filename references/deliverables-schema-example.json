@@ -1,0 +1,49 @@
+{
+  "manuscript_tex": "output/manuscript.tex",
+  "manuscript_pdf": "output/manuscript.pdf",
+  "supplement_tex": "output/supplement.tex",
+  "supplement_pdf": "output/supplement.pdf",
+  "references_bib": "output/references.bib",
+  "literature_ledger": "output/literature_ledger.json",
+  "reproducibility_record": "output/reproduction_validation.json",
+  "reproducibility_code": [
+    "output/code/reproduce.py"
+  ],
+  "main_figures": [
+    {
+      "pdf": "output/figures/F1.pdf",
+      "svg": "output/figures/F1.svg",
+      "png": "output/figures/F1.png",
+      "source": "output/figures/F1_source.py",
+      "caption": "output/captions/F1.txt"
+    },
+    {
+      "pdf": "output/figures/F2.pdf",
+      "svg": "output/figures/F2.svg",
+      "png": "output/figures/F2.png",
+      "source": "output/figures/F2_source.py",
+      "caption": "output/captions/F2.txt"
+    },
+    {
+      "pdf": "output/figures/F3.pdf",
+      "svg": "output/figures/F3.svg",
+      "png": "output/figures/F3.png",
+      "source": "output/figures/F3_source.py",
+      "caption": "output/captions/F3.txt"
+    }
+  ],
+  "supplementary_figures": [],
+  "visual_abstract": {
+    "svg": "output/visual_abstract/final.svg",
+    "pdf": "output/visual_abstract/final.pdf",
+    "png": "output/visual_abstract/final.png",
+    "source": "output/visual_abstract/regenerate.py",
+    "width_in": 6.8,
+    "height_in": 2.2,
+    "draft_hash": "REPLACE_WITH_CERTIFIED_DRAFT_HASH",
+    "packet_hash": "REPLACE_WITH_CURRENT_PACKET_HASH",
+    "layout_report": "output/final/visual_abstract_layout.json",
+    "raster_components": []
+  },
+  "_example_only": "Paths are illustrative. Use the selected current V3 inventory; figure/reference counts are not quotas."
+}

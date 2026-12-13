@@ -1,0 +1,46 @@
+{
+  "execution": "NOT_RUN_SOURCE_INSPECTION_ONLY",
+  "scenarios": [
+    {
+      "case": "Generation before approved complete draft",
+      "expect": "Reject packet/reservation until exact draft certified"
+    },
+    {
+      "case": "Changed candidate after approval",
+      "expect": "Archive prior stage reviews and require three current-hash passes"
+    },
+    {
+      "case": "Metadata-only example analysis",
+      "expect": "Require actual asset/hash/inspection evidence; unreadable content stays uncertain"
+    },
+    {
+      "case": "Second generation batch",
+      "expect": "Require changed recorded writer brief; no more than eight lifetime reservations"
+    },
+    {
+      "case": "Crash or reconstruction failure",
+      "expect": "Reuse outstanding reservation; do not replenish budgets"
+    },
+    {
+      "case": "Unsupported quantitative imagery",
+      "expect": "Reject invented maps/plots/results; require authentic sources"
+    },
+    {
+      "case": "Screenshot-only or active SVG",
+      "expect": "Reject; require native text/vectors and safe embedded authenticated raster only"
+    },
+    {
+      "case": "Final placement and exports",
+      "expect": "Separate captionless unnumbered SVG abstract in box; six main/five supplement figures; current derivative/layout evidence"
+    },
+    {
+      "case": "Existing legacy run",
+      "expect": "Preserve stored graph/PPTX/caption checks; no migration"
+    },
+    {
+      "case": "Incomplete corpus or missing redraw",
+      "expect": "Report specific prerequisite; never silently fetch/install or claim completion"
+    }
+  ],
+  "_v3_adapter_note": "Retained schema/example source. Populate actual selected V3 inventory and adaptive risk reviews; old fixed figures/review counts are historical. No example is a successful native receipt."
+}

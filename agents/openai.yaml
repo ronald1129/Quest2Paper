@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Paper Pipeline V3"
+  short_description: "Codex-only research workflow with adaptive scientific review"
+  default_prompt: "Use research-paper-pipeline-v3 to investigate the supplied direction with applicable science, independent evidence and an honest manuscript or report; remain in this chat and honor future budgets."

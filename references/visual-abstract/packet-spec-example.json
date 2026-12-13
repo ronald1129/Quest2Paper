@@ -1,0 +1,39 @@
+{
+  "abstract": "Replace with approved abstract",
+  "research_question": "Replace with approved question",
+  "methods": "Approved methods and evidence locations",
+  "mathematical_framework": "Approved definitions/domain/assumptions",
+  "scope": "Supported scope",
+  "supported_findings": [],
+  "limitations": [],
+  "claim_evidence": [
+    {
+      "claim_id": "C1",
+      "evidence_location": "Approved manuscript section and verified figure/output",
+      "support_type": "mathematical"
+    }
+  ],
+  "terminology": {},
+  "exact_labels": [],
+  "equations": [],
+  "semantic_colors": {},
+  "line_styles": {},
+  "typography": {
+    "font_family": "Arial",
+    "fallbacks": [
+      "Liberation Sans",
+      "DejaVu Sans"
+    ],
+    "label_pt": 8.2,
+    "heading_pt": 8.7,
+    "legend_pt": 7,
+    "tick_pt": 7.2,
+    "panel_letter_pt": 10
+  },
+  "width_in": 6.8,
+  "height_in": 2.2,
+  "reference_pack_dir": "additional_material/visual_abstract_examples",
+  "redraw_skill_dir": "~/.codex/skills/scientific-svg-redraw",
+  "figure_design_skill_dir": "~/.codex/skills/ai-figure-design",
+  "_v3_adapter_note": "Retained schema/example source. Populate actual selected V3 inventory and adaptive risk reviews; old fixed figures/review counts are historical. No example is a successful native receipt."
+}

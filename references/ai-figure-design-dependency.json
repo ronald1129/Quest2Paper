@@ -1,0 +1,138 @@
+{
+  "name": "ai-figure-design",
+  "source": "Reviewed current local snapshot, 2026-10-25; JSON-first reference retrieval and semantic palette guidance retained",
+  "files": [
+    {
+      "path": "agents/afd_certifier.toml",
+      "sha256": "903a38a73af9081696eb65ee2eefafc03bd97fd26fc3393625a30df609aeed7f"
+    },
+    {
+      "path": "agents/afd_coordinator.toml",
+      "sha256": "043a0c5b5394040c350a8de70535bb2eb3b49d5ed702953fa6decaecc37e89dc"
+    },
+    {
+      "path": "agents/afd_generator.toml",
+      "sha256": "d75ec70b4ad76ff48d6067d8ef464cea1489463bae21df8308b24ad9fc042f71"
+    },
+    {
+      "path": "agents/afd_planner.toml",
+      "sha256": "b342bb9dc7442b5e22459432e58ad55a9ca7772eee74abb3b339247cd6dd6a90"
+    },
+    {
+      "path": "agents/afd_reference.toml",
+      "sha256": "17f06dcb51ddf3f2e224cb55b526f5198445dc8515c315c94c5fdbe67a2dab5d"
+    },
+    {
+      "path": "agents/afd_review_clarity.toml",
+      "sha256": "b6c76563c563f14e11dfd23aa09dec8f08b158eb0429c4320d41335e900d53f8"
+    },
+    {
+      "path": "agents/afd_review_science.toml",
+      "sha256": "955b42a8060546425d441b5617751be262f77485ce34f1bd83931be3c4cd8e05"
+    },
+    {
+      "path": "agents/afd_review_visual.toml",
+      "sha256": "cb357a4656c15c6907c4982fa90ba9232e99cd33727bc64d4de7ab69a1476d2c"
+    },
+    {
+      "path": "agents/afd_scientific.toml",
+      "sha256": "f66208a78cff1cfefdca6c0ae465e69cdebce841403beed3ed636ecf2689c425"
+    },
+    {
+      "path": "agents/afd_stylist.toml",
+      "sha256": "5f0e767be0d46e19cd9ab9eadba810363c2ac90263abdc7a033a66e71f97746a"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "c02bd6a62f4b111d36796dc9437b76e7876effee5f106288faaa4efff98f557f"
+    },
+    {
+      "path": "BUILD_VERIFICATION.md",
+      "sha256": "f44e4376ccdaf158d4f168154f78de8af95d89e0bc01e8d221fb766cc839be84"
+    },
+    {
+      "path": "provenance.json",
+      "sha256": "c964b478209c9a33a4f995b570ce077e4678ad5df81c6bd82dcc8d748d44fd6d"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a871ec36e7e6b21190e5a088abd5cb6b3792fb98c38bdd0d4e1262894b963dec"
+    },
+    {
+      "path": "references/artifacts.md",
+      "sha256": "b0c536238485fed34b3b8fbdd800b347d55560cb9d90af26f10a007c04f4fc49"
+    },
+    {
+      "path": "references/local-reference-retrieval.md",
+      "sha256": "4c0594efcb4afab06fb95e88a738de37a1498a34e9c69b72fa5b25d16d0bcd49"
+    },
+    {
+      "path": "references/prompt-construction.md",
+      "sha256": "9d21d01dfd3d3d0beeef81ad35335f64924c94993f9015c7299bd243d9fea594"
+    },
+    {
+      "path": "references/redraw-handoff.md",
+      "sha256": "7381beee5599ef0c9014885667f613ce51fa9fb82e51c2394eaa0b4dda771aac"
+    },
+    {
+      "path": "references/review-rubric.md",
+      "sha256": "1859ddcaade3e8d698c1b26abc48afe919030eeaf8ef83c446801e5517020828"
+    },
+    {
+      "path": "references/style.md",
+      "sha256": "f714ffa8c2b925c6cc5f73ff22cc3b7a45784be0dc465bd87cac606922fc8cd9"
+    },
+    {
+      "path": "references/workflow.md",
+      "sha256": "c3d08cbd39ca90a7d517b2e437b818c3d71e8093d6f3dc58e469fc10239beb9d"
+    },
+    {
+      "path": "schemas/design-brief.schema.json",
+      "sha256": "acfdb089a559dc3402e4e45ee5e2678dddf9f984bfe6d07089eba74f5265984c"
+    },
+    {
+      "path": "schemas/generation-record.schema.json",
+      "sha256": "8e8c40f4a4ce2d34a90c3c5fe1ca00dd643a259809aa0dc0178337e72990b9ec"
+    },
+    {
+      "path": "schemas/reference-manifest.schema.json",
+      "sha256": "59aaa1ae942a5eed7af257a479b95d6377f9db6d7f8436dd8c596962d61050aa"
+    },
+    {
+      "path": "schemas/review-report.schema.json",
+      "sha256": "57ecc310f4506a07274161b89a3951c4092fec6d23ab0b4879f7a6569e91deb2"
+    },
+    {
+      "path": "schemas/scientific-packet.schema.json",
+      "sha256": "a5624b974338d22a65c37e2d84db06c799e552b9a74e121a356103e07e368584"
+    },
+    {
+      "path": "scripts/check_json.py",
+      "sha256": "38bb940962dfaf6cab885a6be3d339c4bc949be61f13c9baf529525628bdfd89"
+    },
+    {
+      "path": "scripts/figure_state.py",
+      "sha256": "3f8e4781436f42e2d5826cdffba631166a7f8e723e273793625a73db139e4c1a"
+    },
+    {
+      "path": "scripts/search_references.py",
+      "sha256": "6f9cc4e43930db511d33c42898ec3985420f3eb41e9e14dcdf827e4db3050ff6"
+    },
+    {
+      "path": "scripts/validate_exports.py",
+      "sha256": "fa5faa9a1e8fa68860f6f88c638c17df9754be0802966bee6d1c4cc295a7a294"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "3e1a16f1dacc2bfc091ea022f7fda5373c3923ccf9936b727d9f7e167902e2aa"
+    },
+    {
+      "path": "tests/test_components.py",
+      "sha256": "24b6d43ca8ad44af2ffa55d9f83ac2525770f9da0de39e4d003808fc04fc7629"
+    },
+    {
+      "path": "validation.json",
+      "sha256": "4343aa7b69de31b7a92f651c854cd83562082a028753b58bad959c1776249445"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "commit": "ae2a9e8b582deada4206fab254810be1070bad1d",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "archive_sha256": "97e741aefb1cb756eebca59e158cdfcfa7152f80d998e8177cf1648b2a690b27",
+      "commit_sha256": "97e741aefb1cb756eebca59e158cdfcfa7152f80d998e8177cf1648b2a690b27",
+      "matches": true
+    },
+    {
+      "path": "README.md",
+      "archive_sha256": "e2b638df7996652052e795bfe588625228f93ac9d07f106411684fd7be6a4e1d",
+      "commit_sha256": "e2b638df7996652052e795bfe588625228f93ac9d07f106411684fd7be6a4e1d",
+      "matches": true
+    },
+    {
+      "path": "references/redraw_guidelines.md",
+      "archive_sha256": "30d9635bacfc463cc7336b595ba031b65d50cc054d94644b0b797a65a1548908",
+      "commit_sha256": "30d9635bacfc463cc7336b595ba031b65d50cc054d94644b0b797a65a1548908",
+      "matches": true
+    },
+    {
+      "path": "scripts/svg_primitives.py",
+      "archive_sha256": "29246770bab80f9ee956cfacd655f7509047832fb55172b8b93cb211d2c3ff3a",
+      "commit_sha256": "29246770bab80f9ee956cfacd655f7509047832fb55172b8b93cb211d2c3ff3a",
+      "matches": true
+    },
+    {
+      "path": "scripts/ai_svg_check.py",
+      "archive_sha256": "33e01bfdd3ae2f06091c7b4f81bdf663acf269173c256a86f30cb7bb73e791f6",
+      "commit_sha256": "33e01bfdd3ae2f06091c7b4f81bdf663acf269173c256a86f30cb7bb73e791f6",
+      "matches": true
+    },
+    {
+      "path": "agents/openai.yaml",
+      "archive_sha256": "1c5b62e963cbf3874c8e546000ea5c4fc67d48e1e8ebfe09990f234eef3d07dd",
+      "commit_sha256": "1c5b62e963cbf3874c8e546000ea5c4fc67d48e1e8ebfe09990f234eef3d07dd",
+      "matches": true
+    },
+    {
+      "path": ".gitignore",
+      "archive_sha256": "d6439973d8a506f44142877efa1b34b8f7d904803a04bf61a03ab338883a8e2c",
+      "commit_sha256": "d6439973d8a506f44142877efa1b34b8f7d904803a04bf61a03ab338883a8e2c",
+      "matches": true
+    },
+    {
+      "path": "examples/example.png",
+      "archive_sha256": "a113eda8c1ddb0afc889b06b477d9047761fb0b4d491aa8ccbc6eef74f4a6469",
+      "commit_sha256": "a113eda8c1ddb0afc889b06b477d9047761fb0b4d491aa8ccbc6eef74f4a6469",
+      "matches": true
+    },
+    {
+      "path": "examples/example.svg",
+      "archive_sha256": "9b675ce276702bee586b41589849523a408f1688851020778e2845cdd8daa140",
+      "commit_sha256": "9b675ce276702bee586b41589849523a408f1688851020778e2845cdd8daa140",
+      "matches": true
+    }
+  ],
+  "all_files_match": true
+}

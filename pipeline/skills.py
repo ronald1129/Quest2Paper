@@ -1,0 +1,52 @@
+"""Select a small task-specific skill packet and record its provenance."""
+from __future__ import annotations
+import hashlib
+from pathlib import Path
+from .core import PipelineError
+
+ROOT = Path(__file__).resolve().parents[1]
+TASK_SKILLS = {
+    "literature": ["vendor/skills/k-dense/skills/literature-review/SKILL.md", "vendor/skills/nature/skills/nature-academic-search/SKILL.md"],
+    "methodology": ["vendor/skills/k-dense/skills/experimental-design/SKILL.md"],
+    "mathematics": ["vendor/skills/k-dense/skills/sympy/SKILL.md"],
+    "analysis_reproducibility": ["vendor/skills/k-dense/skills/statistical-analysis/SKILL.md"],
+    "figures": ["vendor/skills/nature/skills/nature-figure/SKILL.md"],
+    "manuscript_text": ["vendor/skills/nature/skills/nature-writing/SKILL.md"],
+    "supplement": ["vendor/skills/k-dense/skills/scientific-writing/SKILL.md"],
+    "citations": ["vendor/skills/nature/skills/nature-citation/SKILL.md"],
+    "visual_abstract_concept": ["vendor/skills/ai-figure-design/SKILL.md"],
+    "visual_abstract": [str(Path.home()/".codex/skills/scientific-svg-redraw/SKILL.md")],
+    "final_humanization": [str(Path.home()/".codex/skills/humanize-scientific-writing/SKILL.md")],
+}
+
+
+def select(task, paths=None, profile=None, generator="imagegen"):
+    key = "figures" if task.startswith("figure_") else task
+    selected = list(paths or TASK_SKILLS.get(key, []))
+    if key == "visual_abstract_concept" and paths is None and generator == "imagegen":
+        selected = [str(Path.home()/".codex/skills/.system/imagegen/SKILL.md")]
+    result = []
+    for value in dict.fromkeys(selected):
+        path = Path(value).expanduser()
+        if paths is None and value.startswith("vendor/skills/"):
+            from .companions import locate
+            path = locate(path.parts[2], path.parent.name)
+        if not path.is_absolute(): path = ROOT/path
+        path = path.resolve()
+        if not path.is_file(): raise PipelineError("Selected skill unavailable: "+str(path))
+        content = path.read_bytes()
+        digest = hashlib.sha256(content).hexdigest()
+        result.append({"name": path.parent.name, "path": str(path), "sha256": digest,
+                       "version": "content-sha256:"+digest, "artifact": None})
+    return result
+
+
+def record(pipe, task, paths=None, artifacts=None):
+    selected = select(task, paths, profile=pipe.load().get("execution_profile"), generator=pipe.load().get("visual_generator", "ai-figure-design"))
+    from .isolation import contained, sha
+    with pipe._lock():
+        m=pipe.load()
+        sources=[{"path": str(p), "sha256": sha(contained(Path(m["project_dir"]),p,exists=True))} for p in (artifacts or [])]
+        m.setdefault("skill_use", []).append({"task": task, "skills": selected, "artifacts": sources})
+        pipe._save(m,"skills_selected",m["skill_use"][-1])
+    return selected

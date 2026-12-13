@@ -1,0 +1,54 @@
+# Configuration for a NEW run; fill in actual direction and inputs.
+title: "Research project title"
+research_direction: "State the bounded scientific direction and why it matters"
+research_question: "State the initial question"
+hypothesis: "State a provisional explanation or conjecture"
+study_type: theoretical-computational # theoretical, empirical, hybrid also supported
+target_journal: null # may remain pending during research
+article_type: "Original Research Article"
+authors: [] # named researchers attest before external submission
+data: [] # project-relative files with provenance and independent sampling unit
+additional_material: [] # theory notes/code/papers can suffice for theoretical work
+rights:
+  data_use_authorized: false # explicit supplied-material authorization when applicable
+declarations:
+  funding: null
+  competing_interests: null
+  ethics: null
+instructions:
+  share_word: false # opt in to three editable single-column Word files and matching PDF previews
+  literature_target: 60 # revisable relevance target; never pad citations
+  core_papers_to_examine: 10 # justified depth target
+  manuscript_pages_target: 15 # science and verified venue override
+  main_figures: 6 # mandatory submission production inventory
+  supplementary_figures: 5
+  visual_abstract:
+    enabled: true
+    numbered: false
+    caption: false
+    placement: abstract_box
+    generator: imagegen
+    # Supply design corpus and editable-redraw skill at the visual stage.
+    # reference_pack_dir: additional_material/visual_abstract_examples
+    # redraw_skill_dir: "~/.codex/skills/scientific-svg-redraw"
+execution:
+  mode: foreground
+  sandbox: workspace-write
+  restart_required: false
+  max_parallel_stages: 3
+  unattended_authorized: false
+research_budget: # null means no imposed limit; usage is still recorded
+  wall_seconds: null
+  calls: null
+  stage_calls: null
+  issue_attempts: null
+  branches: null
+  visual_generation_attempts: null
+  visual_reconstruction_attempts: null # per approved AI reference
+  tokens: null # host usage only, not Codex quota percentages
+  unknown_usage_policy: calls_and_wall # block if full token counts required
+  warning_fraction: 0.8
+
+# Provider routing: this installation supports Codex only.
+execution_profile:
+  mode: native_codex

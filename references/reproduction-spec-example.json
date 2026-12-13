@@ -1,0 +1,33 @@
+{
+  "schema_version": 3,
+  "_example_only": "Replace every path/hash/expectation with independently reviewed real project values; this file is not executable evidence.",
+  "command": [
+    "python",
+    "code/reproduce.py"
+  ],
+  "inputs": [
+    {
+      "path": "data/study_data.csv",
+      "sha256": "REPLACE_WITH_ACTUAL_INPUT_SHA256"
+    }
+  ],
+  "code": [
+    {
+      "path": "code/reproduce.py",
+      "sha256": "REPLACE_WITH_ACTUAL_CODE_SHA256"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "output/verified_results.json",
+      "expectations": [
+        {
+          "path": "metric",
+          "expected": 0.0,
+          "atol": 1e-08,
+          "rtol": 1e-06
+        }
+      ]
+    }
+  ]
+}

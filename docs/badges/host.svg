@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="23" viewBox="0 0 96 23" role="img" aria-label="Host Codex">
+<title>Host Codex</title>
+<rect width="96" height="23" rx="5" fill="#29344c"/>
+<path fill="#58469c" d="M43 0H91q5 0 5 5v13q0 5-5 5H43Z"/>
+<g font-family="Verdana,Arial,sans-serif" font-size="12" fill="white" text-anchor="middle">
+<text x="21.5" y="16">Host</text><text x="69.5" y="16" font-weight="bold">Codex</text></g></svg>

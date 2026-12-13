@@ -1,0 +1,11 @@
+> Native-only edition (2026-10-28): historical external-provider passages in this reference are inactive. Every task uses native Codex; all scientific, review and production requirements still apply. See [native-only operation](native-only.md).
+
+# V3 editable reconstruction adapter
+
+For the explicit frozen DeepSeek hybrid profile, [deepseek-hybrid.md](deepseek-hybrid.md) reserves this complete workflow and its independent reviews to Codex using the exact standalone installed ai-figure-design/scientific-svg-redraw sources. Their actual path/hash and invocations are required. Pipeline evidence, accounting and completion gates still apply; native-default routing below is unchanged.
+
+For native-default runs, pipeline rules override standalone convenience instructions. Hybrid runs execute the exact standalone installed scientific-svg-redraw workflow and required Codex review, preserving its methodology and registering actual evidence with the same pipeline completion gates. Use actual scientific-svg-redraw source/path/hash and keep generation scripts, SVG text, supported labels and semantic palette. Save project-locally. No fabricated quantitative evidence, bitmap-only SVG, deletion of scripts or blind raster trace. Genuine quantitative panels retain source-code/data provenance.
+
+Use Arial/Liberation Sans/DejaVu Sans and final-size figure typography, verified venue dimensions, editable SVG master/vector PDF/â‰¥300 dpiPNG. Pure-vector renderer capability is not evidence that mixed raster/export paths are qualified; validate permitted authenticated raster components separately. Compatibility checker is not security/scientific proof.
+
+Inspect original and current derivatives at final size and record exact hashes/observations. Assigned V3 independent review covers scientific fidelity plus editability/visual quality, without automatic three-review restart or separate fourth certifier. Three final whole-package reviewers inspect current integrated output. Charged generation/reconstruction and run/issue budgets persist. The mandatory contract-1 graphical abstract is captionless/unnumbered inside the abstract box after approved draft and independently accepted final_humanization. New runs impose no implicit reconstruction caps; explicit user and legacy limits remain binding. Live integration remains unverified until tested.

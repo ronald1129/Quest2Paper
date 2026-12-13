@@ -1,0 +1,41 @@
+# Credits and dependency map
+
+Research Paper Pipeline V3 coordinates research decisions, freezes evidence for review, tracks revisions and checks reproduction. Its specialists draw on the work below. A listed capability does not establish that a particular study used it. Cite the methods, software versions, data and skills actually used in your own work.
+
+## Public companion repositories
+
+Setup asks before fetching each repository. It fetches a shallow Git snapshot at the specified commit and retains selected directories, available root notices and a source record outside this repository. Review their terms and instructions before use.
+
+| Source and pinned revision | Skill | Contribution |
+|---|---|---|
+| [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills/tree/49c6e97775eaa18ba791bebe23162a70ae601c18) | `literature-review` | Structures literature searches, screening and synthesis |
+| K-Dense | `experimental-design` | Helps define controls, sampling units and failure criteria |
+| K-Dense | `sympy` | Supports symbolic derivation and consistency checks |
+| K-Dense | `statistical-analysis` | Guides analysis choice, assumptions and uncertainty |
+| K-Dense | `scientific-writing` | Guides supplementary methods and reporting |
+| [Nature Skills by Yuan1z0825](https://github.com/Yuan1z0825/nature-skills/tree/fac88c419fa0ad642014609e3084f52629cfee52) | `nature-academic-search` | Adds discipline-specific search guidance |
+| Nature Skills | `nature-citation` | Connects manuscript claims with supporting sources |
+| Nature Skills | `nature-figure` | Guides the layout and presentation of evidence |
+| Nature Skills | `nature-writing` | Guides argument structure and scientific prose |
+| [Scientific SVG Redraw by ShiweiWu-545](https://github.com/ShiweiWu-545/Scientific-Svg-Redraw/tree/ae2a9e8b582deada4206fab254810be1070bad1d) | `scientific-svg-redraw` | Reconstructs reviewed artwork with editable text, paths and shapes |
+
+K-Dense provides [citation instructions](https://github.com/K-Dense-AI/scientific-agent-skills/blob/49c6e97775eaa18ba791bebe23162a70ae601c18/CITATION.cff) and an MIT license. The original development copy used an adaptation credited to [Mubuky/nature-skills](https://github.com/Mubuky/nature-skills) in its documentation. Its recorded derivative revision could not be verified publicly. This edition selects the documented upstream Apache-2.0 snapshot instead. Guidance may differ. Nature Skills is a community project. No journal affiliation or endorsement is implied.
+
+## Host and separate skills
+
+| Component | Role and availability |
+|---|---|
+| [OpenAI Codex](https://github.com/openai/codex) | Hosts the coordinator and specialist agents. The 13 role definitions in this repository specify their work and review responsibilities. |
+| Native `imagegen` | Produces the graphical abstract after manuscript approval. Requires host access. |
+| `humanize-scientific-writing` | A separately supplied editing skill. Its catalogue draws on [Peter Yang’s no-ai-slop](https://github.com/petergyang/no-ai-slop). The pipeline requires a change audit and independent semantic review. No verified public installer is supplied here. The upstream style guide alone cannot satisfy this stage. |
+| `ai-figure-design` | Optional planning skill inspired by [PaperBanana](https://github.com/dwzhu-pku/PaperBanana). Requires a reviewed compatible copy. Only used when explicitly selected. |
+
+## Earlier resources and related work
+
+The original development library included [SciFig](https://github.com/lilingm963/scifig-ai-scientific-figure-skill) and additional K-Dense and Nature skills, including hypothesis generation. They are outside the default selection in this edition. The original ResearchOS presentation also discussed [AI Scientist](https://github.com/SakanaAI/AI-Scientist), [AI Scientist v2](https://github.com/SakanaAI/AI-Scientist-v2), [Lean](https://github.com/leanprover/lean4) and [vLLM](https://github.com/vllm-project/vllm). These are background references, not installation requirements.
+
+## Python tools and artwork
+
+[Package requirements](../requirements.txt) cover configuration (PyYAML), numerical and statistical work (NumPy, SciPy, pandas, scikit-learn, statsmodels, SymPy), plots and images (Matplotlib, Pillow), documents and vector rendering (ReportLab, svglib, PyMuPDF, pypdf, python-docx). pytest runs the offline checks. Typesetting also requires a compatible TeX environment.
+
+Figures 1–4 are the original workflow illustrations from slides 5–8 of the ResearchOS presentation. They document the design at that time. The second figure mentions the earlier bundled library. This edition distributes no external skill collections. Confirm illustration reuse rights before public distribution.
