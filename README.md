@@ -1,6 +1,6 @@
 # Quest2Paper
 
-[![Native Codex](docs/badges/host.svg)](references/native-only.md) [![Python 3.11 or later](docs/badges/python.svg)](#quick-start) [![13 agent roles](docs/badges/agents.svg)](#agent-directory) [![279 offline tests passed](docs/badges/tests.svg)](#validation) [![Private review](docs/badges/status.svg)](#sharing-and-license)
+[![Native Codex](docs/badges/host.svg)](references/native-only.md) [![Python 3.11 or later](docs/badges/python.svg)](#quick-start) [![13 agent roles](docs/badges/agents.svg)](#agent-directory) [![279 offline tests passed](docs/badges/tests.svg)](#validation) [![Public preview](docs/badges/status.svg)](#sharing-and-license)
 
 **Autonomous scientific research across disciplines, from a research direction and data to a complete paper.**
 
@@ -8,7 +8,7 @@ Bring a question and the data you have, or start with a conjecture, code or rese
 
 [Features](#features) · [What makes Quest2Paper different](#what-makes-quest2paper-different) · [Quick start](#quick-start) · [Examples](#example-prompts) · [Agents](#agent-directory) · [Validation](#validation) · [Credits](docs/CREDITS.md)
 
-> **Private review edition.** The software has passed offline tests. Scientific performance across fields and complete live runs remain unverified. The editing, figure design and SVG skills are included. Full production still requires [external tools and skills](#companion-skills).
+> **Experimental preview.** The software has passed offline tests. Scientific performance across fields and complete live runs remain unverified. The editing, figure design and SVG skills are included. Full production still requires [external tools and skills](#companion-skills).
 
 <a name="features"></a>
 
@@ -389,8 +389,8 @@ The four workflow illustrations were adapted from slides 5–8 of the original p
 
 <a name="sharing-and-license"></a>
 
-## 🔒 Sharing and license
+## 📜 Sharing and license
 
-Quest2Paper is in private review. Original software, documentation, skill instructions and the four workflow illustrations are licensed under [Apache 2.0](LICENSE). See [NOTICE](NOTICE), [third-party terms and artwork provenance](docs/THIRD_PARTY_LICENSES.md) and [credits](docs/CREDITS.md). Keep private data and run directories outside the source tree.
+Quest2Paper is an experimental open-source project. Original software, documentation, skill instructions and the four workflow illustrations are licensed under [Apache 2.0](LICENSE). See [NOTICE](NOTICE), [third-party terms and artwork provenance](docs/THIRD_PARTY_LICENSES.md) and [credits](docs/CREDITS.md). Keep private data and run directories outside the source tree.
 
 [How to contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Citation](CITATION.cff) · [Changes](CHANGELOG.md)
