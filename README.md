@@ -10,7 +10,9 @@ Bring a question and the data you have, or start with a conjecture, code or rese
 
 > **Private review edition.** The software has passed offline tests. Scientific performance across fields and complete live runs remain unverified. Full production requires [separate companion skills](#companion-skills), including an editing skill with no public installer.
 
-## Features
+<a name="features"></a>
+
+## ✨ Features
 
 - 🧭 **Research planning** — Turn a broad direction into testable questions and define what would change the conclusion.
 - 🤖 **13 specialist roles** — A Codex coordinator assigns tasks and runs independent work in parallel when capacity allows.
@@ -30,7 +32,9 @@ Bring a question and the data you have, or start with a conjecture, code or rese
 
 *Figure 1. The Quest2Paper research workflow. [Open the full-size diagram](docs/figures/workflow.svg).*
 
-## What makes Quest2Paper different
+<a name="what-makes-quest2paper-different"></a>
+
+## 🧭 What makes Quest2Paper different
 
 Quest2Paper organizes a project around **which claims the evidence supports and which decisions must be revisited when evidence changes**. The same record connects the original question to the analysis, reviewed manuscript and rebuilt outputs.
 
@@ -44,7 +48,7 @@ Imagine a reviewer finds that records from the same participant appeared in both
 | [Preserve meaning through editing](references/humanize-integration.md) | Compare revisions with the approved sources. Check that numbers, assumptions, uncertainty and negative findings survive the rewrite. |
 | [Rebuild before release](references/sharing-release.md) | Regenerate declared outputs in a clean workspace and check the extracted sharing package. Track scientific acceptance separately from build success. |
 
-### How it compares with related projects
+### ⚖️ How it compares with related projects
 
 These projects overlap. This comparison describes their documented goals and the role Quest2Paper is designed to play. No head-to-head performance study has been run.
 
@@ -55,7 +59,9 @@ These projects overlap. This comparison describes their documented goals and the
 | [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Provide reusable procedures for scientific tasks | Coordinate selected skills across a study and record the versions and artifacts actually used. K-Dense is also an upstream dependency. |
 | [PaperQA2](https://arxiv.org/abs/2409.13740) | Search and synthesize research literature and detect contradictions | Connect supporting passages to manuscript claims, then review those claims alongside the project's own proofs, data and analyses. |
 
-## What’s included
+<a name="whats-included"></a>
+
+## 📦 What’s included
 
 | You want to… | Where to start | What to expect |
 |---|---|---|
@@ -66,7 +72,7 @@ These projects overlap. This comparison describes their documented goals and the
 | Reproduce a result | [Reproduction example](references/reproduction-spec-example.json) | A fresh build from declared inputs, with hashes or tolerances for expected outputs |
 
 <details>
-<summary><strong>Contents</strong></summary>
+<summary><strong>📑 Contents</strong></summary>
 
 - [Features](#features)
 - [What makes Quest2Paper different](#what-makes-quest2paper-different)
@@ -85,11 +91,13 @@ These projects overlap. This comparison describes their documented goals and the
 
 </details>
 
-## Quick start
+<a name="quick-start"></a>
+
+## 🚀 Quick start
 
 You need **Python 3.11+** for the checks, **Git** for optional downloads, and **Codex with native agents** for research. You can inspect the package and run its tests offline without a Codex account. This edition has no Claude Code adapter.
 
-### 1. Inspect the source
+### 🔎 1. Inspect the source
 
 Start in the clean, extracted folder containing `SKILL.md`. Review scripts before running them.
 
@@ -101,7 +109,7 @@ python3 -B scripts/doctor.py
 
 These commands make no downloads. The first checks file integrity and common privacy risks. The others report missing companions and packages. A nonzero dependency check is expected on a fresh machine. If the **release check** fails, inspect the differences before proceeding.
 
-### 2. Install the skill and preview project agents
+### 📂 2. Install the skill and preview project agents
 
 For setup details, see the [operator guide](GUIDE.md#install-for-codex). If GitHub extracted a folder named `Quest2Paper-main`, rename that folder to `quest2paper`. Copy the clean folder to `~/.codex/skills/quest2paper` only if that location is unused. Keep your project outside it. Review the [Python requirements](requirements.txt) for full runs. Project initialization requires PyYAML.
 
@@ -120,11 +128,11 @@ python3 -B scripts/install_agents.py --scope project --project "$PROJECT"
 cp -i paper_input/project.yaml "$PROJECT/project.yaml"
 ```
 
-### 3. Choose the dependencies
+### 🔌 3. Choose the dependencies
 
 Open the project in a fresh Codex session. On first use, the skill asks which missing repositories to download. For a manual setup, run `python3 -B scripts/setup_skills.py` from the installed skill folder. Press **Enter** to skip a repository. Skipping can block the stages that depend on it. Existing installations are preserved.
 
-### 4. Ask for a plan
+### 💬 4. Ask for a plan
 
 Edit `project.yaml` with your research direction and permissions. Set any time or call limits you need. Full runs have no default cap. Try this first:
 
@@ -135,9 +143,11 @@ missing dependencies and the first decision I need to make.
 Stop after the plan. Ask me before downloading or running anything.
 ```
 
-## Example prompts
+<a name="example-prompts"></a>
 
-### Start with a research direction and data
+## 💡 Example prompts
+
+### 🌳 Start with a research direction and data
 
 ```text
 Use $quest2paper to investigate how urban tree cover
@@ -152,7 +162,7 @@ supplementary methods. Report unresolved limitations and stop before
 submission.
 ```
 
-### Compare two models on unseen data
+### 📈 Compare two models on unseen data
 
 ```text
 Use $quest2paper to plan a comparison of the baseline
@@ -163,7 +173,7 @@ what improvement would be meaningful before looking at test results.
 
 **Look for** a split by participant, a baseline and a rule for interpreting small differences. If the test set already guided model selection, the plan should flag that limitation.
 
-### Test a conjecture
+### 📐 Test a conjecture
 
 ```text
 Use $quest2paper to investigate the conjecture in notes.tex.
@@ -174,7 +184,7 @@ weakest step before drafting a theorem.
 
 **Look for** a proof, a counterexample, a narrower claim or a precise record of the unresolved step.
 
-### Reproduce a published figure
+### 🔄 Reproduce a published figure
 
 ```text
 Use $quest2paper to inspect my scripts and the source
@@ -185,7 +195,9 @@ Wait for approval before executing project code.
 
 **Look for** an input inventory, a reproducible command and a comparison rule agreed on before rebuilding.
 
-## How independent review works
+<a name="how-independent-review-works"></a>
+
+## 🛡️ How independent review works
 
 A specialist produces an artifact. The coordinator records its version and sends that exact version to reviewers. Producers cannot approve their own work. If a result changes, the pipeline identifies which downstream claims need another check.
 
@@ -198,7 +210,7 @@ A specialist produces an artifact. The coordinator records its version and sends
 A negative finding can be a valid contribution. An unresolved essential claim blocks manuscript completion. The [acceptance rules](references/acceptance.md) explain how corrections, rejected work and new evidence are handled.
 
 <details>
-<summary><strong>Figure 2 · Follow a hypothesis through review</strong></summary>
+<summary><strong>🔬 Figure 2 · Follow a hypothesis through review</strong></summary>
 
 ![Theory proceeds through proof or counterexample. Empirical discovery needs independent confirmation. Both paths lead to a reviewed claim or a documented blocker.](docs/figures/investigation.svg)
 
@@ -206,27 +218,31 @@ A negative finding can be a valid contribution. An unresolved essential claim bl
 
 </details>
 
-## Agent directory
+<a name="agent-directory"></a>
+
+## 🤖 Agent directory
 
 These are roles the coordinator can call as needed. The default project template allows up to three active stages, subject to host capacity. Select a role to inspect its instructions.
 
 | Role | Responsibility |
 |---|---|
-| [Coordinator](agents/rpp_v3_coordinator.toml) | Tracks decisions, task ownership, budgets and unresolved issues in the initiating chat |
-| [Literature specialist](agents/rpp_v3_literature.toml) | Checks primary sources and links passages to claims |
-| [Methodologist](agents/rpp_v3_methodology.toml) | Defines the study design, rival explanations and failure criteria |
-| [Mathematician](agents/rpp_v3_mathematician.toml) | Develops proofs and records assumptions |
-| [Statistics specialist](agents/rpp_v3_statistics.toml) | Implements analyses, diagnostics and reproduction scripts |
-| [Manuscript author](agents/rpp_v3_manuscript.toml) | Writes the main paper and supplement from reviewed evidence |
-| [Figure specialist](agents/rpp_v3_figures.toml) | Creates evidence-backed plots and graphical abstracts |
-| [Editable figure specialist](agents/rpp_v3_editable_figure.toml) | Reconstructs approved artwork as editable SVG objects |
-| [LaTeX specialist](agents/rpp_v3_latex.toml) | Builds and inspects the manuscript and supplement PDFs |
-| [Science reviewer](agents/rpp_v3_science_reviewer.toml) | Checks the scope of claims and fidelity of edits |
-| [Mathematics reviewer](agents/rpp_v3_math_reviewer.toml) | Independently examines proofs and numerical reasoning |
-| [Reproduction reviewer](agents/rpp_v3_repro_reviewer.toml) | Checks code, input provenance and fresh regeneration |
-| [Final auditor](agents/rpp_v3_final_auditor.toml) | Checks the complete package and identifies unsupported readiness claims |
+| 🧭 [Coordinator](agents/rpp_v3_coordinator.toml) | Tracks decisions, task ownership, budgets and unresolved issues in the initiating chat |
+| 📚 [Literature specialist](agents/rpp_v3_literature.toml) | Checks primary sources and links passages to claims |
+| 🧪 [Methodologist](agents/rpp_v3_methodology.toml) | Defines the study design, rival explanations and failure criteria |
+| 📐 [Mathematician](agents/rpp_v3_mathematician.toml) | Develops proofs and records assumptions |
+| 📊 [Statistics specialist](agents/rpp_v3_statistics.toml) | Implements analyses, diagnostics and reproduction scripts |
+| ✍️ [Manuscript author](agents/rpp_v3_manuscript.toml) | Writes the main paper and supplement from reviewed evidence |
+| 🎨 [Figure specialist](agents/rpp_v3_figures.toml) | Creates evidence-backed plots and graphical abstracts |
+| 🖋️ [Editable figure specialist](agents/rpp_v3_editable_figure.toml) | Reconstructs approved artwork as editable SVG objects |
+| 📄 [LaTeX specialist](agents/rpp_v3_latex.toml) | Builds and inspects the manuscript and supplement PDFs |
+| 🔬 [Science reviewer](agents/rpp_v3_science_reviewer.toml) | Checks the scope of claims and fidelity of edits |
+| 🧮 [Mathematics reviewer](agents/rpp_v3_math_reviewer.toml) | Independently examines proofs and numerical reasoning |
+| 🔄 [Reproduction reviewer](agents/rpp_v3_repro_reviewer.toml) | Checks code, input provenance and fresh regeneration |
+| 📋 [Final auditor](agents/rpp_v3_final_auditor.toml) | Checks the complete package and identifies unsupported readiness claims |
 
-## Companion skills
+<a name="companion-skills"></a>
+
+## 🧩 Companion skills
 
 **No K-Dense or Nature Skills library is bundled.** The installer offers three pinned public repositories. It fetches a shallow snapshot and keeps selected files and attribution records. See the [source map](docs/CREDITS.md) for revisions, licenses and individual contributions.
 
@@ -243,12 +259,14 @@ These are roles the coordinator can call as needed. The default project template
 
 K-Dense and Nature Skills go under `~/.codex/rpp-v3-dependencies/`. SVG Redraw goes under `~/.codex/skills/scientific-svg-redraw/`. Download consent covers the selected repositories only. Review third-party instructions and scripts before use.
 
-## Manuscript and figure production
+<a name="manuscript-and-figure-production"></a>
+
+## 📝 Manuscript and figure production
 
 The [production contract](references/submission-production.md) specifies six main figures, five supplementary figures and a separate editable graphical abstract. Check venue requirements early. If the evidence cannot support the figure count, report the conflict instead of padding the manuscript.
 
 <details>
-<summary><strong>Figure 3 · Check that editing preserves meaning</strong></summary>
+<summary><strong>✍️ Figure 3 · Check that editing preserves meaning</strong></summary>
 
 ![The editing workflow compares approved and revised text, protects quantities and references, and calls for an independent semantic review.](docs/figures/editing.svg)
 
@@ -257,7 +275,7 @@ The [production contract](references/submission-production.md) specifies six mai
 </details>
 
 <details>
-<summary><strong>Figure 4 · Rebuild approved artwork as editable SVG</strong></summary>
+<summary><strong>🎨 Figure 4 · Rebuild approved artwork as editable SVG</strong></summary>
 
 ![Reviewers check the image against the science before a specialist reconstructs its labels, paths and shapes and compares the final rendering.](docs/figures/graphical-abstract.svg)
 
@@ -267,7 +285,9 @@ The [production contract](references/submission-production.md) specifies six mai
 
 A complete package includes editable manuscript sources, PDFs, figures, reproduction code and a [verified sharing archive](references/sharing-release.md). A blocked run can still produce a useful report with failed checks and next steps. Journal acceptance remains an external decision.
 
-## Validation
+<a name="validation"></a>
+
+## ✅ Validation
 
 **208 offline tests passed** in the review build. The suite covers workflow state, review decisions, numerical checks, reproduction, installer consent and release integrity. The test count is a snapshot. It does not measure scientific accuracy or confirm live agent execution.
 
@@ -282,7 +302,7 @@ python -B -m pytest -q
 
 The default suite uses temporary skill fixtures. To check discovery with real companions installed, run `python -B -m pytest -q --installed-skills`. Neither mode launches a paper run.
 
-### Try three offline demonstrations
+### 🧪 Try three offline demonstrations
 
 With the test environment above active, run these small examples without private data, a model or a research budget.
 
@@ -295,7 +315,9 @@ python -B -m pytest -q \
 
 Expect **3 passed**. Each test passes when the pipeline catches a problem. The first changes a cited passage after review. The second leaves an old result on disk while the program exits successfully without generating a replacement. The third supplies an incorrect expected value and then tests a script that modifies its input. These examples exercise software safeguards only.
 
-## Proposed scientific benchmarks
+<a name="proposed-scientific-benchmarks"></a>
+
+## 📊 Proposed scientific benchmarks
 
 **Planned evaluation.** No complete study or comparative score is reported here. The first three demonstrations should use public or synthetic materials and publish failures alongside successful runs.
 
@@ -309,7 +331,9 @@ For each study, publish the original prompt, permitted inputs, code, environment
 
 Report citation support as the fraction of sampled claims backed by their cited passages, reproduction as the fraction of declared outputs rebuilt within tolerance, and expert judgments of correctness and clarity with blinded scoring where feasible. Report elapsed time, model usage, cost when available and human interventions per attempt. Score justified decisions to stop separately from successful manuscript completion.
 
-## Troubleshooting
+<a name="troubleshooting"></a>
+
+## 🛠️ Troubleshooting
 
 | Symptom | What to check |
 |---|---|
@@ -319,14 +343,20 @@ Report citation support as the fraction of sampled claims backed by their cited 
 | A revised claim still shows a blocker | Check the rejected artifact version and the required resolution evidence in the [review rules](references/acceptance.md). |
 | A venue requires different figures or disclosures | Complete the [venue worksheet](references/venue-review.md) and record conflicts before rendering. |
 
-## Contributing
+<a name="contributing"></a>
+
+## 🤝 Contributing
 
 For a bug report, include the command, expected result, actual result and a minimal synthetic example. Remove local paths, credentials, manuscript text and participant data. For a change, describe which scientific decision it affects, add a regression test and report the test mode used. Keep generated research outputs outside the source tree.
 
-## Acknowledgments and citation
+<a name="acknowledgments-and-citation"></a>
+
+## 🙏 Acknowledgments and citation
 
 The four workflow illustrations were adapted from slides 5–8 of the original project presentation. The [credits](docs/CREDITS.md) distinguish upstream projects, adaptations and related research. In a methods section, record the pipeline revision, relevant settings and the actual tools and skill versions used. Follow each upstream project’s citation instructions, including [K-Dense’s citation file](https://github.com/K-Dense-AI/scientific-agent-skills/blob/49c6e97775eaa18ba791bebe23162a70ae601c18/CITATION.cff).
 
-## Sharing and license
+<a name="sharing-and-license"></a>
+
+## 🔒 Sharing and license
 
 This is a private review copy. A distribution license has not been selected. Confirm reuse rights for code, prompts and artwork before public release. Keep author profiles, credentials, unpublished data and run directories outside this repository. Inspect generated files and metadata separately. External submission requires explicit authorization.
