@@ -1,74 +1,70 @@
 {
   "name": "ai-figure-design",
-  "source": "Reviewed current local snapshot, 2026-10-25; JSON-first reference retrieval and semantic palette guidance retained",
+  "source": "Quest2Paper sanitized distribution",
   "files": [
     {
+      "path": "README.md",
+      "sha256": "21ba5252671061d58044ebfc1e898a9fff1b3df23018e28f016cbae5c624cad3"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "a8fdcbe7c82b0e980de6ee17a83c85b4ae088c176648001c5e7215ec99ed990e"
+    },
+    {
       "path": "agents/afd_certifier.toml",
-      "sha256": "903a38a73af9081696eb65ee2eefafc03bd97fd26fc3393625a30df609aeed7f"
+      "sha256": "01524d8d558738868fe7acda527b8d7a5396a85134101346f459c02144ce2a70"
     },
     {
       "path": "agents/afd_coordinator.toml",
-      "sha256": "043a0c5b5394040c350a8de70535bb2eb3b49d5ed702953fa6decaecc37e89dc"
+      "sha256": "9f05957db8cc70adfb98f0f09e634fd2b998372d0c1ea91cddeb0d87689d7412"
     },
     {
       "path": "agents/afd_generator.toml",
-      "sha256": "d75ec70b4ad76ff48d6067d8ef464cea1489463bae21df8308b24ad9fc042f71"
+      "sha256": "78ddfff7045b7dc06d50752539a5543727ba23709fc28655f54f63516bd22816"
     },
     {
       "path": "agents/afd_planner.toml",
-      "sha256": "b342bb9dc7442b5e22459432e58ad55a9ca7772eee74abb3b339247cd6dd6a90"
+      "sha256": "3cd398f8b3287863274cb9c626385e90bef52dd1ad81f21f465cb3da76b5010f"
     },
     {
       "path": "agents/afd_reference.toml",
-      "sha256": "17f06dcb51ddf3f2e224cb55b526f5198445dc8515c315c94c5fdbe67a2dab5d"
+      "sha256": "eed4ea3de0366dd79833e690034e62485f5b8229fc878418044feec0d73b00e1"
     },
     {
       "path": "agents/afd_review_clarity.toml",
-      "sha256": "b6c76563c563f14e11dfd23aa09dec8f08b158eb0429c4320d41335e900d53f8"
+      "sha256": "1690a6806ee036dd9b8e1e2e6fa064a9781acb402ab3ca243d77a7f0a4aa3b54"
     },
     {
       "path": "agents/afd_review_science.toml",
-      "sha256": "955b42a8060546425d441b5617751be262f77485ce34f1bd83931be3c4cd8e05"
+      "sha256": "64df9c26ecfd4b1becb9be96861d1391a491c44290a0dc94a0c47a51f798737e"
     },
     {
       "path": "agents/afd_review_visual.toml",
-      "sha256": "cb357a4656c15c6907c4982fa90ba9232e99cd33727bc64d4de7ab69a1476d2c"
+      "sha256": "e4a8ed6b65725756085d5a0a4a36a3667ea55d3daa36436a3f4845cc601c6eff"
     },
     {
       "path": "agents/afd_scientific.toml",
-      "sha256": "f66208a78cff1cfefdca6c0ae465e69cdebce841403beed3ed636ecf2689c425"
+      "sha256": "e85f8a1b610be72512283e2892a11e98b1455d052c13b74cb5e456898e6dd88a"
     },
     {
       "path": "agents/afd_stylist.toml",
-      "sha256": "5f0e767be0d46e19cd9ab9eadba810363c2ac90263abdc7a033a66e71f97746a"
+      "sha256": "9145e4b9fdc0f42cc3f050297f9e5f8c5b1a0236809b73030eef7b75e907a038"
     },
     {
       "path": "agents/openai.yaml",
       "sha256": "c02bd6a62f4b111d36796dc9437b76e7876effee5f106288faaa4efff98f557f"
     },
     {
-      "path": "BUILD_VERIFICATION.md",
-      "sha256": "f44e4376ccdaf158d4f168154f78de8af95d89e0bc01e8d221fb766cc839be84"
-    },
-    {
-      "path": "provenance.json",
-      "sha256": "c964b478209c9a33a4f995b570ce077e4678ad5df81c6bd82dcc8d748d44fd6d"
-    },
-    {
-      "path": "README.md",
-      "sha256": "a871ec36e7e6b21190e5a088abd5cb6b3792fb98c38bdd0d4e1262894b963dec"
-    },
-    {
       "path": "references/artifacts.md",
-      "sha256": "b0c536238485fed34b3b8fbdd800b347d55560cb9d90af26f10a007c04f4fc49"
+      "sha256": "be3e7769533eef5589f56531adb7222f83886e7ee53ff182f3ff3cc9d44932d2"
     },
     {
       "path": "references/local-reference-retrieval.md",
-      "sha256": "4c0594efcb4afab06fb95e88a738de37a1498a34e9c69b72fa5b25d16d0bcd49"
+      "sha256": "bfbfe19e71232ceed4fac59381c3672d890823d77caec55f3c58323d813b7566"
     },
     {
       "path": "references/prompt-construction.md",
-      "sha256": "9d21d01dfd3d3d0beeef81ad35335f64924c94993f9015c7299bd243d9fea594"
+      "sha256": "7265020d2fe4c8662addf08bebeea1f4f83adf4d094734ac6c9c76e2b9e24e89"
     },
     {
       "path": "references/redraw-handoff.md",
@@ -80,31 +76,31 @@
     },
     {
       "path": "references/style.md",
-      "sha256": "f714ffa8c2b925c6cc5f73ff22cc3b7a45784be0dc465bd87cac606922fc8cd9"
+      "sha256": "a7e97778d90ab3383369afbf2ad8ad2a5c3f0b20c64404b231a94066c0c14516"
     },
     {
       "path": "references/workflow.md",
-      "sha256": "c3d08cbd39ca90a7d517b2e437b818c3d71e8093d6f3dc58e469fc10239beb9d"
+      "sha256": "1c6ab6c2e11ec0fb85a0bdaa97d8ffaf4b09433f4b5973a69f044dce7ec5f79c"
     },
     {
       "path": "schemas/design-brief.schema.json",
-      "sha256": "acfdb089a559dc3402e4e45ee5e2678dddf9f984bfe6d07089eba74f5265984c"
+      "sha256": "a3533ae44d140ac07b6a39ced8a2f8b614744feda965d055985a7c47c59def4b"
     },
     {
       "path": "schemas/generation-record.schema.json",
-      "sha256": "8e8c40f4a4ce2d34a90c3c5fe1ca00dd643a259809aa0dc0178337e72990b9ec"
+      "sha256": "c515bcb5520db9fcdfb9f56b167da357832bdf94edf6b3772219a9d9311e4d3d"
     },
     {
       "path": "schemas/reference-manifest.schema.json",
-      "sha256": "59aaa1ae942a5eed7af257a479b95d6377f9db6d7f8436dd8c596962d61050aa"
+      "sha256": "2e4c20e9a96009c67d415a575d1846a0f469629ac597d441962222a6d1b252b5"
     },
     {
       "path": "schemas/review-report.schema.json",
-      "sha256": "57ecc310f4506a07274161b89a3951c4092fec6d23ab0b4879f7a6569e91deb2"
+      "sha256": "e54717cd5e65494435e783e3daace7d5eeedf42cafb215d4c6271106a3ea6b7e"
     },
     {
       "path": "schemas/scientific-packet.schema.json",
-      "sha256": "a5624b974338d22a65c37e2d84db06c799e552b9a74e121a356103e07e368584"
+      "sha256": "1e92ba326723ee3f3421c8b1b140b2cff502f3869e20ee975b05b5bfa688183c"
     },
     {
       "path": "scripts/check_json.py",
@@ -116,23 +112,15 @@
     },
     {
       "path": "scripts/search_references.py",
-      "sha256": "6f9cc4e43930db511d33c42898ec3985420f3eb41e9e14dcdf827e4db3050ff6"
+      "sha256": "c1b9bb57e029a0845bd7aacf135f5dbdda71e5f62df1e5dc35b7a886e9ea33f7"
     },
     {
       "path": "scripts/validate_exports.py",
       "sha256": "fa5faa9a1e8fa68860f6f88c638c17df9754be0802966bee6d1c4cc295a7a294"
     },
     {
-      "path": "SKILL.md",
-      "sha256": "3e1a16f1dacc2bfc091ea022f7fda5373c3923ccf9936b727d9f7e167902e2aa"
-    },
-    {
       "path": "tests/test_components.py",
-      "sha256": "24b6d43ca8ad44af2ffa55d9f83ac2525770f9da0de39e4d003808fc04fc7629"
-    },
-    {
-      "path": "validation.json",
-      "sha256": "4343aa7b69de31b7a92f651c854cd83562082a028753b58bad959c1776249445"
+      "sha256": "30fff9fb76a10d761d7b392d3f18c03094c1d439e0961f82b5eb64bcd17e8664"
     }
   ]
 }

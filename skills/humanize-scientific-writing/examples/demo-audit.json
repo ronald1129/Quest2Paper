@@ -1,0 +1,25 @@
+{
+  "scope": "Complete supplied demonstration excerpt; illustrative, not research data",
+  "question": "Is sleep duration associated with reaction time in the sampled participants?",
+  "argument": "Report the association, then retain a possible confound and the observational limitation.",
+  "section_purposes": {"Results/interpretation excerpt": "Observation followed by alternative explanation and causal limitation"},
+  "protected_content": [
+    {"category": "sample_size", "span": "48 participants", "commitment": "Same sample"},
+    {"category": "statistics", "span": "r = -0.31, p = 0.03", "commitment": "Same association and reported test values"},
+    {"category": "causal_status", "span": "was associated with", "commitment": "Association, no causal upgrade"},
+    {"category": "interpretation", "span": "may reflect unmeasured workload", "commitment": "Retain uncertainty and alternative explanation"},
+    {"category": "design", "span": "observational design does not establish causation", "commitment": "Retain causal limitation"}
+  ],
+  "workflow": [
+    {"name": "preparation", "status": "complete"},
+    {"name": "combined_edit", "status": "complete"},
+    {"name": "final_verification", "status": "complete"}
+  ],
+  "verification": {"scientific_fidelity": "pass", "language_and_voice": "pass", "whole_manuscript_coherence": "pass"},
+  "changes": [
+    {"original_span": "It is important to note that, in 48 participants,", "revised_span": "In 48 participants,", "reason": "Remove an importance preface that adds no scope or logical information; retain the sample size.", "evidence_class": "measured_tendency", "source_ids": ["S06"], "pattern_ids": ["P13"], "scientific_question": null},
+    {"original_span": ", highlighting a transformative insight.", "revised_span": ".", "reason": "Remove unsupported praise; the following sentence retains the substantive interpretation and alternative explanation.", "evidence_class": "editorial_heuristic", "source_ids": [], "pattern_ids": ["P15", "P16"], "scientific_question": null}
+  ],
+  "unresolved_issues": [],
+  "proposed_additions": []
+}

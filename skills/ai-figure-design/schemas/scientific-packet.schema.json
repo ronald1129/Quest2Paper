@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "scientific-packet",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scientific_question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "main_story": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contribution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 1
+    },
+    "visual_elements": {
+      "type": "array",
+      "minItems": 1
+    },
+    "trace_policy": {
+      "type": [
+        "string",
+        "object"
+      ]
+    }
+  },
+  "required": [
+    "project_id",
+    "run_id",
+    "scientific_question",
+    "system",
+    "main_story",
+    "contribution",
+    "claims",
+    "visual_elements"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "generation-record",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reservation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tool": {
+      "const": "native_image_generation"
+    },
+    "prompt_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "renderer_reference_hashes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "tool_call_evidence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "actual_request": {
+      "type": "object"
+    },
+    "source_output": {
+      "type": "string",
+      "minLength": 1
+    },
+    "copied_image_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "model_identifier": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "project_id",
+    "run_id",
+    "reservation_id",
+    "tool",
+    "prompt_sha256",
+    "renderer_reference_hashes",
+    "tool_call_evidence",
+    "actual_request",
+    "source_output",
+    "copied_image_sha256"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanize Scientific Writing"
+  short_description: "Clarify scientific prose while preserving claims"
+  default_prompt: "Use $humanize-scientific-writing to review this manuscript and return its complete revision with a separate change audit."

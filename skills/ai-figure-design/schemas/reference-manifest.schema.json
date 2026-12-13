@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "reference-manifest",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "source_url",
+          "figure_identifier",
+          "available",
+          "inspected_by_planner",
+          "supplied_to_image_generator",
+          "useful_features",
+          "prohibited_transfers",
+          "reuse_status"
+        ],
+        "properties": {
+          "available": {
+            "type": "boolean"
+          },
+          "inspected_by_planner": {
+            "type": "boolean"
+          },
+          "supplied_to_image_generator": {
+            "type": "boolean"
+          },
+          "image_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "unavailable_assets": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "project_id",
+    "run_id",
+    "references",
+    "unavailable_assets"
+  ]
+}

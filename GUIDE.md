@@ -13,7 +13,7 @@ The first command checks the file inventory, SHA-256 digests and common sensitiv
 
 ## Run offline tests
 
-These tests need only three packages and no Codex account. They use temporary text fixtures for skill routing. Run the second mode after installing real skills to exercise file discovery with those skills.
+These tests need only three packages and no Codex account. They use real bundled skills and temporary fixtures for external skills. Run the second mode after installing real skills to exercise file discovery with those skills.
 
 ```sh
 python3 -m venv ../quest2paper-test-env
@@ -31,7 +31,7 @@ For full research dependencies, review [requirements.txt](requirements.txt) befo
 
 1. Copy the extracted folder as `~/.codex/skills/quest2paper` only if the destination is unused. Exclude virtual environments, caches and Git metadata. Keep research files elsewhere.
 2. From that folder, preview the 13 project agents with `python scripts/install_agents.py --scope project --project /path/to/project --dry-run`. Review the destination before repeating without `--dry-run`. Start a fresh Codex session in that project.
-3. Run `python -B scripts/setup_skills.py` to choose missing repositories interactively. The dependency cache is under `~/.codex/rpp-v3-dependencies` for K-Dense and Nature. Alternatively, install independently reviewed companion skills under `~/.codex/skills`. See [the task mapping](pipeline/skills.py) for the exact names. Literature, methods, math, statistics, figures, writing and citations use K-Dense and Nature skills in their original nested layout or by individual skill name. Full production requires native imagegen, humanize-scientific-writing and scientific-svg-redraw. Optional ai-figure-design uses the file hashes in [the dependency record](references/ai-figure-design-dependency.json). Supply authorized reference materials separately. Missing requirements can block completion.
+3. Run `python -B scripts/setup_skills.py` to choose missing repositories interactively. The dependency cache is under `~/.codex/rpp-v3-dependencies` for K-Dense and Nature. Alternatively, install independently reviewed companion skills under `~/.codex/skills`. See [the task mapping](pipeline/skills.py) for the exact names. Literature, methods, math, statistics, figures, writing and citations use K-Dense and Nature skills in their original nested layout or by individual skill name. [Humanize Scientific Writing](skills/humanize-scientific-writing/README.md) and [AI Figure Design](skills/ai-figure-design/README.md) are included and checked against their inventories. Do not separately install their standalone roles for pipeline runs. Use native imagegen by default or explicitly set `instructions.visual_abstract.generator` to `ai-figure-design` for additional planning. Full production still requires native imagegen and external scientific-svg-redraw. Supply authorized reference materials separately. Missing requirements can block completion.
 4. Copy [the sample configuration](paper_input/project.yaml) to an external project. Set the direction and data permissions. Ask Codex to use `$quest2paper` and review readiness before authorizing work. A full run has no default spending or time cap. Set explicit limits when needed.
 
 ## Prepare a local release

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Figure Design"
+  short_description: "Scientific graphical abstracts with visual critique"
+  default_prompt: "Use $ai-figure-design to create a scientifically faithful graphical abstract from my paper and deliver its prompt, references, reviews, and editable redraw."

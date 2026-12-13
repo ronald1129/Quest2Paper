@@ -34,6 +34,5 @@
   "height_in": 2.2,
   "reference_pack_dir": "additional_material/visual_abstract_examples",
   "redraw_skill_dir": "~/.codex/skills/scientific-svg-redraw",
-  "figure_design_skill_dir": "~/.codex/skills/ai-figure-design",
   "_v3_adapter_note": "Retained schema/example source. Populate actual selected Quest2Paper inventory and adaptive risk reviews; old fixed figures/review counts are historical. No example is a successful native receipt."
 }

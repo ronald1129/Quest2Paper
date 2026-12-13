@@ -13,24 +13,9 @@ CHECKS = {"scientific_specificity", "claim_fidelity", "reference_inspection", "o
           "relationship_meaning", "label_readability", "composition_hierarchy", "redraw_feasibility"}
 
 def verify_figure_design(directory: str | None = None) -> dict[str, Any]:
-    pin = ROOT / "references/ai-figure-design-dependency.json"
-    expected = json.loads(pin.read_text(encoding="utf-8"))
-    installed = Path.home() / ".codex/skills/ai-figure-design"
-    def matches(candidate):
-        return all((candidate / row['path']).is_file() and
-                   (candidate / row['path']).resolve().is_relative_to(candidate.resolve()) and
-                   file_hash(candidate / row['path']) == row['sha256'] for row in expected['files'])
-    if directory:
-        root = Path(directory).expanduser().resolve()
-    else:
-        bundled = (ROOT / 'vendor/skills/ai-figure-design').resolve()
-        root = installed.resolve() if matches(installed) else bundled
-    for item in expected["files"]:
-        path = (root / item["path"]).resolve()
-        if not path.is_relative_to(root) or not path.is_file() or file_hash(path) != item["sha256"]:
-            raise PipelineError("ai-figure-design dependency missing or changed: " + item["path"] + "; install the reviewed snapshot separately or explicitly update the integration pin")
-    return {"root": str(root), "pin_sha256": file_hash(pin), "files": expected["files"],
-            "execution": "Instruction-loaded existing Quest2Paper roles; native integration not verified by file checks"}
+    from .skills import verify_bundle
+    return {**verify_bundle("ai-figure-design", directory),
+            "execution": "Design guidance for existing Quest2Paper roles. File verification does not establish tool execution."}
 
 def validate_writer(project: Path, report: dict, analyst: dict, m: dict) -> dict:
     from .visual_abstract import project_file, read_json

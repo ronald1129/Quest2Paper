@@ -42,10 +42,16 @@ def main():
         try:
             select(task)
             status = "present"
-        except (PipelineError, OSError):
+        except (PipelineError, OSError, ValueError):
             pending += 1
             status = "missing or unreadable"
         print(task, ", ".join(names), status)
+    try:
+        select("visual_abstract_concept", generator="ai-figure-design")
+        print("Optional ai-figure-design bundle verified.")
+    except (PipelineError, OSError, ValueError):
+        print("Optional ai-figure-design bundle missing or changed.")
+        pending += 1
     print(f"{pending} dependency groups need review. Presence cannot verify live tool access.")
     return int(bool(pending))
 

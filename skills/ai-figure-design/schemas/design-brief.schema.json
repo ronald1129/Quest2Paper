@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "design-brief",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scientific_purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dimensions_mm": {
+      "type": "object",
+      "required": [
+        "width",
+        "height"
+      ],
+      "properties": {
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "objects": {
+      "type": "array",
+      "minItems": 1
+    },
+    "relationships": {
+      "type": "array"
+    },
+    "exact_labels": {
+      "type": "array"
+    },
+    "reading_order": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reference_roles": {
+      "type": "array"
+    },
+    "schematic_elements": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "project_id",
+    "run_id",
+    "scientific_purpose",
+    "dimensions_mm",
+    "objects",
+    "relationships",
+    "exact_labels",
+    "reading_order",
+    "reference_roles",
+    "schematic_elements"
+  ]
+}

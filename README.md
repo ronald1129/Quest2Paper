@@ -1,6 +1,6 @@
 # Quest2Paper
 
-[![Native Codex](docs/badges/host.svg)](references/native-only.md) [![Python 3.11 or later](docs/badges/python.svg)](#quick-start) [![13 agent roles](docs/badges/agents.svg)](#agent-directory) [![208 offline tests passed](docs/badges/tests.svg)](#validation) [![Private review](docs/badges/status.svg)](#sharing-and-license)
+[![Native Codex](docs/badges/host.svg)](references/native-only.md) [![Python 3.11 or later](docs/badges/python.svg)](#quick-start) [![13 agent roles](docs/badges/agents.svg)](#agent-directory) [![276 offline tests passed](docs/badges/tests.svg)](#validation) [![Private review](docs/badges/status.svg)](#sharing-and-license)
 
 **Autonomous scientific research across disciplines, from a research direction and data to a complete paper.**
 
@@ -8,7 +8,7 @@ Bring a question and the data you have, or start with a conjecture, code or rese
 
 [Features](#features) · [What makes Quest2Paper different](#what-makes-quest2paper-different) · [Quick start](#quick-start) · [Examples](#example-prompts) · [Agents](#agent-directory) · [Validation](#validation) · [Credits](docs/CREDITS.md)
 
-> **Private review edition.** The software has passed offline tests. Scientific performance across fields and complete live runs remain unverified. Full production requires [separate companion skills](#companion-skills), including an editing skill with no public installer.
+> **Private review edition.** The software has passed offline tests. Scientific performance across fields and complete live runs remain unverified. The editing and figure design skills are included. Full production still requires [external tools and skills](#companion-skills).
 
 <a name="features"></a>
 
@@ -244,6 +244,15 @@ These are roles the coordinator can call as needed. The default project template
 
 ## 🧩 Companion skills
 
+### Included with Quest2Paper
+
+- ✍️ **[Humanize Scientific Writing](skills/humanize-scientific-writing/SKILL.md)** runs after draft approval. It checks 185 vocabulary entries and 32 patterns in context, records editing decisions and protects scientific claims. [See a sample audit](skills/humanize-scientific-writing/examples/demo-audit.json).
+- 🎨 **[AI Figure Design](skills/ai-figure-design/SKILL.md)** is optional. It plans the visual story, reviews the design and prepares the handoff for editable artwork. In the existing [project template](paper_input/project.yaml), change `instructions.visual_abstract.generator` from `imagegen` to `ai-figure-design` before initialization to select it. Native image generation still requires host access.
+
+Both skills load directly from this repository. Quest2Paper verifies their support files before use. No separate installation or download is needed for these two skills.
+
+### External dependencies
+
 **No K-Dense or Nature Skills library is bundled.** The installer offers three pinned public repositories. It fetches a shallow snapshot and keeps selected files and attribution records. See the [source map](docs/CREDITS.md) for revisions, licenses and individual contributions.
 
 | Source | Selected skills | What they contribute |
@@ -254,8 +263,6 @@ These are roles the coordinator can call as needed. The default project template
 | Nature Skills | `nature-figure`, `nature-writing` | Figure composition and manuscript structure |
 | [Scientific SVG Redraw](https://github.com/ShiweiWu-545/Scientific-Svg-Redraw) | `scientific-svg-redraw` | Editable reconstruction of approved artwork |
 | Codex host | `imagegen` | Initial graphical abstract and visual corrections |
-| Separately supplied | `humanize-scientific-writing` | Required late editing and change audit. No public installer is available here. |
-| Optional local integration | `ai-figure-design` | Visual planning when explicitly selected |
 
 K-Dense and Nature Skills go under `~/.codex/rpp-v3-dependencies/`. SVG Redraw goes under `~/.codex/skills/scientific-svg-redraw/`. Download consent covers the selected repositories only. Review third-party instructions and scripts before use.
 
@@ -289,7 +296,7 @@ A complete package includes editable manuscript sources, PDFs, figures, reproduc
 
 ## ✅ Validation
 
-**208 offline tests passed** in the review build. The suite covers workflow state, review decisions, numerical checks, reproduction, installer consent and release integrity. The test count is a snapshot. It does not measure scientific accuracy or confirm live agent execution.
+**276 offline tests passed** in the review build. The suite covers workflow state, review decisions, numerical checks, reproduction, installer consent and release integrity. The test count is a snapshot. It does not measure scientific accuracy or confirm live agent execution.
 
 To run the tests on macOS or Linux, use an isolated environment outside the source tree. Installing the three test dependencies may require network access.
 
@@ -300,7 +307,7 @@ python -m pip install "pytest>=8,<10" "PyYAML>=6,<7" "pypdf>=5,<8"
 python -B -m pytest -q
 ```
 
-The default suite uses temporary skill fixtures. To check discovery with real companions installed, run `python -B -m pytest -q --installed-skills`. Neither mode launches a paper run.
+The default suite tests both included skills and uses temporary fixtures for external skills. To check discovery with real companions installed, run `python -B -m pytest -q --installed-skills`. Neither mode launches a paper run.
 
 ### 🧪 Try three offline demonstrations
 

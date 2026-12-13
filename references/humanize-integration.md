@@ -6,7 +6,7 @@ For submission_contract_version: 1, `final_humanization` is mandatory after inde
 
 In a frozen DeepSeek hybrid run, DeepSeek performs this stage and its independent semantic review, invoking and recording the same actual skill; Codex remains responsible for proof/theory repairs when changes affect mathematics. See [deepseek-hybrid.md](deepseek-hybrid.md).
 
-Invoke the actual installed humanize-scientific-writing/SKILL.md; record path/hash and task artifacts. Keep approved original and revised main/supplement/caption sources, diff and an audit of concrete edits. Missing required skill is a dependency blocker; never claim an invocation from its name alone.
+Invoke the [bundled editing skill](../skills/humanize-scientific-writing/SKILL.md) and its catalogue tools. Use the bundled folder as SUPPORT_ROOT and record path/hash and task artifacts. Keep approved original and revised main/supplement/caption sources, diff and an audit of concrete edits. Missing required skill is a dependency blocker; never claim an invocation from its name alone.
 
 Protect quantities with units/referents, mathematics/proofs, technical names, assumptions, uncertainty, causal scope, partitions, negative findings and cite/ref/label commands. Literal comparisons assist an independent reviewer who checks argument, evidence and meaning. Producers cannot approve their own revisions. Unsupported additions return to scientific owners and invalidate affected descendants.
 

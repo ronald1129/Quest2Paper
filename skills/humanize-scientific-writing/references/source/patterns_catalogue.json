@@ -1,0 +1,319 @@
+[
+  {
+    "id": "P01",
+    "name": "Nominalization",
+    "source_ids": [
+      "S08"
+    ],
+    "evidence_class": "Empirical, model-dependent",
+    "recognition": "Actions become abstract nouns, hiding who did what.",
+    "editing_rule": "Prefer a finite verb when this clarifies the action; keep established mathematical nouns.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P02",
+    "name": "Noun and modifier chains",
+    "source_ids": [
+      "S08"
+    ],
+    "evidence_class": "Empirical register tendency",
+    "recognition": "Dense phrases carry several unstated relations.",
+    "editing_rule": "Name the relation or split the phrase; do not remove necessary technical modifiers.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P03",
+    "name": "Participial clause stacking",
+    "source_ids": [
+      "S08"
+    ],
+    "evidence_class": "Empirical, instruction-tuned models",
+    "recognition": "Repeated comma + -ing clauses append conclusions to results.",
+    "editing_rule": "Separate the measured result from the inferred implication; preserve logical dependence.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P04",
+    "name": "Phrasal coordination",
+    "source_ids": [
+      "S08"
+    ],
+    "evidence_class": "Empirical, model-dependent",
+    "recognition": "Repeated noun lists share one predicate.",
+    "editing_rule": "Keep distinct contributions only; do not impose a ban on and.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P05",
+    "name": "Clausal coordination",
+    "source_ids": [
+      "S08"
+    ],
+    "evidence_class": "Direction differs by model",
+    "recognition": "GPT and Llama differ in their use of clause-level and.",
+    "editing_rule": "Review readability; no universal increase/decrease rule.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P06",
+    "name": "Downtoners and qualifiers",
+    "source_ids": [
+      "S08"
+    ],
+    "evidence_class": "Direction differs by model",
+    "recognition": "Nearly, barely and similar qualifiers have model-specific rates.",
+    "editing_rule": "Preserve the intended quantity or uncertainty.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P07",
+    "name": "Formal lexical substitution",
+    "source_ids": [
+      "S06"
+    ],
+    "evidence_class": "Controlled revision evidence",
+    "recognition": "Ordinary wording shifts toward a more formal register.",
+    "editing_rule": "Use the simplest word that retains the precise meaning.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P08",
+    "name": "Long or late-acquired words",
+    "source_ids": [
+      "S06"
+    ],
+    "evidence_class": "Controlled and corpus evidence",
+    "recognition": "Vocabulary becomes harder or more formal without adding precision.",
+    "editing_rule": "Review accessibility in context, without a word-length ceiling.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P09",
+    "name": "Reduced lexical variation",
+    "source_ids": [
+      "S03",
+      "S06"
+    ],
+    "evidence_class": "Metric and domain dependent",
+    "recognition": "General prose repeatedly uses the same rhetorical vocabulary.",
+    "editing_rule": "Revise repeated rhetoric; preserve stable terminology and variable names.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P10",
+    "name": "Term-family co-occurrence",
+    "source_ids": [
+      "S04"
+    ],
+    "evidence_class": "Observational full-text evidence",
+    "recognition": "Several selected style families recur within one paper.",
+    "editing_rule": "Inspect the passages and rhetorical roles; do not infer authorship.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P11",
+    "name": "Stylistic convergence",
+    "source_ids": [
+      "S05"
+    ],
+    "evidence_class": "Across-text variance evidence",
+    "recognition": "Revision removes the author’s characteristic local variation.",
+    "editing_rule": "Compare with author-approved exemplars and section purpose.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P12",
+    "name": "Stance or meaning drift",
+    "source_ids": [
+      "S10"
+    ],
+    "evidence_class": "Preprint editing experiments",
+    "recognition": "Revision changes the proposition, commitment or conclusion.",
+    "editing_rule": "Compare propositions before/after; restore the original claim.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P13",
+    "name": "Importance-prefacing metadiscourse",
+    "source_ids": [
+      "S06"
+    ],
+    "evidence_class": "Controlled 5-gram evidence",
+    "recognition": "A sentence announces that its content matters before stating it.",
+    "editing_rule": "Delete the preface when it contributes no scope or logical information.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P14",
+    "name": "Adverbial clauses and negation",
+    "source_ids": [
+      "S06"
+    ],
+    "evidence_class": "Controlled/corpus tendency",
+    "recognition": "Elaborated clauses or negations grow without a clear payoff.",
+    "editing_rule": "Keep scientifically necessary qualifications; simplify optional scaffolding.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P15",
+    "name": "Automatic adjective praise",
+    "source_ids": [],
+    "evidence_class": "Editorial heuristic",
+    "recognition": "Robust, innovative or comprehensive substitutes for evidence.",
+    "editing_rule": "Supply the actual comparison, scope or sensitivity analysis, or remove the praise.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P16",
+    "name": "Generic significance sentences",
+    "source_ids": [],
+    "evidence_class": "Editorial heuristic",
+    "recognition": "A result is followed by a broad sentence about its importance.",
+    "editing_rule": "State the specific inference supported by that result.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P17",
+    "name": "Repeated paragraph template",
+    "source_ids": [],
+    "evidence_class": "Editorial heuristic",
+    "recognition": "Every paragraph opens with a claim and ends with a grand implication.",
+    "editing_rule": "Let paragraph structure follow the evidence and argument.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P18",
+    "name": "Stock gap statements",
+    "source_ids": [],
+    "evidence_class": "Editorial heuristic",
+    "recognition": "Little is known or a critical gap appears without literature support.",
+    "editing_rule": "Name the unresolved question and the strongest relevant prior result.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P19",
+    "name": "Decorative triplets",
+    "source_ids": [],
+    "evidence_class": "Editorial heuristic",
+    "recognition": "Three near-synonyms create emphasis without separate information.",
+    "editing_rule": "Retain terms only when they denote genuinely different properties.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P20",
+    "name": "Unmotivated contrast formulas",
+    "source_ids": [],
+    "evidence_class": "Editorial heuristic",
+    "recognition": "Not merely X but Y frames a distinction the reader did not need.",
+    "editing_rule": "Use a direct statement unless the contrast resolves a real misconception.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P21",
+    "name": "Em-dash dependence",
+    "source_ids": [],
+    "evidence_class": "Editorial heuristic; not an authorship test",
+    "recognition": "Repeated asides interrupt a scientific argument.",
+    "editing_rule": "Revise punctuation only when it improves sentence structure.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P22",
+    "name": "Unspecified this or these",
+    "source_ids": [],
+    "evidence_class": "Editorial heuristic",
+    "recognition": "This highlights or these findings lacks a precise referent.",
+    "editing_rule": "Name the result, estimate or comparison.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P23",
+    "name": "Vague relationship verbs",
+    "source_ids": [],
+    "evidence_class": "Editorial heuristic",
+    "recognition": "Shapes, drives or underpins implies an unspecified mechanism.",
+    "editing_rule": "State predicts, correlates, constrains or causes only as the evidence permits.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P24",
+    "name": "Overextended practical claims",
+    "source_ids": [],
+    "evidence_class": "Editorial heuristic",
+    "recognition": "An analysis is said to transform clinical practice without validation.",
+    "editing_rule": "Keep the demonstrated scope; distinguish proposed uses from tested uses.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P25",
+    "name": "Uniform sentence rhythm",
+    "source_ids": [],
+    "evidence_class": "Editorial heuristic",
+    "recognition": "Every sentence has the same length and clause architecture.",
+    "editing_rule": "Vary structure where the reasoning naturally calls for it; no randomness.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P26",
+    "name": "Excess headings or microsections",
+    "source_ids": [],
+    "evidence_class": "Editorial heuristic",
+    "recognition": "Short paragraphs are fragmented into formulaic mini-sections.",
+    "editing_rule": "Use the journal’s conventions and merge related reasoning.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P27",
+    "name": "Unsupported cross-species generalization",
+    "source_ids": [],
+    "evidence_class": "Scientific editing check",
+    "recognition": "A one-species result becomes a conserved cross-species claim.",
+    "editing_rule": "Limit the claim to the actual training and test species.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P28",
+    "name": "Causal upgrade",
+    "source_ids": [],
+    "evidence_class": "Scientific editing check",
+    "recognition": "Association becomes mechanism or causation after polishing.",
+    "editing_rule": "Preserve observational or interventional status.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P29",
+    "name": "Prediction/reconstruction conflation",
+    "source_ids": [],
+    "evidence_class": "Scientific editing check",
+    "recognition": "In-sample fit is described as held-out prediction.",
+    "editing_rule": "Name the evaluation split and the target explicitly.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P30",
+    "name": "Uncertainty deletion",
+    "source_ids": [],
+    "evidence_class": "Scientific editing check",
+    "recognition": "May, conditional on, or under assumptions disappears.",
+    "editing_rule": "Restore epistemic and mathematical qualifications.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P31",
+    "name": "Invented evidence or citations",
+    "source_ids": [],
+    "evidence_class": "Scientific editing check",
+    "recognition": "A new quantity, reference or validation result appears.",
+    "editing_rule": "Add nothing absent from the evidence packet; mark unresolved facts separately.",
+    "authorship_claim": false
+  },
+  {
+    "id": "P32",
+    "name": "Meaning-changing synonym swaps",
+    "source_ids": [],
+    "evidence_class": "Scientific editing check",
+    "recognition": "Correlation becomes coupling; spectrum becomes oscillation.",
+    "editing_rule": "Protect distinctions among measurement, model component and mechanism.",
+    "authorship_claim": false
+  }
+]

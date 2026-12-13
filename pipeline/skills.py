@@ -1,6 +1,7 @@
 """Select a small task-specific skill packet and record its provenance."""
 from __future__ import annotations
 import hashlib
+import json
 from pathlib import Path
 from .core import PipelineError
 
@@ -14,10 +15,30 @@ TASK_SKILLS = {
     "manuscript_text": ["vendor/skills/nature/skills/nature-writing/SKILL.md"],
     "supplement": ["vendor/skills/k-dense/skills/scientific-writing/SKILL.md"],
     "citations": ["vendor/skills/nature/skills/nature-citation/SKILL.md"],
-    "visual_abstract_concept": ["vendor/skills/ai-figure-design/SKILL.md"],
+    "visual_abstract_concept": ["skills/ai-figure-design/SKILL.md"],
     "visual_abstract": [str(Path.home()/".codex/skills/scientific-svg-redraw/SKILL.md")],
-    "final_humanization": [str(Path.home()/".codex/skills/humanize-scientific-writing/SKILL.md")],
+    "final_humanization": ["skills/humanize-scientific-writing/SKILL.md"],
 }
+
+
+def verify_bundle(name, directory=None):
+    """Validate the skill and its support files before reading instructions."""
+    if name not in {"humanize-scientific-writing", "ai-figure-design"}:
+        raise PipelineError("Unknown bundled skill")
+    pin = ROOT / "references" / (name + "-dependency.json")
+    spec = json.loads(pin.read_text(encoding="utf-8"))
+    root = Path(directory).expanduser().resolve() if directory else ROOT / "skills" / name
+    if not directory and root.resolve() != root:
+        raise PipelineError("Unexpected bundled skill link")
+    items = spec["files"]
+    if spec.get("name") != name or not any(i["path"] == "SKILL.md" for i in items):
+        raise PipelineError("Invalid skill inventory")
+    for item in items:
+        path = root / item["path"]
+        if (not path.resolve().is_relative_to(root) or path.resolve() != path
+                or not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != item["sha256"]):
+            raise PipelineError(name + " dependency missing or changed: " + item["path"])
+    return {"root": str(root), "pin_sha256": hashlib.sha256(pin.read_bytes()).hexdigest(), "files": items}
 
 
 def select(task, paths=None, profile=None, generator="imagegen"):
@@ -28,6 +49,8 @@ def select(task, paths=None, profile=None, generator="imagegen"):
     result = []
     for value in dict.fromkeys(selected):
         path = Path(value).expanduser()
+        if paths is None and value.startswith("skills/"):
+            path = Path(verify_bundle(path.parent.name)["root"]) / "SKILL.md"
         if paths is None and value.startswith("vendor/skills/"):
             from .companions import locate
             path = locate(path.parts[2], path.parent.name)

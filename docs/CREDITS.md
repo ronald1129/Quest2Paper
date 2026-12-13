@@ -21,14 +21,14 @@ Setup asks before fetching each repository. It fetches a shallow Git snapshot at
 
 K-Dense provides [citation instructions](https://github.com/K-Dense-AI/scientific-agent-skills/blob/49c6e97775eaa18ba791bebe23162a70ae601c18/CITATION.cff) and an MIT license. The original development copy used an adaptation credited to [Mubuky/nature-skills](https://github.com/Mubuky/nature-skills) in its documentation. Its recorded derivative revision could not be verified publicly. This edition selects the documented upstream Apache-2.0 snapshot instead. Guidance may differ. Nature Skills is a community project. No journal affiliation or endorsement is implied.
 
-## Host and separate skills
+## Host and included skills
 
 | Component | Role and availability |
 |---|---|
 | [OpenAI Codex](https://github.com/openai/codex) | Hosts the coordinator and specialist agents. The 13 role definitions in this repository specify their work and review responsibilities. |
 | Native `imagegen` | Produces the graphical abstract after manuscript approval. Requires host access. |
-| `humanize-scientific-writing` | A separately supplied editing skill. Its catalogue draws on [Peter Yang’s no-ai-slop](https://github.com/petergyang/no-ai-slop). The pipeline requires a change audit and independent semantic review. No verified public installer is supplied here. The upstream style guide alone cannot satisfy this stage. |
-| `ai-figure-design` | Optional planning skill inspired by [PaperBanana](https://github.com/dwzhu-pku/PaperBanana). Requires a reviewed compatible copy. Only used when explicitly selected. |
+| `humanize-scientific-writing` | The [included editing skill](../skills/humanize-scientific-writing/README.md) adapts guidance from [Peter Yang’s no-ai-slop](https://github.com/petergyang/no-ai-slop). The pipeline requires a change audit and independent semantic review. The [MIT notice](../skills/humanize-scientific-writing/references/no-ai-slop-source/LICENSE), [Kobak and González-Márquez notice](../skills/humanize-scientific-writing/references/source/LICENSE_kobak_data.txt) and [Matsui notice](../skills/humanize-scientific-writing/references/source/LICENSE_matsui_data.txt) accompany the source material. |
+| `ai-figure-design` | [Included design skill](../skills/ai-figure-design/README.md) inspired by [PaperBanana](https://github.com/dwzhu-pku/PaperBanana). Selected explicitly. Reference datasets and published artwork are excluded. |
 
 ## Earlier resources and related work
 
@@ -38,4 +38,4 @@ The original development library included [SciFig](https://github.com/lilingm963
 
 [Package requirements](../requirements.txt) cover configuration (PyYAML), numerical and statistical work (NumPy, SciPy, pandas, scikit-learn, statsmodels, SymPy), plots and images (Matplotlib, Pillow), documents and vector rendering (ReportLab, svglib, PyMuPDF, pypdf, python-docx). pytest runs the offline checks. Typesetting also requires a compatible TeX environment.
 
-Figures 1–4 adapt the workflow illustrations from slides 5–8 of the original project presentation for Quest2Paper. They document the design at that time. The second figure mentions the earlier bundled library. This edition distributes no external skill collections. Confirm illustration reuse rights before public distribution.
+Figures 1–4 adapt the workflow illustrations from slides 5–8 of the original project presentation for Quest2Paper. They document the design at that time. The second figure mentions the earlier bundled library. This edition includes the two project skills above and excludes external skill collections. Confirm illustration reuse rights before public distribution.

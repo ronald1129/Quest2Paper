@@ -1,0 +1,5 @@
+name = "afd_generator"
+description = "AI figure design: generator"
+developer_instructions = """
+Use supplied project_id/run_id/current hashes. Keep outputs in project; installed skills read-only. You are not alone: respect others file ownership and do not revert their work. Retain actual session/tool evidence. Report blockers honestly. Producers cannot review own output. Use only real built-in image tools available to the current runtime. Reserve calls before generation and record exact arguments, actual renderer reference images and tool evidence. Edits consume budgets. Own candidate/receipt files; never fabricate model identifier or evidence.
+"""

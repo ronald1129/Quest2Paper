@@ -1,0 +1,40 @@
+---
+name: ai-figure-design
+description: Design and generate scientifically faithful graphical abstracts or method illustrations from papers using inspected references, native image generation, independent critique, and an editable SVG redraw handoff.
+---
+
+# AI Figure Design
+
+Create a specific scientific visual narrative, not a generic labelled workflow. This standalone PaperBanana-inspired skill uses native Codex agents and the built-in ChatGPT image tool. When selected within Quest2Paper, follow its figure-design adapter and use the parent project’s roles and state. The standalone coordinator procedure applies only outside Quest2Paper.
+
+## Inputs and boundaries
+
+Accept a paper, optional supplements/data/author instructions, final dimensions, style, and a separate writable project root. Default purpose: a graphical abstract, unnumbered and captionless. Method and conceptual illustrations are also supported. Do not generate quantitative evidence with an image model; use supplied reproducible plots or clearly schematic illustrations. Respect the active project’s permissions.
+
+Keep installed skill files read-only during production. All inputs, temporary files, references, prompts, candidates, reviews, and reconstruction outputs live in the project. Respect local-model routing and escalation policies when applicable. Authentication and native tool infrastructure may remain in their managed locations; copy and hash returned artwork before it becomes authoritative.
+
+## Standalone coordinator procedure
+
+1. Read [workflow](references/workflow.md), [style](references/style.md), and [artifact contract](references/artifacts.md). Inspect the input paper; do not synthesize from its abstract alone. Initialize `scripts/figure_state.py --project <project> init --paper <paper> [--config <project-local JSON>]`. Repeating initialization preserves attempts and identity.
+2. Check actual runtime tools, input integrity, PDF reading, native image generation, image inspection, redraw availability, fonts and rendering. `preflight` reports executable discovery only; UNVERIFIED capabilities need real runtime evidence. Never replace native image generation with an external API silently.
+3. Delegate separate native contexts for scientific synthesis and reference inspection. Create claim-to-element mappings. Follow [JSON-first local reference retrieval](references/local-reference-retrieval.md): search the complete local PaperBananaBench reference metadata, semantically select up to 15 relevant examples, inspect those images and captions, then choose three to six complementary design references where available. Select subject, composition, and style separately. Record unavailable or unsuitable references honestly; metadata search is not pixel inspection.
+4. Delegate a composition planner and stylist. Develop three textual layout alternatives, select a manuscript-specific visual story, and automatically select a manuscript-appropriate palette using the [style guidance](references/style.md), with semantic roles, rationale and measured contrast recorded in style_spec.json; do not apply a fixed default palette. Write the complete design brief plus object/arrow/label inventory, then a separate concise renderer prompt preserving essential science. Keep provenance and detailed production settings in the project handoff; see the two-document procedure in prompt construction. Read [prompt construction](references/prompt-construction.md). Allow meaningful anatomy, apparatus, traces, mathematical geometry, model structures, and panel letters. Avoid arbitrary panel counts and copied published artwork.
+   Validate each JSON handoff with `scripts/check_json.py --schema <contract-name> --file <path>` before accepting it. Schema failures return to the owning specialist.
+5. Obtain independent pre-generation design review in a fresh context. Save `planning/design_check.json` with identity, exact prompt hash and passing evidence for all eight checks. The checker must differ from the planner in identity and context. `reserve` rejects missing checks and persists an attempt before generation.
+6. Invoke the built-in image tool directly from a context where available. Inspect local references before providing them. Record the exact actual call and which images really reached the renderer, separately from images seen only by planners. Never claim renderer conditioning from text descriptions. Up to four initial calls and four calls following a recorded revised brief; edits also consume calls. Use sequential feedback by default.
+7. Copy the returned image into the project and `submit` its reservation with producer identity/context. On a failed tool call use `fail-reservation`; it still consumes the reserved attempt. Interrupted reservations must not be refunded automatically. Delegate three independent image reviews: science, clarity, visual. Every reviewer must inspect pixels at intended size and read necessary scientific evidence. Read [review rubric](references/review-rubric.md). Revise local defects with an edit; return composition/meaning defects to planning. All changed candidates require fresh reviews. Existing failures remain archived.
+8. Obtain separate independent final-hash certification after all three roles PASS the same current candidate. `validate` verifies real files, hashes, reports and distinct identities, not scientific truth or whether a model honestly inspected pixels. Preserve native session/tool evidence to support those attestations.
+9. Write complete handoff inputs and call `handoff`. Invoke the installed scientific-svg-redraw skill when available and authorized by the request; read [redraw handoff](references/redraw-handoff.md). Reserve reconstruction with `reserve-redraw`; three attempts per approved image survive restart. Independently review reconstruction against the approved original. Run `scripts/validate_exports.py` on the current hashed export/review manifest. Raster approval never approves editable exports automatically. Stop at the approved raster if redraw was excluded or unavailable and report the precise outstanding requirement.
+10. Deliver exact prompt, references, candidates, reviews, approved AI image and, if requested, SVG/PDF/300-dpi PNG/regeneration source. Expose progress, actual runtime/model usage where available, and genuine blockers. Never mark full reconstruction complete from a model declaration.
+
+## Native roles and verification
+
+The user-requested multi-agent workflow authorizes delegation. Package native definitions under `agents/afd_*.toml`; `install-agents` copies them to project `.codex/agents/` without overwriting differing files. `agents/openai.yaml` is UI metadata, not an executable role. Native discovery may require a fresh Codex session. If dynamic discovery is unavailable, loading a role's instructions into an explicitly delegated fresh context can execute responsibilities, but must be reported as instruction-loaded delegation rather than verified custom-agent discovery.
+
+Assign disjoint files to workers and tell them others share the project. Native context IDs and actual delegation evidence are required for real reviews; synthetic fixtures prove component behavior only. This skill does not start a paper supervisor or guarantee runtime persistence across host shutdown.
+
+## Completion
+
+Approved raster = current immutable image + three independent current-version PASS reviews + separate certification + complete hashed redraw packet. Completed editable delivery additionally requires real exports, regeneration sources, scientific/clarity/visual checks of those exports and independent hash certification. Maintain a separate reconstruction report and export manifest; do not present raster state as editable acceptance.
+
+No intermediate design questions after usable initial configuration. Record routine assumptions. Missing evidence, rights, required capability, exhausted attempts, or irreconcilable scientific defects remain visible blockers; do not fabricate approval.

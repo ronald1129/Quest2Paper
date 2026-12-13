@@ -1,0 +1,21 @@
+# Scientific style at final size
+
+Use a coherent, restrained visual hierarchy and a white background unless the user or venue requires otherwise. Allow manuscript-appropriate anatomy, apparatus, signal traces, geometric structures and mechanisms. Automatically select a palette for each manuscript; there is no fixed default set of hues.
+
+## Automatic palette selection
+
+Respect an explicit user palette and scientifically meaningful color conventions or shared data scales first. Otherwise derive plausible color treatments from the target's scientific roles, inspected reference examples, figure density, final size and background. Select the most suitable treatment for this composition without asking routine palette questions. References inform the choices; they do not require copying an entire published palette or assigning a clinical meaning to a color.
+
+Use as few categorical hues as the story needs, with dark neutral typography and restrained light fills. Assign each hue a stable semantic role. Differentiate essential categories with labels, line styles, shapes or positions as well as color. Proposed versus evaluated work must remain distinguishable in grayscale, for example by dashed versus solid outlines. Use sequential or diverging encodings according to the actual quantitative variable; keep comparable panels on the same scale and do not replace a valid scientific colormap merely for decoration.
+
+Record palette hex values, semantic mappings, source/reference rationale, background, and the alternatives considered in project-local style_spec.json. Check actual color pairs: target at least 4.5:1 for ordinary small text and 3:1 for essential graphical boundaries or lines against their immediate background; pale decorative fills need not meet the line threshold when separate labels/outlines carry meaning. Calculate contrast from linearized sRGB luminance. Inspect grayscale and common color-vision-deficiency simulations when available, recording the tool and result; otherwise report that distinction checks were structural/manual rather than claiming a simulation. Revise any confusing pair before freezing the prompt.
+
+Send the selected semantic colors to the renderer and preserve them in editable reconstruction. When the user changes palette during production, archive the old style/prompt/check, update the affected artifacts, and obtain a current prompt check before another generation. A palette is a justified design choice, not a claim of a universally optimal color scheme.
+
+Font: Arial; Liberation Sans or DejaVu Sans fallbacks. General text/axes 8.2 pt; necessary regular panel titles 8.7 pt; ticks 7.2 pt; legends 7 pt; bold uppercase panel letters 10 pt. Data lines 1.3 pt; axes/ticks 0.65 pt. Adapt only for documented journal requirements/readability, never shrink to fit excessive text. Preserve mathematical variable italics, upright units/operators, consistent surrounding typography. Exact font sizes and editable text are enforced in reconstruction, not assumed from AI pixels. Do not distribute proprietary fonts.
+
+Composition is one scientific argument with logical reading order, aligned comparable panel areas, meaningful aspect ratios, balanced margins and no overlapping labels. A/B/C letters are allowed when useful; no arbitrary count. No figure-wide title by default. No embedded full caption, number, benchmark footnote wall, revision history, generic takeaway box, promotional wording, unexplained symbol, placeholders or assistant notes. Necessary long qualifications remain in manuscript prose, while any qualification essential to image interpretation stays concise.
+
+Graphs from real data retain units, uncertainty definitions, sample sizes, consistent comparability scales and outliers. Never invent numerical heatmaps, microscopy, traces or curves for attractiveness. Clearly schematic motifs must not imply measured findings. AI images may contain intended typography but raster fidelity is not an exact typographic certificate.
+
+AI-raster exports retain native resolution. Editable delivery: SVG editable text/objects where supported, PDF with embedded fonts and vector linework, PNG >=300 dpi at intended dimensions, generating source and regeneration instructions. Check actual resolution of raster inserts.

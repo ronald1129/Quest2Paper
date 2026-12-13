@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "name": "LICENSE_kobak_data.txt",
+      "bytes": 1094,
+      "sha256": "d172c5874bfc07772617aceebf5b5e9165e649a179bea81a3d1c43ba46c74ff5"
+    },
+    {
+      "name": "LICENSE_matsui_data.txt",
+      "bytes": 1071,
+      "sha256": "64695747950496cd9183b4212ab6b32a82e48822ee2843717cdf59a2925e070b"
+    },
+    {
+      "name": "kobak_900_historical_excess_words.csv",
+      "bytes": 39855,
+      "sha256": "f5786f3cc83f9578043aaecf2774c6200cb68b5e774afc3afe40af4eb0cf8285"
+    },
+    {
+      "name": "matsui_135_candidates.json",
+      "bytes": 4565,
+      "sha256": "eee7c61110b3a3a32342a4731a7c8739a32df73bd11ba888187f777557ee46ed"
+    },
+    {
+      "name": "patterns_catalogue.json",
+      "bytes": 11169,
+      "sha256": "951c3658a52cf2181de818c5926f34aeca11f9bdde9fd3912e003aef91435b05"
+    },
+    {
+      "name": "quantitative_lexical_evidence.json",
+      "bytes": 82455,
+      "sha256": "d7ec98afa25dc473375d10854da0e1863fe7e604200915674294ed6c0b3f41bf"
+    },
+    {
+      "name": "references.bib",
+      "bytes": 3580,
+      "sha256": "a4acaaf4a41feecbc46b54e3706bbbba1611bdcd00b3fb6eb947e681ca82222d"
+    },
+    {
+      "name": "studies_metadata.json",
+      "bytes": 13891,
+      "sha256": "c0eb5f4f56f4998a265d782a284df243f688908ac7a1a7ae719adfcc12955c7f"
+    },
+    {
+      "name": "words_catalogue.json",
+      "bytes": 113948,
+      "sha256": "349dddc9111009d44552e98c1e571ac96d6d4d9614f48295a7cfb1247ca95584"
+    }
+  ]
+}

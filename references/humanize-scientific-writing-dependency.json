@@ -1,0 +1,130 @@
+{
+  "name": "humanize-scientific-writing",
+  "source": "Quest2Paper sanitized distribution",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "325dac3741a4855fc56dc689b7486411b59d0484578bd6e4eca38ad9d498ffe8"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "63f0068dc86d90f986ba34f3df37241027b61f44dac7e47211e19fd07eda55ed"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "8c9df3b621045cf4728523628a9b1ff2b4f2b7bd6e9ffe3b503e0392b0eb2484"
+    },
+    {
+      "path": "examples/demo-audit.json",
+      "sha256": "c39f1a216e03641c888e1cedd3cfe5c728023ab40058f0be991fae2f21d154bb"
+    },
+    {
+      "path": "examples/demo-original.md",
+      "sha256": "7985fd983012d960d94e772a1e210f0d0cb5f64b69143afc34d22d2a9cdc3a53"
+    },
+    {
+      "path": "examples/demo-revised.md",
+      "sha256": "ac3c11f503eba1b92b39c700ade66e56cc930de9464f77c141b8e2c00b694e1f"
+    },
+    {
+      "path": "references/catalogue-workflow.md",
+      "sha256": "7d6010e63bdf06d6fbd74a0ee3c4876ec8183d5e4836476445ae9879e0745613"
+    },
+    {
+      "path": "references/combined-editorial-review.md",
+      "sha256": "2488931a3c89225eff349b360109696f883361d118c6289d8fb1982e34da1dcd"
+    },
+    {
+      "path": "references/evidence-guide.md",
+      "sha256": "588b3ca09b458e9e3d21714f5fde8361d1eea3a5ec0a6a9464251556e84bb8c1"
+    },
+    {
+      "path": "references/examples.md",
+      "sha256": "73d1d680bd272eb0ddc7485756225cf1bb9645aa5b55444f9a4e4b6dd12b7fc1"
+    },
+    {
+      "path": "references/integration-write-nature-paper.md",
+      "sha256": "b5a76b19f76ffdc68388dca6346e7ebab2ebf6a597fa8c7d0f689ea19940201a"
+    },
+    {
+      "path": "references/no-ai-slop-source/LICENSE",
+      "sha256": "b7a7fe370cc4c9e974528c7cea7841cf8ac886bc9ed947edb11b289441fba4a8"
+    },
+    {
+      "path": "references/review-guide.md",
+      "sha256": "225b14e0784a15e09cdea2e8646af8eb92692befd826bc3e3d34138ccf9a0072"
+    },
+    {
+      "path": "references/source/LICENSE_kobak_data.txt",
+      "sha256": "d172c5874bfc07772617aceebf5b5e9165e649a179bea81a3d1c43ba46c74ff5"
+    },
+    {
+      "path": "references/source/LICENSE_matsui_data.txt",
+      "sha256": "64695747950496cd9183b4212ab6b32a82e48822ee2843717cdf59a2925e070b"
+    },
+    {
+      "path": "references/source/kobak_900_historical_excess_words.csv",
+      "sha256": "f5786f3cc83f9578043aaecf2774c6200cb68b5e774afc3afe40af4eb0cf8285"
+    },
+    {
+      "path": "references/source/manifest.json",
+      "sha256": "127b40a21f885caac4cdbf707a0072bf8dde5dc4cb087bd2a570941a73abd53b"
+    },
+    {
+      "path": "references/source/matsui_135_candidates.json",
+      "sha256": "eee7c61110b3a3a32342a4731a7c8739a32df73bd11ba888187f777557ee46ed"
+    },
+    {
+      "path": "references/source/patterns_catalogue.json",
+      "sha256": "951c3658a52cf2181de818c5926f34aeca11f9bdde9fd3912e003aef91435b05"
+    },
+    {
+      "path": "references/source/quantitative_lexical_evidence.json",
+      "sha256": "d7ec98afa25dc473375d10854da0e1863fe7e604200915674294ed6c0b3f41bf"
+    },
+    {
+      "path": "references/source/references.bib",
+      "sha256": "a4acaaf4a41feecbc46b54e3706bbbba1611bdcd00b3fb6eb947e681ca82222d"
+    },
+    {
+      "path": "references/source/studies_metadata.json",
+      "sha256": "c0eb5f4f56f4998a265d782a284df243f688908ac7a1a7ae719adfcc12955c7f"
+    },
+    {
+      "path": "references/source/words_catalogue.json",
+      "sha256": "349dddc9111009d44552e98c1e571ac96d6d4d9614f48295a7cfb1247ca95584"
+    },
+    {
+      "path": "references/tooling.md",
+      "sha256": "6680c626c8e240dc28485c5a6c475c215edc59ab6a72e21372c11fefbeb46d4d"
+    },
+    {
+      "path": "scripts/catalogue_checks.py",
+      "sha256": "0eb21c8ca7db90abb748988b2cc8314a2a99ddfaecf0915e8bc7226910e2aed9"
+    },
+    {
+      "path": "scripts/review_tools.py",
+      "sha256": "145c38ef15b23baa624b52cecebb3fd96524ad0c79c0b6f06ff0dcb9a970b7f2"
+    },
+    {
+      "path": "tests/coherence-case.md",
+      "sha256": "f2abf39bc8f81e82d487297384d891ab6d2d631dd7a55a8c45af9d7676d7dfde"
+    },
+    {
+      "path": "tests/combined-fixtures.json",
+      "sha256": "59a8e183e89f63e673e5de724a1ce0f88ef57d349990a1ed6e26379b0b3c733d"
+    },
+    {
+      "path": "tests/fixtures.json",
+      "sha256": "e171fc3f5b862bd6801ccf1cb5685dd45b251ce62da208ea6f6b26ef9adeffa5"
+    },
+    {
+      "path": "tests/test_catalogue_checks.py",
+      "sha256": "ef2cceccc5f161eef31391403d9d8da9fb98499b576f7593713263c6e4721759"
+    },
+    {
+      "path": "tests/test_review_tools.py",
+      "sha256": "e1630d069545fa027da9838f954a9ae25375f0f70d50a041d448c6ab7262ca3a"
+    }
+  ]
+}

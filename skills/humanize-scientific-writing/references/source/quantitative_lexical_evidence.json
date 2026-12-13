@@ -1,0 +1,2647 @@
+{
+  "juzek_21_surface_forms": [
+    {
+      "term": "delves",
+      "opm_2020": 0.21,
+      "opm_2024": 14.38,
+      "percent_increase_reported": 6697.14,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "delved",
+      "opm_2020": 0.12,
+      "opm_2024": 2.9,
+      "percent_increase_reported": 2240.47,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "delving",
+      "opm_2020": 0.12,
+      "opm_2024": 2.38,
+      "percent_increase_reported": 1816.83,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "showcasing",
+      "opm_2020": 0.59,
+      "opm_2024": 8.79,
+      "percent_increase_reported": 1396.03,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "delve",
+      "opm_2020": 0.58,
+      "opm_2024": 8.5,
+      "percent_increase_reported": 1374.92,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "boasts",
+      "opm_2020": 0.11,
+      "opm_2024": 1.15,
+      "percent_increase_reported": 918.18,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "underscores",
+      "opm_2020": 4.5,
+      "opm_2024": 45.19,
+      "percent_increase_reported": 903.61,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "comprehending",
+      "opm_2020": 0.56,
+      "opm_2024": 5.58,
+      "percent_increase_reported": 898.95,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "intricacies",
+      "opm_2020": 0.6,
+      "opm_2024": 5.22,
+      "percent_increase_reported": 772.85,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "surpassing",
+      "opm_2020": 1.37,
+      "opm_2024": 10.5,
+      "percent_increase_reported": 667.48,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "intricate",
+      "opm_2020": 6.22,
+      "opm_2024": 44.22,
+      "percent_increase_reported": 611.24,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "underscoring",
+      "opm_2020": 2.7,
+      "opm_2024": 17.17,
+      "percent_increase_reported": 536.94,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "garnered",
+      "opm_2020": 2.44,
+      "opm_2024": 13.13,
+      "percent_increase_reported": 437.19,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "showcases",
+      "opm_2020": 0.82,
+      "opm_2024": 4.31,
+      "percent_increase_reported": 422.45,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "emphasizing",
+      "opm_2020": 8.3,
+      "opm_2024": 41.27,
+      "percent_increase_reported": 397.12,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "underscore",
+      "opm_2020": 7.42,
+      "opm_2024": 36.4,
+      "percent_increase_reported": 390.65,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "realm",
+      "opm_2020": 2.25,
+      "opm_2024": 10.85,
+      "percent_increase_reported": 381.1,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "surpasses",
+      "opm_2020": 0.85,
+      "opm_2024": 3.96,
+      "percent_increase_reported": 367.55,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "groundbreaking",
+      "opm_2020": 0.87,
+      "opm_2024": 3.75,
+      "percent_increase_reported": 330.42,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "advancements",
+      "opm_2020": 12.49,
+      "opm_2024": 47.17,
+      "percent_increase_reported": 277.59,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    },
+    {
+      "term": "aligns",
+      "opm_2020": 1.55,
+      "opm_2024": 5.68,
+      "percent_increase_reported": 266.97,
+      "source_id": "S07",
+      "source_locator": "Appendix A, Table 2",
+      "metric": "Occurrences per million words; historical 2020–2024 change, not model/human ratio"
+    }
+  ],
+  "kousha_12_families": [
+    "underscore",
+    "delve",
+    "showcase",
+    "unveil",
+    "intricate",
+    "meticulous",
+    "pivotal",
+    "heighten",
+    "nuance",
+    "bolster",
+    "foster",
+    "interplay"
+  ],
+  "miletic_80_single_word_contrasts": [
+    {
+      "term": "study",
+      "pos": "noun",
+      "direction": "increase",
+      "human_per_million": 879.5,
+      "revised_per_million": 2249.8,
+      "log_likelihood": 303.0,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "approach",
+      "pos": "noun",
+      "direction": "increase",
+      "human_per_million": 1389.7,
+      "revised_per_million": 2565.0,
+      "log_likelihood": 173.0,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "challenge",
+      "pos": "noun",
+      "direction": "increase",
+      "human_per_million": 397.9,
+      "revised_per_million": 1079.6,
+      "log_likelihood": 159.5,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "research",
+      "pos": "noun",
+      "direction": "increase",
+      "human_per_million": 757.1,
+      "revised_per_million": 1514.3,
+      "log_likelihood": 125.6,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "advancement",
+      "pos": "noun",
+      "direction": "increase",
+      "human_per_million": 12.2,
+      "revised_per_million": 216.3,
+      "log_likelihood": 108.1,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "realm",
+      "pos": "noun",
+      "direction": "increase",
+      "human_per_million": 12.2,
+      "revised_per_million": 171.0,
+      "log_likelihood": 80.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "process",
+      "pos": "noun",
+      "direction": "increase",
+      "human_per_million": 518.3,
+      "revised_per_million": 991.0,
+      "log_likelihood": 73.5,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "utilization",
+      "pos": "noun",
+      "direction": "increase",
+      "human_per_million": 12.2,
+      "revised_per_million": 156.6,
+      "log_likelihood": 71.4,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "instance",
+      "pos": "noun",
+      "direction": "increase",
+      "human_per_million": 546.9,
+      "revised_per_million": 956.0,
+      "log_likelihood": 55.0,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "methodology",
+      "pos": "noun",
+      "direction": "increase",
+      "human_per_million": 124.5,
+      "revised_per_million": 344.1,
+      "log_likelihood": 52.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "work",
+      "pos": "noun",
+      "direction": "decrease",
+      "human_per_million": 2036.5,
+      "revised_per_million": 976.6,
+      "log_likelihood": 185.7,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "problem",
+      "pos": "noun",
+      "direction": "decrease",
+      "human_per_million": 765.2,
+      "revised_per_million": 288.4,
+      "log_likelihood": 109.1,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "way",
+      "pos": "noun",
+      "direction": "decrease",
+      "human_per_million": 477.5,
+      "revised_per_million": 191.6,
+      "log_likelihood": 61.5,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "kind",
+      "pos": "noun",
+      "direction": "decrease",
+      "human_per_million": 106.1,
+      "revised_per_million": 12.4,
+      "log_likelihood": 41.4,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "addition",
+      "pos": "noun",
+      "direction": "decrease",
+      "human_per_million": 297.9,
+      "revised_per_million": 138.0,
+      "log_likelihood": 29.3,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "setting",
+      "pos": "noun",
+      "direction": "decrease",
+      "human_per_million": 457.1,
+      "revised_per_million": 265.8,
+      "log_likelihood": 25.0,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "idea",
+      "pos": "noun",
+      "direction": "decrease",
+      "human_per_million": 167.3,
+      "revised_per_million": 61.8,
+      "log_likelihood": 24.6,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "respect",
+      "pos": "noun",
+      "direction": "decrease",
+      "human_per_million": 95.9,
+      "revised_per_million": 24.7,
+      "log_likelihood": 21.9,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "intuition",
+      "pos": "noun",
+      "direction": "decrease",
+      "human_per_million": 38.8,
+      "revised_per_million": 2.1,
+      "log_likelihood": 19.6,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "amount",
+      "pos": "noun",
+      "direction": "decrease",
+      "human_per_million": 279.6,
+      "revised_per_million": 152.5,
+      "log_likelihood": 18.5,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 4, controlled corpus"
+    },
+    {
+      "term": "various",
+      "pos": "adjective",
+      "direction": "increase",
+      "human_per_million": 461.2,
+      "revised_per_million": 1473.1,
+      "log_likelihood": 271.7,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "significant",
+      "pos": "adjective",
+      "direction": "increase",
+      "human_per_million": 212.2,
+      "revised_per_million": 684.0,
+      "log_likelihood": 127.6,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "distinct",
+      "pos": "adjective",
+      "direction": "increase",
+      "human_per_million": 65.3,
+      "revised_per_million": 304.9,
+      "log_likelihood": 82.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "comprehensive",
+      "pos": "adjective",
+      "direction": "increase",
+      "human_per_million": 104.1,
+      "revised_per_million": 379.1,
+      "log_likelihood": 81.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "primary",
+      "pos": "adjective",
+      "direction": "increase",
+      "human_per_million": 55.1,
+      "revised_per_million": 276.1,
+      "log_likelihood": 78.6,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "crucial",
+      "pos": "adjective",
+      "direction": "increase",
+      "human_per_million": 112.2,
+      "revised_per_million": 387.3,
+      "log_likelihood": 78.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "specific",
+      "pos": "adjective",
+      "direction": "increase",
+      "human_per_million": 834.6,
+      "revised_per_million": 1403.0,
+      "log_likelihood": 71.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "valuable",
+      "pos": "adjective",
+      "direction": "increase",
+      "human_per_million": 42.9,
+      "revised_per_million": 206.0,
+      "log_likelihood": 56.8,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "superior",
+      "pos": "adjective",
+      "direction": "increase",
+      "human_per_million": 16.3,
+      "revised_per_million": 140.1,
+      "log_likelihood": 54.8,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "notable",
+      "pos": "adjective",
+      "direction": "increase",
+      "human_per_million": 34.7,
+      "revised_per_million": 179.2,
+      "log_likelihood": 52.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "well",
+      "pos": "adjective",
+      "direction": "decrease",
+      "human_per_million": 363.2,
+      "revised_per_million": 109.2,
+      "log_likelihood": 70.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "above",
+      "pos": "adjective",
+      "direction": "decrease",
+      "human_per_million": 146.9,
+      "revised_per_million": 14.4,
+      "log_likelihood": 61.6,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "different",
+      "pos": "adjective",
+      "direction": "decrease",
+      "human_per_million": 1669.2,
+      "revised_per_million": 1083.7,
+      "log_likelihood": 61.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "good",
+      "pos": "adjective",
+      "direction": "decrease",
+      "human_per_million": 542.8,
+      "revised_per_million": 241.0,
+      "log_likelihood": 58.1,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "able",
+      "pos": "adjective",
+      "direction": "decrease",
+      "human_per_million": 208.1,
+      "revised_per_million": 43.3,
+      "log_likelihood": 57.3,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "many",
+      "pos": "adjective",
+      "direction": "decrease",
+      "human_per_million": 673.4,
+      "revised_per_million": 362.6,
+      "log_likelihood": 46.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "hard",
+      "pos": "adjective",
+      "direction": "decrease",
+      "human_per_million": 175.5,
+      "revised_per_million": 47.4,
+      "log_likelihood": 38.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "useful",
+      "pos": "adjective",
+      "direction": "decrease",
+      "human_per_million": 167.3,
+      "revised_per_million": 45.3,
+      "log_likelihood": 36.3,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "possible",
+      "pos": "adjective",
+      "direction": "decrease",
+      "human_per_million": 351.0,
+      "revised_per_million": 158.6,
+      "log_likelihood": 36.3,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "particular",
+      "pos": "adjective",
+      "direction": "decrease",
+      "human_per_million": 291.8,
+      "revised_per_million": 127.7,
+      "log_likelihood": 32.1,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 5, controlled corpus"
+    },
+    {
+      "term": "utilize",
+      "pos": "verb",
+      "direction": "increase",
+      "human_per_million": 257.1,
+      "revised_per_million": 1905.7,
+      "log_likelihood": 693.9,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "enhance",
+      "pos": "verb",
+      "direction": "increase",
+      "human_per_million": 197.9,
+      "revised_per_million": 1306.2,
+      "log_likelihood": 446.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "involve",
+      "pos": "verb",
+      "direction": "increase",
+      "human_per_million": 240.8,
+      "revised_per_million": 1291.8,
+      "log_likelihood": 386.6,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "address",
+      "pos": "verb",
+      "direction": "increase",
+      "human_per_million": 338.7,
+      "revised_per_million": 1112.5,
+      "log_likelihood": 212.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "introduce",
+      "pos": "verb",
+      "direction": "increase",
+      "human_per_million": 691.8,
+      "revised_per_million": 1633.8,
+      "log_likelihood": 191.7,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "assess",
+      "pos": "verb",
+      "direction": "increase",
+      "human_per_million": 122.4,
+      "revised_per_million": 587.2,
+      "log_likelihood": 161.6,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "employ",
+      "pos": "verb",
+      "direction": "increase",
+      "human_per_million": 222.4,
+      "revised_per_million": 782.9,
+      "log_likelihood": 161.6,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "demonstrate",
+      "pos": "verb",
+      "direction": "increase",
+      "human_per_million": 351.0,
+      "revised_per_million": 953.9,
+      "log_likelihood": 141.3,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "encompass",
+      "pos": "verb",
+      "direction": "increase",
+      "human_per_million": 14.3,
+      "revised_per_million": 276.1,
+      "log_likelihood": 141.0,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "incorporate",
+      "pos": "verb",
+      "direction": "increase",
+      "human_per_million": 242.8,
+      "revised_per_million": 729.3,
+      "log_likelihood": 124.4,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "show",
+      "pos": "verb",
+      "direction": "decrease",
+      "human_per_million": 1552.9,
+      "revised_per_million": 661.3,
+      "log_likelihood": 180.0,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "use",
+      "pos": "verb",
+      "direction": "decrease",
+      "human_per_million": 4395.5,
+      "revised_per_million": 2933.8,
+      "log_likelihood": 143.1,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "have",
+      "pos": "verb",
+      "direction": "decrease",
+      "human_per_million": 1283.6,
+      "revised_per_million": 665.5,
+      "log_likelihood": 97.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "give",
+      "pos": "verb",
+      "direction": "decrease",
+      "human_per_million": 1169.3,
+      "revised_per_million": 593.4,
+      "log_likelihood": 93.4,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "propose",
+      "pos": "verb",
+      "direction": "decrease",
+      "human_per_million": 1763.1,
+      "revised_per_million": 1100.2,
+      "log_likelihood": 75.5,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "perform",
+      "pos": "verb",
+      "direction": "decrease",
+      "human_per_million": 640.8,
+      "revised_per_million": 272.0,
+      "log_likelihood": 74.7,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "obtain",
+      "pos": "verb",
+      "direction": "decrease",
+      "human_per_million": 518.3,
+      "revised_per_million": 206.0,
+      "log_likelihood": 67.8,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "get",
+      "pos": "verb",
+      "direction": "decrease",
+      "human_per_million": 167.3,
+      "revised_per_million": 18.5,
+      "log_likelihood": 66.7,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "ignore",
+      "pos": "verb",
+      "direction": "decrease",
+      "human_per_million": 120.4,
+      "revised_per_million": 8.2,
+      "log_likelihood": 57.0,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "finetune",
+      "pos": "verb",
+      "direction": "decrease",
+      "human_per_million": 120.4,
+      "revised_per_million": 12.4,
+      "log_likelihood": 49.6,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 6, controlled corpus"
+    },
+    {
+      "term": "additionally",
+      "pos": "adverb",
+      "direction": "increase",
+      "human_per_million": 140.8,
+      "revised_per_million": 815.9,
+      "log_likelihood": 257.3,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "initially",
+      "pos": "adverb",
+      "direction": "increase",
+      "human_per_million": 12.2,
+      "revised_per_million": 255.5,
+      "log_likelihood": 132.7,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "effectively",
+      "pos": "adverb",
+      "direction": "increase",
+      "human_per_million": 126.5,
+      "revised_per_million": 488.3,
+      "log_likelihood": 110.9,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "notably",
+      "pos": "adverb",
+      "direction": "increase",
+      "human_per_million": 36.7,
+      "revised_per_million": 269.9,
+      "log_likelihood": 97.8,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "subsequently",
+      "pos": "adverb",
+      "direction": "increase",
+      "human_per_million": 53.1,
+      "revised_per_million": 309.0,
+      "log_likelihood": 97.8,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "primarily",
+      "pos": "adverb",
+      "direction": "increase",
+      "human_per_million": 57.1,
+      "revised_per_million": 274.0,
+      "log_likelihood": 75.4,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "solely",
+      "pos": "adverb",
+      "direction": "increase",
+      "human_per_million": 38.8,
+      "revised_per_million": 224.6,
+      "log_likelihood": 70.8,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "particularly",
+      "pos": "adverb",
+      "direction": "increase",
+      "human_per_million": 104.1,
+      "revised_per_million": 329.6,
+      "log_likelihood": 60.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "furthermore",
+      "pos": "adverb",
+      "direction": "increase",
+      "human_per_million": 159.2,
+      "revised_per_million": 418.2,
+      "log_likelihood": 58.8,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "accurately",
+      "pos": "adverb",
+      "direction": "increase",
+      "human_per_million": 49.0,
+      "revised_per_million": 204.0,
+      "log_likelihood": 49.8,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "thus",
+      "pos": "adverb",
+      "direction": "decrease",
+      "human_per_million": 487.7,
+      "revised_per_million": 98.9,
+      "log_likelihood": 136.9,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "first",
+      "pos": "adverb",
+      "direction": "decrease",
+      "human_per_million": 540.8,
+      "revised_per_million": 177.2,
+      "log_likelihood": 94.0,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "usually",
+      "pos": "adverb",
+      "direction": "decrease",
+      "human_per_million": 236.7,
+      "revised_per_million": 33.0,
+      "log_likelihood": 84.5,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "also",
+      "pos": "adverb",
+      "direction": "decrease",
+      "human_per_million": 1540.7,
+      "revised_per_million": 898.3,
+      "log_likelihood": 83.5,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "much",
+      "pos": "adverb",
+      "direction": "decrease",
+      "human_per_million": 165.3,
+      "revised_per_million": 22.7,
+      "log_likelihood": 59.5,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "very",
+      "pos": "adverb",
+      "direction": "decrease",
+      "human_per_million": 230.6,
+      "revised_per_million": 57.7,
+      "log_likelihood": 54.1,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "finally",
+      "pos": "adverb",
+      "direction": "decrease",
+      "human_per_million": 257.1,
+      "revised_per_million": 74.2,
+      "log_likelihood": 52.1,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "far",
+      "pos": "adverb",
+      "direction": "decrease",
+      "human_per_million": 487.7,
+      "revised_per_million": 236.9,
+      "log_likelihood": 43.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "only",
+      "pos": "adverb",
+      "direction": "decrease",
+      "human_per_million": 1106.0,
+      "revised_per_million": 756.1,
+      "log_likelihood": 32.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    },
+    {
+      "term": "mainly",
+      "pos": "adverb",
+      "direction": "decrease",
+      "human_per_million": 151.0,
+      "revised_per_million": 45.3,
+      "log_likelihood": 29.2,
+      "source_id": "S06",
+      "source_locator": "Appendix B.1, Table 7, controlled corpus"
+    }
+  ],
+  "miletic_80_5gram_contrasts": [
+    {
+      "term": "be important to note that",
+      "direction": "increase",
+      "human_per_million": 8.2,
+      "revised_per_million": 72.1,
+      "log_likelihood": 28.6,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "it be important to note",
+      "direction": "increase",
+      "human_per_million": 10.2,
+      "revised_per_million": 72.1,
+      "log_likelihood": 25.6,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "important to note that the",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 24.7,
+      "log_likelihood": 11.1,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "it be worth note that",
+      "direction": "increase",
+      "human_per_million": 8.2,
+      "revised_per_million": 39.1,
+      "log_likelihood": 10.8,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "can be find in appendix",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 20.6,
+      "log_likelihood": 8.6,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "paper be structure as follow",
+      "direction": "increase",
+      "human_per_million": 10.2,
+      "revised_per_million": 37.1,
+      "log_likelihood": 7.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "to enhance the performance of",
+      "direction": "increase",
+      "human_per_million": 6.1,
+      "revised_per_million": 28.8,
+      "log_likelihood": 7.8,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "the field of natural language",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 18.5,
+      "log_likelihood": 7.4,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "lead to the development of",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 16.5,
+      "log_likelihood": 6.3,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "in the context of the",
+      "direction": "increase",
+      "human_per_million": 10.2,
+      "revised_per_million": 33.0,
+      "log_likelihood": 6.2,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "field of natural language processing",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 14.4,
+      "log_likelihood": 5.1,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "the key contribution of this",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 14.4,
+      "log_likelihood": 5.1,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "to address the issue of",
+      "direction": "increase",
+      "human_per_million": 4.1,
+      "revised_per_million": 18.5,
+      "log_likelihood": 4.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "can be summarize as follow",
+      "direction": "increase",
+      "human_per_million": 14.3,
+      "revised_per_million": 35.0,
+      "log_likelihood": 4.4,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "the paper be structure as",
+      "direction": "increase",
+      "human_per_million": 8.2,
+      "revised_per_million": 24.7,
+      "log_likelihood": 4.3,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "the extent to which the",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 12.4,
+      "log_likelihood": 4.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "demonstrate that our model significantly",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 12.4,
+      "log_likelihood": 4.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "can be categorize into two",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 12.4,
+      "log_likelihood": 4.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "provide an overview of the",
+      "direction": "increase",
+      "human_per_million": 4.1,
+      "revised_per_million": 16.5,
+      "log_likelihood": 3.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "in the case of the",
+      "direction": "increase",
+      "human_per_million": 4.1,
+      "revised_per_million": 16.5,
+      "log_likelihood": 3.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "it have be observe that",
+      "direction": "increase",
+      "human_per_million": 4.1,
+      "revised_per_million": 14.4,
+      "log_likelihood": 3.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "that our model significantly outperform",
+      "direction": "increase",
+      "human_per_million": 4.1,
+      "revised_per_million": 14.4,
+      "log_likelihood": 3.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "can be find in table",
+      "direction": "increase",
+      "human_per_million": 4.1,
+      "revised_per_million": 14.4,
+      "log_likelihood": 3.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "result demonstrate that our model",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 10.3,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "this paper be structure as",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 10.3,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "to assess the quality of",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 10.3,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "experimental result demonstrate that our",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 10.3,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "in the field of natural",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 10.3,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "between the source and target",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 10.3,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "to mitigate the impact of",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 10.3,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "to assess the effectiveness of",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 10.3,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "in order to address the",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 10.3,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "have show promising result in",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 10.3,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "enhance the performance of the",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 10.3,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "can be attribute to the",
+      "direction": "increase",
+      "human_per_million": 4.1,
+      "revised_per_million": 12.4,
+      "log_likelihood": 2.1,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "contribution can be summarize as",
+      "direction": "increase",
+      "human_per_million": 12.2,
+      "revised_per_million": 24.7,
+      "log_likelihood": 2.1,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "be worth note that the",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 8.2,
+      "log_likelihood": 2.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "be commonly refer to as",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 8.2,
+      "log_likelihood": 2.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "model be train use the",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 8.2,
+      "log_likelihood": 2.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "result demonstrate that our propose",
+      "direction": "increase",
+      "human_per_million": 2.0,
+      "revised_per_million": 8.2,
+      "log_likelihood": 2.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "the paper be organize as",
+      "direction": "decrease",
+      "human_per_million": 22.4,
+      "revised_per_million": 2.1,
+      "log_likelihood": 9.7,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "paper be organize as follow",
+      "direction": "decrease",
+      "human_per_million": 30.6,
+      "revised_per_million": 6.2,
+      "log_likelihood": 8.6,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "have be show to be",
+      "direction": "decrease",
+      "human_per_million": 20.4,
+      "revised_per_million": 2.1,
+      "log_likelihood": 8.5,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "it have be show that",
+      "direction": "decrease",
+      "human_per_million": 22.4,
+      "revised_per_million": 4.1,
+      "log_likelihood": 6.8,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "the good of our knowledge",
+      "direction": "decrease",
+      "human_per_million": 114.3,
+      "revised_per_million": 68.0,
+      "log_likelihood": 5.8,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "to the good of our",
+      "direction": "decrease",
+      "human_per_million": 114.3,
+      "revised_per_million": 70.0,
+      "log_likelihood": 5.2,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "of the paper be organize",
+      "direction": "decrease",
+      "human_per_million": 14.3,
+      "revised_per_million": 2.1,
+      "log_likelihood": 5.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "this work be as follow",
+      "direction": "decrease",
+      "human_per_million": 14.3,
+      "revised_per_million": 2.1,
+      "log_likelihood": 5.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "contribution of this work be",
+      "direction": "decrease",
+      "human_per_million": 24.5,
+      "revised_per_million": 8.2,
+      "log_likelihood": 4.1,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "contribution of our work be",
+      "direction": "decrease",
+      "human_per_million": 12.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 3.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "of this work be as",
+      "direction": "decrease",
+      "human_per_million": 12.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 3.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "the contribution of this paper",
+      "direction": "decrease",
+      "human_per_million": 12.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 3.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "contribution be summarize as follow",
+      "direction": "decrease",
+      "human_per_million": 16.3,
+      "revised_per_million": 4.1,
+      "log_likelihood": 3.8,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "contribution of this paper be",
+      "direction": "decrease",
+      "human_per_million": 24.5,
+      "revised_per_million": 10.3,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "result show that our model",
+      "direction": "decrease",
+      "human_per_million": 14.3,
+      "revised_per_million": 4.1,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "from the point of view",
+      "direction": "decrease",
+      "human_per_million": 10.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "the point of view of",
+      "direction": "decrease",
+      "human_per_million": 10.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "which be base on the",
+      "direction": "decrease",
+      "human_per_million": 10.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "it be not clear how",
+      "direction": "decrease",
+      "human_per_million": 10.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 2.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "that can be use to",
+      "direction": "decrease",
+      "human_per_million": 16.3,
+      "revised_per_million": 6.2,
+      "log_likelihood": 2.3,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "main contribution of our work",
+      "direction": "decrease",
+      "human_per_million": 12.2,
+      "revised_per_million": 4.1,
+      "log_likelihood": 2.1,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "be one of the most",
+      "direction": "decrease",
+      "human_per_million": 12.2,
+      "revised_per_million": 4.1,
+      "log_likelihood": 2.1,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "we conduct experiment on the",
+      "direction": "decrease",
+      "human_per_million": 12.2,
+      "revised_per_million": 4.1,
+      "log_likelihood": 2.1,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "on the performance of the",
+      "direction": "decrease",
+      "human_per_million": 12.2,
+      "revised_per_million": 4.1,
+      "log_likelihood": 2.1,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "contribution in this paper be",
+      "direction": "decrease",
+      "human_per_million": 8.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 1.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "we make the following contribution",
+      "direction": "decrease",
+      "human_per_million": 8.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 1.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "experimental result demonstrate the effectiveness",
+      "direction": "decrease",
+      "human_per_million": 8.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 1.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "an answer to the question",
+      "direction": "decrease",
+      "human_per_million": 8.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 1.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "for the purpose of this",
+      "direction": "decrease",
+      "human_per_million": 8.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 1.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "this be the first attempt",
+      "direction": "decrease",
+      "human_per_million": 8.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 1.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "be the first attempt to",
+      "direction": "decrease",
+      "human_per_million": 8.2,
+      "revised_per_million": 2.1,
+      "log_likelihood": 1.9,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "we be the first to",
+      "direction": "decrease",
+      "human_per_million": 34.7,
+      "revised_per_million": 20.6,
+      "log_likelihood": 1.8,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "the main contribution of our",
+      "direction": "decrease",
+      "human_per_million": 14.3,
+      "revised_per_million": 6.2,
+      "log_likelihood": 1.6,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "experimental result show that our",
+      "direction": "decrease",
+      "human_per_million": 10.2,
+      "revised_per_million": 4.1,
+      "log_likelihood": 1.3,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "to encourage the model to",
+      "direction": "decrease",
+      "human_per_million": 10.2,
+      "revised_per_million": 4.1,
+      "log_likelihood": 1.3,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "similar to the one use",
+      "direction": "decrease",
+      "human_per_million": 10.2,
+      "revised_per_million": 4.1,
+      "log_likelihood": 1.3,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "evaluate the performance of the",
+      "direction": "decrease",
+      "human_per_million": 10.2,
+      "revised_per_million": 4.1,
+      "log_likelihood": 1.3,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "main contribution of this work",
+      "direction": "decrease",
+      "human_per_million": 10.2,
+      "revised_per_million": 4.1,
+      "log_likelihood": 1.3,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "the main contribution of this",
+      "direction": "decrease",
+      "human_per_million": 24.5,
+      "revised_per_million": 14.4,
+      "log_likelihood": 1.3,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    },
+    {
+      "term": "effectiveness of the propose approach",
+      "direction": "decrease",
+      "human_per_million": 6.1,
+      "revised_per_million": 2.1,
+      "log_likelihood": 1.0,
+      "representation": "Lemmatized 5-gram, not a literal grammatical sentence",
+      "source_id": "S06",
+      "source_locator": "Appendix B.2, Table 8, controlled corpus"
+    }
+  ],
+  "reinhart_20_GPT_word_model_pairs": [
+    {
+      "term": "camaraderie",
+      "model": "GPT-4o-mini",
+      "model_to_human_rate_ratio": 171.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "camaraderie",
+      "model": "GPT-4o",
+      "model_to_human_rate_ratio": 162.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "tapestry",
+      "model": "GPT-4o-mini",
+      "model_to_human_rate_ratio": 147.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "tapestry",
+      "model": "GPT-4o",
+      "model_to_human_rate_ratio": 155.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "palpable",
+      "model": "GPT-4o-mini",
+      "model_to_human_rate_ratio": 145.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "intricate",
+      "model": "GPT-4o",
+      "model_to_human_rate_ratio": 119.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "grapple",
+      "model": "GPT-4o-mini",
+      "model_to_human_rate_ratio": 131.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "underscore",
+      "model": "GPT-4o",
+      "model_to_human_rate_ratio": 107.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "intricate",
+      "model": "GPT-4o-mini",
+      "model_to_human_rate_ratio": 129.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "unspoken",
+      "model": "GPT-4o",
+      "model_to_human_rate_ratio": 102.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "fleeting",
+      "model": "GPT-4o-mini",
+      "model_to_human_rate_ratio": 124.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "amidst",
+      "model": "GPT-4o",
+      "model_to_human_rate_ratio": 100.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "ignite",
+      "model": "GPT-4o-mini",
+      "model_to_human_rate_ratio": 122.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "palpable",
+      "model": "GPT-4o",
+      "model_to_human_rate_ratio": 95.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "vibrant",
+      "model": "GPT-4o-mini",
+      "model_to_human_rate_ratio": 92.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "solace",
+      "model": "GPT-4o",
+      "model_to_human_rate_ratio": 95.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "amidst",
+      "model": "GPT-4o-mini",
+      "model_to_human_rate_ratio": 90.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "fleeting",
+      "model": "GPT-4o",
+      "model_to_human_rate_ratio": 84.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "cacophony",
+      "model": "GPT-4o-mini",
+      "model_to_human_rate_ratio": 89.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    },
+    {
+      "term": "unravel",
+      "model": "GPT-4o",
+      "model_to_human_rate_ratio": 83.0,
+      "source_id": "S08",
+      "source_locator": "Preprint Appendix, Table 4",
+      "domain": "Mixed genres; not a biomedical-only word list"
+    }
+  ],
+  "matsui_filtered_figure1_records": [
+    {
+      "WORDs": "delve",
+      "Modified_Z_score": "107.748257",
+      "Number of records using the relevant words/phrases": "16045",
+      "Group": "1"
+    },
+    {
+      "WORDs": "underscore",
+      "Modified_Z_score": "54.02029314",
+      "Number of records using the relevant words/phrases": "124125",
+      "Group": "1"
+    },
+    {
+      "WORDs": "primarily",
+      "Modified_Z_score": "51.81327927",
+      "Number of records using the relevant words/phrases": "368663",
+      "Group": "1"
+    },
+    {
+      "WORDs": "meticulous",
+      "Modified_Z_score": "33.23501604",
+      "Number of records using the relevant words/phrases": "15136",
+      "Group": "1"
+    },
+    {
+      "WORDs": "boast",
+      "Modified_Z_score": "31.00705081",
+      "Number of records using the relevant words/phrases": "2277",
+      "Group": "1"
+    },
+    {
+      "WORDs": "commendable",
+      "Modified_Z_score": "27.44394119",
+      "Number of records using the relevant words/phrases": "1665",
+      "Group": "1"
+    },
+    {
+      "WORDs": "showcase",
+      "Modified_Z_score": "26.99316784",
+      "Number of records using the relevant words/phrases": "20800",
+      "Group": "1"
+    },
+    {
+      "WORDs": "surpass",
+      "Modified_Z_score": "25.0852111",
+      "Number of records using the relevant words/phrases": "27479",
+      "Group": "1"
+    },
+    {
+      "WORDs": "intricate",
+      "Modified_Z_score": "23.13437394",
+      "Number of records using the relevant words/phrases": "40679",
+      "Group": "1"
+    },
+    {
+      "WORDs": "tapestry",
+      "Modified_Z_score": "22.47044904",
+      "Number of records using the relevant words/phrases": "482",
+      "Group": "1"
+    },
+    {
+      "WORDs": "unlocking",
+      "Modified_Z_score": "22.22449723",
+      "Number of records using the relevant words/phrases": "5524",
+      "Group": "1"
+    },
+    {
+      "WORDs": "emphasize",
+      "Modified_Z_score": "21.70420186",
+      "Number of records using the relevant words/phrases": "254731",
+      "Group": "1"
+    },
+    {
+      "WORDs": "grapple",
+      "Modified_Z_score": "21.34537723",
+      "Number of records using the relevant words/phrases": "3383",
+      "Group": "1"
+    },
+    {
+      "WORDs": "intricacy",
+      "Modified_Z_score": "20.18166169",
+      "Number of records using the relevant words/phrases": "5961",
+      "Group": "1"
+    },
+    {
+      "WORDs": "promptly",
+      "Modified_Z_score": "18.51089059",
+      "Number of records using the relevant words/phrases": "22395",
+      "Group": "1"
+    },
+    {
+      "WORDs": "encompass",
+      "Modified_Z_score": "17.98623418",
+      "Number of records using the relevant words/phrases": "114241",
+      "Group": "1"
+    },
+    {
+      "WORDs": "necessitate",
+      "Modified_Z_score": "16.88535711",
+      "Number of records using the relevant words/phrases": "84921",
+      "Group": "1"
+    },
+    {
+      "WORDs": "deep dive",
+      "Modified_Z_score": "15.61604541",
+      "Number of records using the relevant words/phrases": "619",
+      "Group": "1"
+    },
+    {
+      "WORDs": "exceptional",
+      "Modified_Z_score": "15.48571946",
+      "Number of records using the relevant words/phrases": "45635",
+      "Group": "1"
+    },
+    {
+      "WORDs": "garner",
+      "Modified_Z_score": "14.81729099",
+      "Number of records using the relevant words/phrases": "17088",
+      "Group": "1"
+    },
+    {
+      "WORDs": "realm",
+      "Modified_Z_score": "13.87551012",
+      "Number of records using the relevant words/phrases": "16345",
+      "Group": "1"
+    },
+    {
+      "WORDs": "impressively",
+      "Modified_Z_score": "13.50678337",
+      "Number of records using the relevant words/phrases": "3838",
+      "Group": "1"
+    },
+    {
+      "WORDs": "groundbreaking",
+      "Modified_Z_score": "13.10400578",
+      "Number of records using the relevant words/phrases": "4913",
+      "Group": "1"
+    },
+    {
+      "WORDs": "profoundly",
+      "Modified_Z_score": "13.03006408",
+      "Number of records using the relevant words/phrases": "28449",
+      "Group": "1"
+    },
+    {
+      "WORDs": "comprehend",
+      "Modified_Z_score": "12.82625765",
+      "Number of records using the relevant words/phrases": "17405",
+      "Group": "1"
+    },
+    {
+      "WORDs": "leverage",
+      "Modified_Z_score": "12.80150448",
+      "Number of records using the relevant words/phrases": "81123",
+      "Group": "1"
+    },
+    {
+      "WORDs": "renowned",
+      "Modified_Z_score": "12.02315942",
+      "Number of records using the relevant words/phrases": "5693",
+      "Group": "1"
+    },
+    {
+      "WORDs": "pivotal",
+      "Modified_Z_score": "11.51444431",
+      "Number of records using the relevant words/phrases": "133265",
+      "Group": "1"
+    },
+    {
+      "WORDs": "methodically",
+      "Modified_Z_score": "11.28726936",
+      "Number of records using the relevant words/phrases": "1313",
+      "Group": "1"
+    },
+    {
+      "WORDs": "noteworthy",
+      "Modified_Z_score": "11.15351176",
+      "Number of records using the relevant words/phrases": "39685",
+      "Group": "1"
+    },
+    {
+      "WORDs": "bolster",
+      "Modified_Z_score": "11.07192523",
+      "Number of records using the relevant words/phrases": "11373",
+      "Group": "1"
+    },
+    {
+      "WORDs": "unveil",
+      "Modified_Z_score": "10.85568805",
+      "Number of records using the relevant words/phrases": "52374",
+      "Group": "1"
+    },
+    {
+      "WORDs": "prowess",
+      "Modified_Z_score": "10.7915811",
+      "Number of records using the relevant words/phrases": "1114",
+      "Group": "1"
+    },
+    {
+      "WORDs": "advancement",
+      "Modified_Z_score": "10.61799748",
+      "Number of records using the relevant words/phrases": "126186",
+      "Group": "1"
+    },
+    {
+      "WORDs": "transformative",
+      "Modified_Z_score": "9.929624917",
+      "Number of records using the relevant words/phrases": "11764",
+      "Group": "1"
+    },
+    {
+      "WORDs": "exercise caution",
+      "Modified_Z_score": "9.528593993",
+      "Number of records using the relevant words/phrases": "1184",
+      "Group": "1"
+    },
+    {
+      "WORDs": "seamlessly",
+      "Modified_Z_score": "8.711098012",
+      "Number of records using the relevant words/phrases": "4744",
+      "Group": "1"
+    },
+    {
+      "WORDs": "nuanced",
+      "Modified_Z_score": "8.523918584",
+      "Number of records using the relevant words/phrases": "15995",
+      "Group": "1"
+    },
+    {
+      "WORDs": "notably",
+      "Modified_Z_score": "8.099806035",
+      "Number of records using the relevant words/phrases": "236220",
+      "Group": "1"
+    },
+    {
+      "WORDs": "scrutinize",
+      "Modified_Z_score": "7.98577603",
+      "Number of records using the relevant words/phrases": "14722",
+      "Group": "1"
+    },
+    {
+      "WORDs": "embark",
+      "Modified_Z_score": "7.936001878",
+      "Number of records using the relevant words/phrases": "5845",
+      "Group": "1"
+    },
+    {
+      "WORDs": "complex",
+      "Modified_Z_score": "7.701170184",
+      "Number of records using the relevant words/phrases": "1610661",
+      "Group": "1"
+    },
+    {
+      "WORDs": "excel",
+      "Modified_Z_score": "7.63780384",
+      "Number of records using the relevant words/phrases": "17729",
+      "Group": "1"
+    },
+    {
+      "WORDs": "invaluable",
+      "Modified_Z_score": "7.613253431",
+      "Number of records using the relevant words/phrases": "19553",
+      "Group": "1"
+    },
+    {
+      "WORDs": "crucial",
+      "Modified_Z_score": "7.550767067",
+      "Number of records using the relevant words/phrases": "576555",
+      "Group": "1"
+    },
+    {
+      "WORDs": "testament",
+      "Modified_Z_score": "7.471570474",
+      "Number of records using the relevant words/phrases": "902",
+      "Group": "1"
+    },
+    {
+      "WORDs": "ethical consideration",
+      "Modified_Z_score": "7.405451263",
+      "Number of records using the relevant words/phrases": "8802",
+      "Group": "1"
+    },
+    {
+      "WORDs": "well-rounded",
+      "Modified_Z_score": "7.321390357",
+      "Number of records using the relevant words/phrases": "623",
+      "Group": "1"
+    },
+    {
+      "WORDs": "revolutionize",
+      "Modified_Z_score": "7.143850008",
+      "Number of records using the relevant words/phrases": "32593",
+      "Group": "1"
+    },
+    {
+      "WORDs": "ingenious",
+      "Modified_Z_score": "7.12609672",
+      "Number of records using the relevant words/phrases": "2136",
+      "Group": "1"
+    },
+    {
+      "WORDs": "offer",
+      "Modified_Z_score": "7.046209842",
+      "Number of records using the relevant words/phrases": "779246",
+      "Group": "1"
+    },
+    {
+      "WORDs": "expansive",
+      "Modified_Z_score": "7.01657809",
+      "Number of records using the relevant words/phrases": "6847",
+      "Group": "1"
+    },
+    {
+      "WORDs": "actionable",
+      "Modified_Z_score": "6.939347206",
+      "Number of records using the relevant words/phrases": "16013",
+      "Group": "1"
+    },
+    {
+      "WORDs": "valuable",
+      "Modified_Z_score": "6.934451166",
+      "Number of records using the relevant words/phrases": "345639",
+      "Group": "1"
+    },
+    {
+      "WORDs": "particularly",
+      "Modified_Z_score": "6.875013422",
+      "Number of records using the relevant words/phrases": "862961",
+      "Group": "1"
+    },
+    {
+      "WORDs": "endeavor",
+      "Modified_Z_score": "6.845814696",
+      "Number of records using the relevant words/phrases": "21266",
+      "Group": "1"
+    },
+    {
+      "WORDs": "effectively",
+      "Modified_Z_score": "6.53336556",
+      "Number of records using the relevant words/phrases": "460855",
+      "Group": "1"
+    },
+    {
+      "WORDs": "thereby",
+      "Modified_Z_score": "6.479995111",
+      "Number of records using the relevant words/phrases": "353807",
+      "Group": "1"
+    },
+    {
+      "WORDs": "foster",
+      "Modified_Z_score": "6.451498993",
+      "Number of records using the relevant words/phrases": "74189",
+      "Group": "1"
+    },
+    {
+      "WORDs": "employ",
+      "Modified_Z_score": "6.432305596",
+      "Number of records using the relevant words/phrases": "724743",
+      "Group": "1"
+    },
+    {
+      "WORDs": "utilization",
+      "Modified_Z_score": "6.287491299",
+      "Number of records using the relevant words/phrases": "290925",
+      "Group": "1"
+    },
+    {
+      "WORDs": "game changer",
+      "Modified_Z_score": "6.276978437",
+      "Number of records using the relevant words/phrases": "1909",
+      "Group": "1"
+    },
+    {
+      "WORDs": "predominantly",
+      "Modified_Z_score": "6.205541695",
+      "Number of records using the relevant words/phrases": "230799",
+      "Group": "1"
+    },
+    {
+      "WORDs": "transcend",
+      "Modified_Z_score": "5.936374298",
+      "Number of records using the relevant words/phrases": "4893",
+      "Group": "1"
+    },
+    {
+      "WORDs": "navigate",
+      "Modified_Z_score": "5.915347658",
+      "Number of records using the relevant words/phrases": "39505",
+      "Group": "1"
+    },
+    {
+      "WORDs": "multifaceted",
+      "Modified_Z_score": "5.887963275",
+      "Number of records using the relevant words/phrases": "49253",
+      "Group": "1"
+    },
+    {
+      "WORDs": "essence",
+      "Modified_Z_score": "5.80589775",
+      "Number of records using the relevant words/phrases": "11524",
+      "Group": "1"
+    },
+    {
+      "WORDs": "knowledge gap",
+      "Modified_Z_score": "5.759547807",
+      "Number of records using the relevant words/phrases": "32952",
+      "Group": "1"
+    },
+    {
+      "WORDs": "align",
+      "Modified_Z_score": "5.63563175",
+      "Number of records using the relevant words/phrases": "103403",
+      "Group": "1"
+    },
+    {
+      "WORDs": "subsequently",
+      "Modified_Z_score": "5.535820636",
+      "Number of records using the relevant words/phrases": "388534",
+      "Group": "1"
+    },
+    {
+      "WORDs": "essential",
+      "Modified_Z_score": "5.485751473",
+      "Number of records using the relevant words/phrases": "915763",
+      "Group": "1"
+    },
+    {
+      "WORDs": "strategically",
+      "Modified_Z_score": "5.465065337",
+      "Number of records using the relevant words/phrases": "9160",
+      "Group": "1"
+    },
+    {
+      "WORDs": "additionally",
+      "Modified_Z_score": "5.426126412",
+      "Number of records using the relevant words/phrases": "648274",
+      "Group": "1"
+    },
+    {
+      "WORDs": "exhibit",
+      "Modified_Z_score": "5.256117672",
+      "Number of records using the relevant words/phrases": "1386494",
+      "Group": "1"
+    },
+    {
+      "WORDs": "innovative",
+      "Modified_Z_score": "5.184299234",
+      "Number of records using the relevant words/phrases": "164030",
+      "Group": "1"
+    },
+    {
+      "WORDs": "foundation",
+      "Modified_Z_score": "5.148347826",
+      "Number of records using the relevant words/phrases": "146692",
+      "Group": "1"
+    },
+    {
+      "WORDs": "harness",
+      "Modified_Z_score": "5.01586183",
+      "Number of records using the relevant words/phrases": "39825",
+      "Group": "1"
+    },
+    {
+      "WORDs": "comprehensive",
+      "Modified_Z_score": "4.878269261",
+      "Number of records using the relevant words/phrases": "592107",
+      "Group": "1"
+    },
+    {
+      "WORDs": "enhance",
+      "Modified_Z_score": "4.865339129",
+      "Number of records using the relevant words/phrases": "1859012",
+      "Group": "1"
+    },
+    {
+      "WORDs": "outperform",
+      "Modified_Z_score": "4.699341927",
+      "Number of records using the relevant words/phrases": "91957",
+      "Group": "1"
+    },
+    {
+      "WORDs": "deeper",
+      "Modified_Z_score": "4.494774608",
+      "Number of records using the relevant words/phrases": "76106",
+      "Group": "1"
+    },
+    {
+      "WORDs": "ultimately",
+      "Modified_Z_score": "4.382343221",
+      "Number of records using the relevant words/phrases": "183638",
+      "Group": "1"
+    },
+    {
+      "WORDs": "shed light",
+      "Modified_Z_score": "4.35320156",
+      "Number of records using the relevant words/phrases": "84170",
+      "Group": "1"
+    },
+    {
+      "WORDs": "vital role",
+      "Modified_Z_score": "4.274797788",
+      "Number of records using the relevant words/phrases": "40824",
+      "Group": "1"
+    },
+    {
+      "WORDs": "address",
+      "Modified_Z_score": "4.268320313",
+      "Number of records using the relevant words/phrases": "906912",
+      "Group": "1"
+    },
+    {
+      "WORDs": "thoughtfully",
+      "Modified_Z_score": "4.240821839",
+      "Number of records using the relevant words/phrases": "1035",
+      "Group": "1"
+    },
+    {
+      "WORDs": "further research",
+      "Modified_Z_score": "4.214348403",
+      "Number of records using the relevant words/phrases": "188812",
+      "Group": "0"
+    },
+    {
+      "WORDs": "thoroughly",
+      "Modified_Z_score": "4.131096212",
+      "Number of records using the relevant words/phrases": "53154",
+      "Group": "1"
+    },
+    {
+      "WORDs": "juxtapose",
+      "Modified_Z_score": "4.055351907",
+      "Number of records using the relevant words/phrases": "4666",
+      "Group": "1"
+    },
+    {
+      "WORDs": "interplay",
+      "Modified_Z_score": "3.987253508",
+      "Number of records using the relevant words/phrases": "112430",
+      "Group": "1"
+    },
+    {
+      "WORDs": "insight",
+      "Modified_Z_score": "3.986100381",
+      "Number of records using the relevant words/phrases": "839913",
+      "Group": "1"
+    },
+    {
+      "WORDs": "journey",
+      "Modified_Z_score": "3.968289684",
+      "Number of records using the relevant words/phrases": "27336",
+      "Group": "1"
+    },
+    {
+      "WORDs": "elucidate",
+      "Modified_Z_score": "3.940339883",
+      "Number of records using the relevant words/phrases": "458892",
+      "Group": "1"
+    },
+    {
+      "WORDs": "intriguing",
+      "Modified_Z_score": "3.784874681",
+      "Number of records using the relevant words/phrases": "36645",
+      "Group": "1"
+    },
+    {
+      "WORDs": "scholarly",
+      "Modified_Z_score": "3.748807942",
+      "Number of records using the relevant words/phrases": "10918",
+      "Group": "1"
+    },
+    {
+      "WORDs": "in summary",
+      "Modified_Z_score": "3.683234831",
+      "Number of records using the relevant words/phrases": "131170",
+      "Group": "1"
+    },
+    {
+      "WORDs": "compellingly",
+      "Modified_Z_score": "3.673267834",
+      "Number of records using the relevant words/phrases": "320",
+      "Group": "1"
+    },
+    {
+      "WORDs": "aim to",
+      "Modified_Z_score": "3.660987081",
+      "Number of records using the relevant words/phrases": "1835378",
+      "Group": "0"
+    },
+    {
+      "WORDs": "excellently",
+      "Modified_Z_score": "3.6485054",
+      "Number of records using the relevant words/phrases": "2038",
+      "Group": "1"
+    },
+    {
+      "WORDs": "unearth",
+      "Modified_Z_score": "3.613687",
+      "Number of records using the relevant words/phrases": "2357",
+      "Group": "1"
+    },
+    {
+      "WORDs": "effortlessly",
+      "Modified_Z_score": "3.607885873",
+      "Number of records using the relevant words/phrases": "941",
+      "Group": "1"
+    },
+    {
+      "WORDs": "accurately",
+      "Modified_Z_score": "3.588036913",
+      "Number of records using the relevant words/phrases": "221987",
+      "Group": "1"
+    },
+    {
+      "WORDs": "significant",
+      "Modified_Z_score": "3.561082912",
+      "Number of records using the relevant words/phrases": "4394084",
+      "Group": "1"
+    },
+    {
+      "WORDs": "highlight",
+      "Modified_Z_score": "3.543562871",
+      "Number of records using the relevant words/phrases": "1002509",
+      "Group": "1"
+    },
+    {
+      "WORDs": "capability",
+      "Modified_Z_score": "3.52856504",
+      "Number of records using the relevant words/phrases": "261570",
+      "Group": "1"
+    },
+    {
+      "WORDs": "purpose of",
+      "Modified_Z_score": "-3.550059511",
+      "Number of records using the relevant words/phrases": "729763",
+      "Group": "0"
+    },
+    {
+      "WORDs": "end of",
+      "Modified_Z_score": "-3.792334772",
+      "Number of records using the relevant words/phrases": "375641",
+      "Group": "0"
+    },
+    {
+      "WORDs": "to determine",
+      "Modified_Z_score": "-4.211109545",
+      "Number of records using the relevant words/phrases": "1584540",
+      "Group": "0"
+    },
+    {
+      "WORDs": "results suggest",
+      "Modified_Z_score": "-4.569369774",
+      "Number of records using the relevant words/phrases": "748688",
+      "Group": "0"
+    },
+    {
+      "WORDs": "hypothesis",
+      "Modified_Z_score": "-4.5866",
+      "Number of records using the relevant words/phrases": "570580",
+      "Group": "0"
+    },
+    {
+      "WORDs": "all patients",
+      "Modified_Z_score": "-8.211637737",
+      "Number of records using the relevant words/phrases": "513230",
+      "Group": "0"
+    },
+    {
+      "WORDs": "treatment of",
+      "Modified_Z_score": "-9.617889576",
+      "Number of records using the relevant words/phrases": "1621352",
+      "Group": "0"
+    }
+  ]
+}

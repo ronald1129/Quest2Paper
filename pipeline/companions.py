@@ -46,8 +46,7 @@ def describe(stream):
         print("  Destination", destination(key).relative_to(Path.home()), file=stream)
     if not pending:
         print("All public companion skill files are present.", file=stream)
-    if not (Path.home()/".codex/skills/humanize-scientific-writing/SKILL.md").is_file():
-        print("Manual dependency for full production: humanize-scientific-writing.", file=stream)
+    print("Included with Quest2Paper: humanize-scientific-writing and ai-figure-design. Run scripts/doctor.py to verify them.", file=stream)
     return pending
 
 

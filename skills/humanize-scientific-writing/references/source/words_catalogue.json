@@ -1,0 +1,3853 @@
+{
+  "use": "Review triggers, never a replacement blacklist",
+  "entries": [
+    {
+      "term": "address",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 4.268320313,
+            "records_count_in_released_file": 906912,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 6, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 338.7,
+            "revised_per_million": 1112.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "align",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.63563175,
+            "records_count_in_released_file": 103403,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "boast",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 31.00705081,
+            "records_count_in_released_file": 2277,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "bolster",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 11.07192523,
+            "records_count_in_released_file": 11373,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S04",
+          "locator": "Methods, final term set",
+          "evidence_type": "selected_term_family_with_observational_trends",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "catalyze",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "comprehend",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 12.82625765,
+            "records_count_in_released_file": 17405,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "delve",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 107.748257,
+            "records_count_in_released_file": 16045,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 0.58,
+            "opm_2024": 8.5,
+            "percent_increase_reported": 1374.92
+          }
+        },
+        {
+          "source_id": "S04",
+          "locator": "Methods, final term set",
+          "evidence_type": "selected_term_family_with_observational_trends",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "elucidate",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.940339883,
+            "records_count_in_released_file": 458892,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "embark",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.936001878,
+            "records_count_in_released_file": 5845,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "emerge",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "employ",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 6.432305596,
+            "records_count_in_released_file": 724743,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 6, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 222.4,
+            "revised_per_million": 782.9
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "emphasize",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 21.70420186,
+            "records_count_in_released_file": 254731,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "encompass",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 17.98623418,
+            "records_count_in_released_file": 114241,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 6, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 14.3,
+            "revised_per_million": 276.1
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "endeavor",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 6.845814696,
+            "records_count_in_released_file": 21266,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "enhance",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 4.865339129,
+            "records_count_in_released_file": 1859012,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 6, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 197.9,
+            "revised_per_million": 1306.2
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "excel",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.63780384,
+            "records_count_in_released_file": 17729,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "exhibit",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.256117672,
+            "records_count_in_released_file": 1386494,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "explore",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "facilitate",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "fortify",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "foster",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 6.451498993,
+            "records_count_in_released_file": 74189,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S04",
+          "locator": "Methods, final term set",
+          "evidence_type": "selected_term_family_with_observational_trends",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "garner",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 14.81729099,
+            "records_count_in_released_file": 17088,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "grapple",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 21.34537723,
+            "records_count_in_released_file": 3383,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o-mini",
+            "model_to_human_rate_ratio": 131.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "harness",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.01586183,
+            "records_count_in_released_file": 39825,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "highlight",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.543562871,
+            "records_count_in_released_file": 1002509,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "illuminate",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "integrate",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "interplay",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.987253508,
+            "records_count_in_released_file": 112430,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S04",
+          "locator": "Methods, final term set",
+          "evidence_type": "selected_term_family_with_observational_trends",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "juxtapose",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 4.055351907,
+            "records_count_in_released_file": 4666,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "leverage",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 12.80150448,
+            "records_count_in_released_file": 81123,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "navigate",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.915347658,
+            "records_count_in_released_file": 39505,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "necessitate",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 16.88535711,
+            "records_count_in_released_file": 84921,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "offer",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.046209842,
+            "records_count_in_released_file": 779246,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "outperform",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 4.699341927,
+            "records_count_in_released_file": 91957,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "revolutionize",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.143850008,
+            "records_count_in_released_file": 32593,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "scrutinize",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.98577603,
+            "records_count_in_released_file": 14722,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "showcase",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 26.99316784,
+            "records_count_in_released_file": 20800,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S04",
+          "locator": "Methods, final term set",
+          "evidence_type": "selected_term_family_with_observational_trends",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "surpass",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 25.0852111,
+            "records_count_in_released_file": 27479,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "transform",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "transcend",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.936374298,
+            "records_count_in_released_file": 4893,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "underscore",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 54.02029314,
+            "records_count_in_released_file": 124125,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 7.42,
+            "opm_2024": 36.4,
+            "percent_increase_reported": 390.65
+          }
+        },
+        {
+          "source_id": "S04",
+          "locator": "Methods, final term set",
+          "evidence_type": "selected_term_family_with_observational_trends",
+          "metric": null
+        },
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o",
+            "model_to_human_rate_ratio": 107.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "unearth",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.613687,
+            "records_count_in_released_file": 2357,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "unveil",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Verbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 10.85568805,
+            "records_count_in_released_file": 52374,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S04",
+          "locator": "Methods, final term set",
+          "evidence_type": "selected_term_family_with_observational_trends",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Verbs",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "actionable",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 6.939347206,
+            "records_count_in_released_file": 16013,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "commendable",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 27.44394119,
+            "records_count_in_released_file": 1665,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "complex",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.701170184,
+            "records_count_in_released_file": 1610661,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "comprehensive",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 4.878269261,
+            "records_count_in_released_file": 592107,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 5, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 104.1,
+            "revised_per_million": 379.1
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "critical",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "crucial",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.550767067,
+            "records_count_in_released_file": 576555,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 5, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 112.2,
+            "revised_per_million": 387.3
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "deeper",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 4.494774608,
+            "records_count_in_released_file": 76106,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "essential",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.485751473,
+            "records_count_in_released_file": 915763,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "exceptional",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 15.48571946,
+            "records_count_in_released_file": 45635,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "exhaustive",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "expansive",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.01657809,
+            "records_count_in_released_file": 6847,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "fresh",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "fundamental",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "groundbreaking",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 13.10400578,
+            "records_count_in_released_file": 4913,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 0.87,
+            "opm_2024": 3.75,
+            "percent_increase_reported": 330.42
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "ingenious",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.12609672,
+            "records_count_in_released_file": 2136,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "innovative",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.184299234,
+            "records_count_in_released_file": 164030,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "intricate",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 23.13437394,
+            "records_count_in_released_file": 40679,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 6.22,
+            "opm_2024": 44.22,
+            "percent_increase_reported": 611.24
+          }
+        },
+        {
+          "source_id": "S04",
+          "locator": "Methods, final term set",
+          "evidence_type": "selected_term_family_with_observational_trends",
+          "metric": null
+        },
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o",
+            "model_to_human_rate_ratio": 119.0
+          }
+        },
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o-mini",
+            "model_to_human_rate_ratio": 129.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "intriguing",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.784874681,
+            "records_count_in_released_file": 36645,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "invaluable",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.613253431,
+            "records_count_in_released_file": 19553,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "meticulous",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 33.23501604,
+            "records_count_in_released_file": 15136,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S04",
+          "locator": "Methods, final term set",
+          "evidence_type": "selected_term_family_with_observational_trends",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "multifaceted",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.887963275,
+            "records_count_in_released_file": 49253,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "noteworthy",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 11.15351176,
+            "records_count_in_released_file": 39685,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "nuanced",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 8.523918584,
+            "records_count_in_released_file": 15995,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "pivotal",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 11.51444431,
+            "records_count_in_released_file": 133265,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S04",
+          "locator": "Methods, final term set",
+          "evidence_type": "selected_term_family_with_observational_trends",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "potent",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "potential",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "renowned",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 12.02315942,
+            "records_count_in_released_file": 5693,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "significant",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.561082912,
+            "records_count_in_released_file": 4394084,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 5, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 212.2,
+            "revised_per_million": 684.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "transformative",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 9.929624917,
+            "records_count_in_released_file": 11764,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "unlocking",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 22.22449723,
+            "records_count_in_released_file": 5524,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "valuable",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 6.934451166,
+            "records_count_in_released_file": 345639,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 5, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 42.9,
+            "revised_per_million": 206.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "versatile",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "well-rounded",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adjectives",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.321390357,
+            "records_count_in_released_file": 623,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adjectives",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "accurately",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.588036913,
+            "records_count_in_released_file": 221987,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 7, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 49.0,
+            "revised_per_million": 204.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "additionally",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.426126412,
+            "records_count_in_released_file": 648274,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 7, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 140.8,
+            "revised_per_million": 815.9
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "aptly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "compellingly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.673267834,
+            "records_count_in_released_file": 320,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "effectively",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 6.53336556,
+            "records_count_in_released_file": 460855,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 7, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 126.5,
+            "revised_per_million": 488.3
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "effortlessly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.607885873,
+            "records_count_in_released_file": 941,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "excellently",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.6485054,
+            "records_count_in_released_file": 2038,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "impressively",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 13.50678337,
+            "records_count_in_released_file": 3838,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "lucidly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "methodically",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 11.28726936,
+            "records_count_in_released_file": 1313,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "notably",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 8.099806035,
+            "records_count_in_released_file": 236220,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 7, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 36.7,
+            "revised_per_million": 269.9
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "particularly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 6.875013422,
+            "records_count_in_released_file": 862961,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 7, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 104.1,
+            "revised_per_million": 329.6
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "predominantly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 6.205541695,
+            "records_count_in_released_file": 230799,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "primarily",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 51.81327927,
+            "records_count_in_released_file": 368663,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 7, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 57.1,
+            "revised_per_million": 274.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "profoundly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 13.03006408,
+            "records_count_in_released_file": 28449,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "promptly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 18.51089059,
+            "records_count_in_released_file": 22395,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "reportedly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "scholarly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.748807942,
+            "records_count_in_released_file": 10918,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "seamlessly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 8.711098012,
+            "records_count_in_released_file": 4744,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "strategically",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.465065337,
+            "records_count_in_released_file": 9160,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "subsequently",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.535820636,
+            "records_count_in_released_file": 388534,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 7, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 53.1,
+            "revised_per_million": 309.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "thereby",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 6.479995111,
+            "records_count_in_released_file": 353807,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "thoroughly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 4.131096212,
+            "records_count_in_released_file": 53154,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "thoughtfully",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 4.240821839,
+            "records_count_in_released_file": 1035,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "ultimately",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 4.382343221,
+            "records_count_in_released_file": 183638,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "undoubtedly",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Adverbs",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Adverbs",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "advancement",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 10.61799748,
+            "records_count_in_released_file": 126186,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 4, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 12.2,
+            "revised_per_million": 216.3
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "capability",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.52856504,
+            "records_count_in_released_file": 261570,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "captive complexity",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "exclude_pending_source_reconciliation",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false,
+      "source_anomaly": "Published Table 1 joins captive complexity; repository filenames contain captive and complexity separately. Literal published entry retained; no silent split."
+    },
+    {
+      "term": "ecosystem",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "enhancement",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "essence",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.80589775,
+            "records_count_in_released_file": 11524,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "finding",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "foundation",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.148347826,
+            "records_count_in_released_file": 146692,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "insight",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.986100381,
+            "records_count_in_released_file": 839913,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "intricacy",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 20.18166169,
+            "records_count_in_released_file": 5961,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "journey",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.968289684,
+            "records_count_in_released_file": 27336,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "landscape",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "milestone",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "pipeline",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "prowess",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 10.7915811,
+            "records_count_in_released_file": 1114,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "realm",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 13.87551012,
+            "records_count_in_released_file": 16345,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 2.25,
+            "opm_2024": 10.85,
+            "percent_increase_reported": 381.1
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 4, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 12.2,
+            "revised_per_million": 171.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "significance",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "soil",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "tapestry",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 22.47044904,
+            "records_count_in_released_file": 482,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o-mini",
+            "model_to_human_rate_ratio": 147.0
+          }
+        },
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o",
+            "model_to_human_rate_ratio": 155.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "testament",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.471570474,
+            "records_count_in_released_file": 902,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "thought",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "understanding",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "utilization",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Nouns",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 6.287491299,
+            "records_count_in_released_file": 290925,
+            "threshold": 3.5
+          }
+        },
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 4, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 12.2,
+            "revised_per_million": 156.6
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Nouns",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "deep dive",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Phrases",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 15.61604541,
+            "records_count_in_released_file": 619,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Phrases",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "driving force",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Phrases",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Phrases",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "ethical consideration",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Phrases",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 7.405451263,
+            "records_count_in_released_file": 8802,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Phrases",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "exercise caution",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Phrases",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 9.528593993,
+            "records_count_in_released_file": 1184,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Phrases",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "game changer",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Phrases",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 6.276978437,
+            "records_count_in_released_file": 1909,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Phrases",
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "in addition",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Phrases",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Phrases",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "in summary",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Phrases",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 3.683234831,
+            "records_count_in_released_file": 131170,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Phrases",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "knowledge gap",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Phrases",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 5.759547807,
+            "records_count_in_released_file": 32952,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Phrases",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "shed light",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Phrases",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 4.35320156,
+            "records_count_in_released_file": 84170,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Phrases",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "vital role",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "locator": "Table 1, Phrases",
+          "evidence_type": "review_candidate_with_optional_filtered_score",
+          "metric": {
+            "modified_z_2024": 4.274797788,
+            "records_count_in_released_file": 40824,
+            "threshold": 3.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "source_pos_category": "Phrases",
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "delves",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 0.21,
+            "opm_2024": 14.38,
+            "percent_increase_reported": 6697.14
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "delved",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 0.12,
+            "opm_2024": 2.9,
+            "percent_increase_reported": 2240.47
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "delving",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 0.12,
+            "opm_2024": 2.38,
+            "percent_increase_reported": 1816.83
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "showcasing",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 0.59,
+            "opm_2024": 8.79,
+            "percent_increase_reported": 1396.03
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "boasts",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 0.11,
+            "opm_2024": 1.15,
+            "percent_increase_reported": 918.18
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "underscores",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 4.5,
+            "opm_2024": 45.19,
+            "percent_increase_reported": 903.61
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "comprehending",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 0.56,
+            "opm_2024": 5.58,
+            "percent_increase_reported": 898.95
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "intricacies",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 0.6,
+            "opm_2024": 5.22,
+            "percent_increase_reported": 772.85
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "surpassing",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 1.37,
+            "opm_2024": 10.5,
+            "percent_increase_reported": 667.48
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "underscoring",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 2.7,
+            "opm_2024": 17.17,
+            "percent_increase_reported": 536.94
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "garnered",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 2.44,
+            "opm_2024": 13.13,
+            "percent_increase_reported": 437.19
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "showcases",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 0.82,
+            "opm_2024": 4.31,
+            "percent_increase_reported": 422.45
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "emphasizing",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 8.3,
+            "opm_2024": 41.27,
+            "percent_increase_reported": 397.12
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "surpasses",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 0.85,
+            "opm_2024": 3.96,
+            "percent_increase_reported": 367.55
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "advancements",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 12.49,
+            "opm_2024": 47.17,
+            "percent_increase_reported": 277.59
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "aligns",
+      "evidence": [
+        {
+          "source_id": "S07",
+          "locator": "Appendix A, Table 2",
+          "evidence_type": "historical_growth_and_controlled_overuse",
+          "metric": {
+            "opm_2020": 1.55,
+            "opm_2024": 5.68,
+            "percent_increase_reported": 266.97
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "heighten",
+      "evidence": [
+        {
+          "source_id": "S04",
+          "locator": "Methods, final term set",
+          "evidence_type": "selected_term_family_with_observational_trends",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "nuance",
+      "evidence": [
+        {
+          "source_id": "S04",
+          "locator": "Methods, final term set",
+          "evidence_type": "selected_term_family_with_observational_trends",
+          "metric": null
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "study",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 4, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 879.5,
+            "revised_per_million": 2249.8
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "approach",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 4, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 1389.7,
+            "revised_per_million": 2565.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "challenge",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 4, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 397.9,
+            "revised_per_million": 1079.6
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "research",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 4, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 757.1,
+            "revised_per_million": 1514.3
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "process",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 4, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 518.3,
+            "revised_per_million": 991.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "instance",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 4, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 546.9,
+            "revised_per_million": 956.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "methodology",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 4, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 124.5,
+            "revised_per_million": 344.1
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "various",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 5, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 461.2,
+            "revised_per_million": 1473.1
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "distinct",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 5, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 65.3,
+            "revised_per_million": 304.9
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "primary",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 5, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 55.1,
+            "revised_per_million": 276.1
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "specific",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 5, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 834.6,
+            "revised_per_million": 1403.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "superior",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 5, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 16.3,
+            "revised_per_million": 140.1
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "notable",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 5, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 34.7,
+            "revised_per_million": 179.2
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "utilize",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 6, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 257.1,
+            "revised_per_million": 1905.7
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "involve",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 6, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 240.8,
+            "revised_per_million": 1291.8
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "introduce",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 6, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 691.8,
+            "revised_per_million": 1633.8
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "assess",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 6, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 122.4,
+            "revised_per_million": 587.2
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "demonstrate",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 6, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 351.0,
+            "revised_per_million": 953.9
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": true
+    },
+    {
+      "term": "incorporate",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 6, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 242.8,
+            "revised_per_million": 729.3
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "initially",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 7, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 12.2,
+            "revised_per_million": 255.5
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "solely",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 7, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 38.8,
+            "revised_per_million": 224.6
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "furthermore",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "locator": "Appendix B.1, Table 7, controlled corpus",
+          "evidence_type": "controlled_revision_enrichment",
+          "metric": {
+            "human_per_million": 159.2,
+            "revised_per_million": 418.2
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "camaraderie",
+      "evidence": [
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o-mini",
+            "model_to_human_rate_ratio": 171.0
+          }
+        },
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o",
+            "model_to_human_rate_ratio": 162.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "palpable",
+      "evidence": [
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o-mini",
+            "model_to_human_rate_ratio": 145.0
+          }
+        },
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o",
+            "model_to_human_rate_ratio": 95.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "unspoken",
+      "evidence": [
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o",
+            "model_to_human_rate_ratio": 102.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "fleeting",
+      "evidence": [
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o-mini",
+            "model_to_human_rate_ratio": 124.0
+          }
+        },
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o",
+            "model_to_human_rate_ratio": 84.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "amidst",
+      "evidence": [
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o",
+            "model_to_human_rate_ratio": 100.0
+          }
+        },
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o-mini",
+            "model_to_human_rate_ratio": 90.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "ignite",
+      "evidence": [
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o-mini",
+            "model_to_human_rate_ratio": 122.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    },
+    {
+      "term": "vibrant",
+      "evidence": [
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o-mini",
+            "model_to_human_rate_ratio": 92.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "solace",
+      "evidence": [
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o",
+            "model_to_human_rate_ratio": 95.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "cacophony",
+      "evidence": [
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o-mini",
+            "model_to_human_rate_ratio": 89.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "higher_if_rhetorical",
+      "technical_protection": false
+    },
+    {
+      "term": "unravel",
+      "evidence": [
+        {
+          "source_id": "S08",
+          "locator": "Preprint Appendix, Table 4",
+          "evidence_type": "cross_genre_model_specific_overuse",
+          "metric": {
+            "model": "GPT-4o",
+            "model_to_human_rate_ratio": 83.0
+          }
+        }
+      ],
+      "default_action": "review_context",
+      "automatic_replacement": false,
+      "editing_priority": "context_only",
+      "technical_protection": false
+    }
+  ],
+  "source_anomalies": [
+    "Published Table 1 joins captive complexity; repository filenames contain captive and complexity separately. Literal published entry retained; no silent split."
+  ]
+}

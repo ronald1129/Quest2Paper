@@ -24,6 +24,8 @@ def offline_skills(request, tmp_path_factory):
         patch.setenv("USERPROFILE", str(base))
         for task, defaults in skills.TASK_SKILLS.items():
             for source in defaults:
+                if source.startswith("skills/"):
+                    continue
                 name = Path(source).parent.name
                 path = base / ".codex/skills" / name / "SKILL.md"
                 path.parent.mkdir(parents=True, exist_ok=True)

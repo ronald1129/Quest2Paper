@@ -19,6 +19,10 @@ For setup requests, use the read-only inventory in `scripts/doctor.py`. For dist
 
 Before a new project, run `python -B scripts/setup_skills.py --check` from the skill directory. Show the user the missing repositories, revisions, roles and destinations from [Credits and dependencies](docs/CREDITS.md). Ask which to download now, with a skip option. Never assume approval from a request to run research. Only after explicit consent, use `python -B scripts/setup_skills.py --approve` followed by the approved names only. If declined, continue independent work and mark affected stages blocked. Keep Python package installation, agent installation and research execution separate. Do not execute downloaded code during setup. A present file is not evidence of use or scientific acceptance.
 
+## Included skills
+
+Read the verified [Humanize Scientific Writing](skills/humanize-scientific-writing/SKILL.md) at final humanization. When the user selects AI Figure Design, load [its methodology](skills/ai-figure-design/SKILL.md) under the [pipeline adapter](references/ai-figure-design-integration.md). Quest2Paper retains control of roles, reviews and attempts. Skip standalone initialization and separate AFD agent installation inside pipeline runs. These files ship with the skill and need no download. Save all receipts, reference material and outputs outside the skill.
+
 ## Authoritative rules
 
 1. **Foreground by default.** Keep the initiating chat as coordinator. `dispatch` prepares compact packets; it does not launch a model or nested Codex coordinator. All work uses genuine host native Codex agents and actual receipts. External/API execution is retired. Do not detach, register watchers, schedule continuations or use an independent supervisor unless the user explicitly authorizes unattended execution. Report meaningful changes at relevant events and at least every 60 seconds when supported.
