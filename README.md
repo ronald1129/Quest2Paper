@@ -1,24 +1,47 @@
-# Research Paper Pipeline V3
+# ResearchOS
 
 [![Native Codex](docs/badges/host.svg)](references/native-only.md) [![Python 3.11 or later](docs/badges/python.svg)](#quick-start) [![13 agent roles](docs/badges/agents.svg)](#agent-directory) [![208 offline tests passed](docs/badges/tests.svg)](#validation) [![Private review](docs/badges/status.svg)](#sharing-and-license)
 
-**Autonomous scientific research in any field, from a research direction and data to a complete paper.**
+**Autonomous scientific research across disciplines, from a research direction and data to a complete paper.**
 
-Research Paper Pipeline V3 is a Codex skill designed to carry out a scientific investigation across disciplines. Start with a direction you want to explore and the data you have. You can also bring code, preliminary results or a theoretical conjecture. You don’t need a finished hypothesis or a draft.
+ResearchOS is built on **Research Paper Pipeline V3**, a native Codex skill. Bring a question and the data you have, or start with a conjecture, code or research notes. You can begin before you have a precise hypothesis. The skill name in Codex is `$research-paper-pipeline-v3`.
 
-- **You set the direction.** Define the question or broad objective, what the agents may access and how much time or computation they may use.
-- **The agents conduct the investigation.** A coordinator assigns specialists to review the literature, develop competing hypotheses, design tests, analyze data or construct proofs. Independent reviewers challenge the findings and send weak claims back for revision.
-- **The team produces the paper when the evidence supports it.** The agents write the manuscript and supplement, create figures and an editable graphical abstract, and verify that the paper and computational results can be rebuilt from their sources.
+You set the scope, permissions and budget. Within those limits, the coordinator assigns specialists to review the literature, formulate competing explanations, design tests, analyze data or construct proofs. Independent reviewers can send work back for correction. When the evidence supports a contribution, the team prepares the manuscript, supplement and figures and checks that the package can be rebuilt.
 
-A negative result can support a complete paper. If essential evidence is missing, the team reports what it found, what remains unresolved and what would settle the question.
+**A negative result can support a complete paper.** If an essential claim remains unresolved, the workflow records what failed and what evidence would settle it. Work stays visible in your chat by default. [Unattended execution](references/unattended-operation.md) and external submission each require separate authorization.
 
-By default, the work stays visible in your Codex chat. [Unattended execution](references/unattended-operation.md) requires explicit authorization. You retain control over scope changes and journal submission.
+[What makes ResearchOS different](#what-makes-researchos-different) · [Quick start](#quick-start) · [Examples](#example-prompts) · [Agents](#agent-directory) · [Validation](#validation) · [Credits](docs/CREDITS.md)
 
-[Quick start](#quick-start) · [Example prompts](#example-prompts) · [Agent directory](#agent-directory) · [Companion skills](#companion-skills) · [Operator guide](GUIDE.md) · [Credits](docs/CREDITS.md)
+> **Private review edition.** The software has passed offline tests. Scientific performance across fields and complete live runs remain unverified. Full production requires [separate companion skills](#companion-skills), including an editing skill with no public installer.
 
 ![Figure 1. The coordinator assigns tasks. Specialists produce work and independent reviewers check it. Accepted claims can advance to a manuscript, while unresolved results return to review or a report.](docs/figures/workflow.svg)
 
 *Figure 1. The research workflow, from the ResearchOS presentation. [Open the full-size diagram](docs/figures/workflow.svg).*
+
+## What makes ResearchOS different
+
+ResearchOS organizes a project around **which claims the evidence supports and which decisions must be revisited when evidence changes**. The same record connects the original question to the analysis, reviewed manuscript and rebuilt outputs.
+
+Imagine a reviewer finds that records from the same participant appeared in both training and test data. The performance estimate is now in doubt. The team must fix the split, rerun the analysis, revisit the affected figure and manuscript claims, and obtain fresh review. A polished draft or a successful PDF build cannot clear the scientific objection.
+
+| Design choice | What it means in practice |
+|---|---|
+| [Separate production and review](references/acceptance.md) | An agent cannot approve its own work. Reviewers inspect a frozen version. A coordinator cannot overrule an unresolved rejection. |
+| [Different evidence for different questions](references/stage-contracts.md) | A theoretical claim needs a proof or a narrower statement. An empirical hypothesis suggested by the data needs fresh confirmation or an exploratory label. |
+| [Check the method before trusting the result](references/numerical-qualification.md) | Test numerical code against independent cases, boundaries and convergence criteria. A failed solver leaves a scientific question open. |
+| [Preserve meaning through editing](references/humanize-integration.md) | Compare revisions with the approved sources. Check that numbers, assumptions, uncertainty and negative findings survive the rewrite. |
+| [Rebuild before release](references/sharing-release.md) | Regenerate declared outputs in a clean workspace and check the extracted sharing package. Track scientific acceptance separately from build success. |
+
+### How it compares with related projects
+
+These projects overlap. This comparison describes their documented goals and the role ResearchOS is designed to play. No head-to-head performance study has been run.
+
+| Project | Documented focus | Where ResearchOS puts the emphasis |
+|---|---|---|
+| [AI Scientist](https://github.com/SakanaAI/AI-Scientist) and [AI Scientist v2](https://arxiv.org/abs/2504.08066) | Generate ideas, run experiments and write papers, with v2 exploring experiments through tree search | Track individual claims through independent checks, corrections and a final package review, including a proof route for theory. |
+| [AI-Researcher](https://arxiv.org/abs/2505.18705) | Conduct autonomous AI research and evaluate it with Scientist-Bench | Start with the researcher's materials and define the evidence required for that project, including when to stop with an unresolved result. |
+| [K-Dense Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Provide reusable procedures for scientific tasks | Coordinate selected skills across a study and record the versions and artifacts actually used. K-Dense is also an upstream dependency. |
+| [PaperQA2](https://arxiv.org/abs/2409.13740) | Search and synthesize research literature and detect contradictions | Connect supporting passages to manuscript claims, then review those claims alongside the project's own proofs, data and analyses. |
 
 ## What’s included
 
@@ -30,11 +53,10 @@ By default, the work stays visible in your Codex chat. [Unattended execution](re
 | Prepare a manuscript | [Writing and production](references/manuscript-and-release.md) | Reviewed claims, figures, supplementary material and an audit of editorial changes |
 | Reproduce a result | [Reproduction example](references/reproduction-spec-example.json) | A fresh build from declared inputs, with hashes or tolerances for expected outputs |
 
-**Scope.** This private edition includes the workflow engine, 13 Codex role definitions, templates and offline tests. External skill libraries are separate. Full manuscript production requires a separately supplied editing skill and native image generation. End-to-end scientific validation remains open.
-
 <details>
 <summary><strong>Contents</strong></summary>
 
+- [What makes ResearchOS different](#what-makes-researchos-different)
 - [Quick start](#quick-start)
 - [Example prompts](#example-prompts)
 - [How independent review works](#how-independent-review-works)
@@ -42,6 +64,7 @@ By default, the work stays visible in your Codex chat. [Unattended execution](re
 - [Companion skills](#companion-skills)
 - [Manuscript and figure production](#manuscript-and-figure-production)
 - [Validation](#validation)
+- [Proposed scientific benchmarks](#proposed-scientific-benchmarks)
 - [Troubleshooting](#troubleshooting)
 - [Contributing](#contributing)
 - [Acknowledgments and citation](#acknowledgments-and-citation)
@@ -67,7 +90,7 @@ These commands make no downloads. The first checks file integrity and common pri
 
 ### 2. Install the skill and preview project agents
 
-Copy the clean folder to `~/.codex/skills/research-paper-pipeline-v3` only if that location is unused. Keep your project outside it. Use the [operator guide](GUIDE.md#install-for-codex) for setup details and the [Python requirements](requirements.txt) for full runs.
+For setup details, see the [operator guide](GUIDE.md#install-for-codex). Copy the clean folder to `~/.codex/skills/research-paper-pipeline-v3` only if that location is unused. Keep your project outside it. Review the [Python requirements](requirements.txt) for full runs. Project initialization requires PyYAML.
 
 From the installed skill folder, preview the agent files for a new example project on macOS or Linux.
 
@@ -245,6 +268,33 @@ python -B -m pytest -q
 ```
 
 The default suite uses temporary skill fixtures. To check discovery with real companions installed, run `python -B -m pytest -q --installed-skills`. Neither mode launches a paper run.
+
+### Try three offline demonstrations
+
+With the test environment above active, run these small examples without private data, a model or a research budget.
+
+```sh
+python -B -m pytest -q \
+  tests/test_v3_operations.py::test_citation_passage_tampering_fails \
+  tests/test_v3_numerics.py::test_exit_zero_preexisting_output_never_passes \
+  tests/test_v3_numerics.py::test_reproduction_numeric_mismatch_and_input_mutation_fail
+```
+
+Expect **3 passed**. Each test passes when the pipeline catches a problem. The first changes a cited passage after review. The second leaves an old result on disk while the program exits successfully without generating a replacement. The third supplies an incorrect expected value and then tests a script that modifies its input. These examples exercise software safeguards only.
+
+## Proposed scientific benchmarks
+
+**Planned evaluation.** No complete study or comparative score is reported here. The first three demonstrations should use public or synthetic materials and publish failures alongside successful runs.
+
+| Study | Proposed task | What independent reviewers would check |
+|---|---|---|
+| Theoretical mathematics | Test a finite graph conjecture with a known counterexample held back from the agents | Is the counterexample valid? Does the manuscript distinguish exhaustive search over small graphs from a general proof? |
+| Computational science | Solve a heat equation with a known analytical solution and rebuild its error plot | Does the solver converge at the expected rate? Can a reviewer regenerate the figure from the extracted archive? |
+| Empirical research | Estimate the association between tree canopy and urban heat using public records, holding out neighborhoods | Are geographic splits independent? Do uncertainty estimates and causal language match the study design? |
+
+For each study, publish the original prompt, permitted inputs, code, environment, manuscript or blocker report, review history and reproduction instructions. Freeze the evaluation criteria before running the study. Compare with a single-agent baseline under the same model, materials, tools and budget. Repeat each condition and include every attempt.
+
+Report citation support as the fraction of sampled claims backed by their cited passages, reproduction as the fraction of declared outputs rebuilt within tolerance, and expert judgments of correctness and clarity with blinded scoring where feasible. Report elapsed time, model usage, cost when available and human interventions per attempt. Score justified decisions to stop separately from successful manuscript completion.
 
 ## Troubleshooting
 

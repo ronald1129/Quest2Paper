@@ -2,7 +2,7 @@
   ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
   ".gitignore": "3e81bdc321be99d8badd40f022207186fc79e8313c8f1b2c7575af820dda82b5",
   "GUIDE.md": "9201d87b15f8dd914287fd6ae3d53fe4ec388769b164cd1c104c74200d2862a8",
-  "README.md": "c71e272af08f1a5c6aa9c4221dda40f6455c80ad290b1fa7721737903d1ea4cd",
+  "README.md": "920ddf33b6f39e2501f58f9c37830463be48c94944350cff9628d308c1c5b6c3",
   "SKILL.md": "17c6601066edc7259938608c750a7f1972490b2b7eacbe072c604095be9c5b26",
   "agents/openai.yaml": "29b0217867259726b0f808d7d8eda71bb3394ae5a6a96fbaeb91b6108e09cecf",
   "agents/rpp_v3_coordinator.toml": "5a1565770f6b0e0c62f28b77bd8dcac594cbfeed526becc5c8fdfdb5973cf29b",
