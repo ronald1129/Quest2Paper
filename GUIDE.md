@@ -16,8 +16,8 @@ The first command checks the file inventory, SHA-256 digests and common sensitiv
 These tests need only three packages and no Codex account. They use temporary text fixtures for skill routing. Run the second mode after installing real skills to exercise file discovery with those skills.
 
 ```sh
-python3 -m venv ../rpp-test-env
-. ../rpp-test-env/bin/activate
+python3 -m venv ../quest2paper-test-env
+. ../quest2paper-test-env/bin/activate
 python -m pip install "pytest>=8,<10" "PyYAML>=6,<7" "pypdf>=5,<8"
 python -B -m pytest -q
 python -B scripts/run_pipeline.py --help
@@ -29,10 +29,10 @@ For full research dependencies, review [requirements.txt](requirements.txt) befo
 
 ## Install for Codex
 
-1. Copy the extracted folder as `~/.codex/skills/research-paper-pipeline-v3` only if the destination is unused. Exclude virtual environments, caches and Git metadata. Keep research files elsewhere.
+1. Copy the extracted folder as `~/.codex/skills/quest2paper` only if the destination is unused. Exclude virtual environments, caches and Git metadata. Keep research files elsewhere.
 2. From that folder, preview the 13 project agents with `python scripts/install_agents.py --scope project --project /path/to/project --dry-run`. Review the destination before repeating without `--dry-run`. Start a fresh Codex session in that project.
 3. Run `python -B scripts/setup_skills.py` to choose missing repositories interactively. The dependency cache is under `~/.codex/rpp-v3-dependencies` for K-Dense and Nature. Alternatively, install independently reviewed companion skills under `~/.codex/skills`. See [the task mapping](pipeline/skills.py) for the exact names. Literature, methods, math, statistics, figures, writing and citations use K-Dense and Nature skills in their original nested layout or by individual skill name. Full production requires native imagegen, humanize-scientific-writing and scientific-svg-redraw. Optional ai-figure-design uses the file hashes in [the dependency record](references/ai-figure-design-dependency.json). Supply authorized reference materials separately. Missing requirements can block completion.
-4. Copy [the sample configuration](paper_input/project.yaml) to an external project. Set the direction and data permissions. Ask Codex to use `$research-paper-pipeline-v3` and review readiness before authorizing work. A full run has no default spending or time cap. Set explicit limits when needed.
+4. Copy [the sample configuration](paper_input/project.yaml) to an external project. Set the direction and data permissions. Ask Codex to use `$quest2paper` and review readiness before authorizing work. A full run has no default spending or time cap. Set explicit limits when needed.
 
 ## Prepare a local release
 
@@ -79,7 +79,7 @@ python "<SKILL>/scripts/run_pipeline.py" --run "<RUN>" dispatch --preview
 python "<SKILL>/scripts/run_pipeline.py" --run "<RUN>" dispatch
 ```
 
-Perform the compact packet using genuine host tools with exclusive file ownership. Register actual receipts with `native-receipt --receipt FILE`; settle reserved calls with `usage --task-id ID --record FILE`. Unknown token counts are unavailable, not zero. V3 native roles use `rpp_v3_*`, keeping V2 definitions separate. Install project-locally when needed; actual runtime discovery requires the host to refresh definitions.
+Perform the compact packet using genuine host tools with exclusive file ownership. Register actual receipts with `native-receipt --receipt FILE`; settle reserved calls with `usage --task-id ID --record FILE`. Unknown token counts are unavailable, not zero. Quest2Paper retains the internal role prefix `rpp_v3_*` for compatibility. Install project-locally when needed; actual runtime discovery requires the host to refresh definitions.
 
 `init --install-deps` installs declared project-scoped dependencies only with authorization. Host launcher/file checks differ from genuine sandbox/discovery/image capability. Probe image capabilities only when selected production requires them.
 
@@ -120,4 +120,4 @@ Private profiles/credentials stay outside releases. Published examples provide d
 
 Unattended execution requires explicit user consent and frozen `execution.mode: unattended` plus `unattended_authorized: true`. Foreground `supervise` returns a dispatch packet; watcher/scheduling commands require authorized unattended mode. All research tasks use native Codex; external model/API execution is not available in this edition.
 
-V1/V2 projects are not auto-migrated. A new V3 schema-3 run may import old hashed artifacts as inputs without automatically accepting claims. Never edit old schemas/frozen hashes to bypass isolation.
+V1/V2 projects are not auto-migrated. A new schema-3 run may import old hashed artifacts as inputs without automatically accepting claims. Never edit old schemas/frozen hashes to bypass isolation.

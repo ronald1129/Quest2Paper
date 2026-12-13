@@ -2,7 +2,7 @@ For new projects, [manuscript structure and delivery](manuscript-and-release.md)
 
 > Native-only edition (2026-10-28): historical external-provider passages in this reference are inactive. Every task uses native Codex; all scientific, review and production requirements still apply. See [native-only operation](native-only.md).
 
-# V3 workflow and operator contracts
+# Quest2Paper workflow and operator contracts
 
 This workflow is governed by [submission production contract 1](submission-production.md) for full new runs. Historical manifests retain their own frozen graph and explicit limits; schema 3 alone does not opt a legacy run into the new contract.
 

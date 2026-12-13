@@ -63,7 +63,7 @@ def collect(root):
 def package(files, destination):
     with zipfile.ZipFile(destination, "x") as out:
         for name, data in sorted(files.items()):
-            entry = zipfile.ZipInfo("research-paper-pipeline-v3/" + name)
+            entry = zipfile.ZipInfo("quest2paper/" + name)
             entry.create_system = 3
             entry.external_attr = (stat.S_IFREG | 0o644) << 16
             out.writestr(entry, data, compress_type=zipfile.ZIP_DEFLATED)

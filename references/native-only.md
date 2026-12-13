@@ -1,6 +1,6 @@
 # Native Codex only
 
-All V3 coordination, scientific production and independent reviews use native
+All Quest2Paper coordination, scientific production and independent reviews use native
 Codex agents in the initiating chat. Omit execution_profile or specify only
 `mode: native_codex`. API credentials and external-model/Docker configuration are
 not accepted. Native image generation and editable redraw retain their own tools.

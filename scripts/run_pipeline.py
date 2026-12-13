@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Start, inspect, commit, and resume a research-paper-pipeline run."""
+"""Start, inspect, commit, and resume a Quest2Paper run."""
 
 from __future__ import annotations
 

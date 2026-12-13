@@ -1,8 +1,8 @@
 > Native-only edition (2026-10-28): historical external-provider passages in this reference are inactive. Every task uses native Codex; all scientific, review and production requirements still apply. See [native-only operation](native-only.md).
 
-# V3 scientific acceptance and honest outcomes
+# Quest2Paper scientific acceptance and honest outcomes
 
-Use [submission production contract](submission-production.md) for new submission_contract_version: 1 runs. Legacy manifests preserve their original acceptance rules. V3 retains adaptive stage review and three distinct whole-package reviewers.
+Use [submission production contract](submission-production.md) for new submission_contract_version: 1 runs. Legacy manifests preserve their original acceptance rules. Quest2Paper retains adaptive stage review and three distinct whole-package reviewers.
 
 ## Provider-aware independence
 
@@ -32,4 +32,4 @@ Contract-1 requires the exact retained V2 style, six main/five supplementary fig
 
 ## Release boundary
 
-Component mocks establish only tested interfaces. Native discovery, live DeepSeek pilot, actual independent contexts/tools/recovery and complete research outcomes remain deferred. Construction release is `V3_IMPLEMENTED_LIMITED_VALIDATION` with actual evidence. Historical V2 or previous project outcomes cannot certify V3.
+Component mocks establish only tested interfaces. Native discovery, live DeepSeek pilot, actual independent contexts/tools/recovery and complete research outcomes remain deferred. Construction release is `V3_IMPLEMENTED_LIMITED_VALIDATION` with actual evidence. Historical V2 or previous project outcomes cannot certify Quest2Paper.

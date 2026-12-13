@@ -73,7 +73,7 @@ def _prompt(action: dict[str, str], script: Path, run: Path,
     )
     command = f'"{python_executable or sys.executable}" "{script}" --run "{run}"'
     return (
-        "Continue the research-paper-pipeline run autonomously. " + visual_instructions + " The persistent "
+        "Continue the Quest2Paper run autonomously. " + visual_instructions + " The persistent "
         f"manifest at {run / 'manifest.json'} is authoritative. Read "
         f"{run / 'preflight.json'} to locate and read the initial project.yaml. "
         "Inspect every path named in project.yaml, including an initial draft "

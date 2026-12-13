@@ -16,4 +16,4 @@ commentary, placeholder or invented label. Respect print-size font/readability
 constraints. The result is an AI reference awaiting the assigned complementary independent reviews,
 not a finished editable vector figure.
 
-For figure_design_integration:1 use ../ai-figure-design-integration.md: distinct full brief and concise exact prompt, hash-bound design_check in writer handoff; actual_request, renderer_inputs, source_output and copied_image_sha256 in generation output. Use the RPP manifest only.
+For figure_design_integration:1 use ../ai-figure-design-integration.md: distinct full brief and concise exact prompt, hash-bound design_check in writer handoff; actual_request, renderer_inputs, source_output and copied_image_sha256 in generation output. Use the Quest2Paper manifest only.

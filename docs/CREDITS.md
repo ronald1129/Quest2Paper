@@ -1,6 +1,6 @@
 # Credits and dependency map
 
-Research Paper Pipeline V3 coordinates research decisions, freezes evidence for review, tracks revisions and checks reproduction. Its specialists draw on the work below. A listed capability does not establish that a particular study used it. Cite the methods, software versions, data and skills actually used in your own work.
+Quest2Paper coordinates research decisions, freezes evidence for review, tracks revisions and checks reproduction. Its specialists draw on the work below. A listed capability does not establish that a particular study used it. Cite the methods, software versions, data and skills actually used in your own work.
 
 ## Public companion repositories
 
@@ -32,10 +32,10 @@ K-Dense provides [citation instructions](https://github.com/K-Dense-AI/scientifi
 
 ## Earlier resources and related work
 
-The original development library included [SciFig](https://github.com/lilingm963/scifig-ai-scientific-figure-skill) and additional K-Dense and Nature skills, including hypothesis generation. They are outside the default selection in this edition. The original ResearchOS presentation also discussed [AI Scientist](https://github.com/SakanaAI/AI-Scientist), [AI Scientist v2](https://github.com/SakanaAI/AI-Scientist-v2), [Lean](https://github.com/leanprover/lean4) and [vLLM](https://github.com/vllm-project/vllm). These are background references, not installation requirements.
+The original development library included [SciFig](https://github.com/lilingm963/scifig-ai-scientific-figure-skill) and additional K-Dense and Nature skills, including hypothesis generation. They are outside the default selection in this edition. The original project presentation also discussed [AI Scientist](https://github.com/SakanaAI/AI-Scientist), [AI Scientist v2](https://github.com/SakanaAI/AI-Scientist-v2), [Lean](https://github.com/leanprover/lean4) and [vLLM](https://github.com/vllm-project/vllm). These are background references, not installation requirements.
 
 ## Python tools and artwork
 
 [Package requirements](../requirements.txt) cover configuration (PyYAML), numerical and statistical work (NumPy, SciPy, pandas, scikit-learn, statsmodels, SymPy), plots and images (Matplotlib, Pillow), documents and vector rendering (ReportLab, svglib, PyMuPDF, pypdf, python-docx). pytest runs the offline checks. Typesetting also requires a compatible TeX environment.
 
-Figures 1–4 are the original workflow illustrations from slides 5–8 of the ResearchOS presentation. They document the design at that time. The second figure mentions the earlier bundled library. This edition distributes no external skill collections. Confirm illustration reuse rights before public distribution.
+Figures 1–4 adapt the workflow illustrations from slides 5–8 of the original project presentation for Quest2Paper. They document the design at that time. The second figure mentions the earlier bundled library. This edition distributes no external skill collections. Confirm illustration reuse rights before public distribution.

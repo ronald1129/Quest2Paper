@@ -1,4 +1,4 @@
-"""Persistent execution and acceptance controls for research-paper-pipeline."""
+"""Persistent execution and acceptance controls for Quest2Paper."""
 
 from .core import Pipeline, PipelineError, DEFAULT_STAGES
 

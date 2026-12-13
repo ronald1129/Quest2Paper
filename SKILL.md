@@ -1,15 +1,15 @@
 ---
-name: research-paper-pipeline-v3
-description: Develop a submission-ready scientific package with native Codex specialists, independent review, fresh reproduction, retained V2 style, six main and five supplementary figures, late humanization and an editable graphical abstract. Runs visibly in the initiating chat; unresolved science remains an honest non-success outcome.
+name: quest2paper
+description: Use Quest2Paper for autonomous scientific research in Codex. Start from a research direction, data or a conjecture and coordinate investigation, independent review, reproducibility checks and manuscript production. Report unresolved evidence and negative findings.
 ---
 
-# Research Paper Pipeline V3
+# Quest2Paper
 
 Use this skill when a researcher supplies a question, hypothesis, theoretical framework, data, code, notes or preliminary results and asks to investigate toward a paper. The research direction is the objective. An initial hypothesis is provisional: it may be supported, restricted, refuted or replaced with recorded reasons. Seek an independently validated contribution; do not promise novelty, positive results, a paper or journal acceptance.
 
-Read [README.md](README.md), the authoritative [submission production contract](references/submission-production.md), and [V3 workflow](references/v3-workflow.md). Load only task-relevant references and installed skills. This independent installation must not rewrite V2 or historical prior project projects. New runs use schema 3; old manifests retain their original contracts and cannot be upgraded by changing their schema number.
+Read [README.md](README.md), the authoritative [submission production contract](references/submission-production.md), and [Quest2Paper workflow](references/v3-workflow.md). Load only task-relevant references and installed skills. This independent installation must not rewrite V2 or historical projects. New runs use schema 3; old manifests retain their original contracts and cannot be upgraded by changing their schema number.
 
-V3 now supports native Codex only; read [native-only operation and historical runs](references/native-only.md).
+Quest2Paper supports native Codex only; read [native-only operation and historical runs](references/native-only.md).
 
 For new projects follow [manuscript structure and delivery](references/manuscript-and-release.md) before drafting and at release. Its contribution-specific outline overrides any fixed section sequence in retained templates.
 

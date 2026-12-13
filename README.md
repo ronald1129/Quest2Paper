@@ -1,26 +1,26 @@
-# ResearchOS
+# Quest2Paper
 
 [![Native Codex](docs/badges/host.svg)](references/native-only.md) [![Python 3.11 or later](docs/badges/python.svg)](#quick-start) [![13 agent roles](docs/badges/agents.svg)](#agent-directory) [![208 offline tests passed](docs/badges/tests.svg)](#validation) [![Private review](docs/badges/status.svg)](#sharing-and-license)
 
 **Autonomous scientific research across disciplines, from a research direction and data to a complete paper.**
 
-ResearchOS is built on **Research Paper Pipeline V3**, a native Codex skill. Bring a question and the data you have, or start with a conjecture, code or research notes. You can begin before you have a precise hypothesis. The skill name in Codex is `$research-paper-pipeline-v3`.
+Quest2Paper is a native Codex skill for autonomous scientific research. Bring a question and the data you have, or start with a conjecture, code or research notes. You can begin before you have a precise hypothesis. The skill name in Codex is `$quest2paper`.
 
 You set the scope, permissions and budget. Within those limits, the coordinator assigns specialists to review the literature, formulate competing explanations, design tests, analyze data or construct proofs. Independent reviewers can send work back for correction. When the evidence supports a contribution, the team prepares the manuscript, supplement and figures and checks that the package can be rebuilt.
 
 **A negative result can support a complete paper.** If an essential claim remains unresolved, the workflow records what failed and what evidence would settle it. Work stays visible in your chat by default. [Unattended execution](references/unattended-operation.md) and external submission each require separate authorization.
 
-[What makes ResearchOS different](#what-makes-researchos-different) · [Quick start](#quick-start) · [Examples](#example-prompts) · [Agents](#agent-directory) · [Validation](#validation) · [Credits](docs/CREDITS.md)
+[What makes Quest2Paper different](#what-makes-quest2paper-different) · [Quick start](#quick-start) · [Examples](#example-prompts) · [Agents](#agent-directory) · [Validation](#validation) · [Credits](docs/CREDITS.md)
 
 > **Private review edition.** The software has passed offline tests. Scientific performance across fields and complete live runs remain unverified. Full production requires [separate companion skills](#companion-skills), including an editing skill with no public installer.
 
 ![Figure 1. The coordinator assigns tasks. Specialists produce work and independent reviewers check it. Accepted claims can advance to a manuscript, while unresolved results return to review or a report.](docs/figures/workflow.svg)
 
-*Figure 1. The research workflow, from the ResearchOS presentation. [Open the full-size diagram](docs/figures/workflow.svg).*
+*Figure 1. The Quest2Paper research workflow. [Open the full-size diagram](docs/figures/workflow.svg).*
 
-## What makes ResearchOS different
+## What makes Quest2Paper different
 
-ResearchOS organizes a project around **which claims the evidence supports and which decisions must be revisited when evidence changes**. The same record connects the original question to the analysis, reviewed manuscript and rebuilt outputs.
+Quest2Paper organizes a project around **which claims the evidence supports and which decisions must be revisited when evidence changes**. The same record connects the original question to the analysis, reviewed manuscript and rebuilt outputs.
 
 Imagine a reviewer finds that records from the same participant appeared in both training and test data. The performance estimate is now in doubt. The team must fix the split, rerun the analysis, revisit the affected figure and manuscript claims, and obtain fresh review. A polished draft or a successful PDF build cannot clear the scientific objection.
 
@@ -34,9 +34,9 @@ Imagine a reviewer finds that records from the same participant appeared in both
 
 ### How it compares with related projects
 
-These projects overlap. This comparison describes their documented goals and the role ResearchOS is designed to play. No head-to-head performance study has been run.
+These projects overlap. This comparison describes their documented goals and the role Quest2Paper is designed to play. No head-to-head performance study has been run.
 
-| Project | Documented focus | Where ResearchOS puts the emphasis |
+| Project | Documented focus | Where Quest2Paper puts the emphasis |
 |---|---|---|
 | [AI Scientist](https://github.com/SakanaAI/AI-Scientist) and [AI Scientist v2](https://arxiv.org/abs/2504.08066) | Generate ideas, run experiments and write papers, with v2 exploring experiments through tree search | Track individual claims through independent checks, corrections and a final package review, including a proof route for theory. |
 | [AI-Researcher](https://arxiv.org/abs/2505.18705) | Conduct autonomous AI research and evaluate it with Scientist-Bench | Start with the researcher's materials and define the evidence required for that project, including when to stop with an unresolved result. |
@@ -56,7 +56,7 @@ These projects overlap. This comparison describes their documented goals and the
 <details>
 <summary><strong>Contents</strong></summary>
 
-- [What makes ResearchOS different](#what-makes-researchos-different)
+- [What makes Quest2Paper different](#what-makes-quest2paper-different)
 - [Quick start](#quick-start)
 - [Example prompts](#example-prompts)
 - [How independent review works](#how-independent-review-works)
@@ -90,12 +90,12 @@ These commands make no downloads. The first checks file integrity and common pri
 
 ### 2. Install the skill and preview project agents
 
-For setup details, see the [operator guide](GUIDE.md#install-for-codex). Copy the clean folder to `~/.codex/skills/research-paper-pipeline-v3` only if that location is unused. Keep your project outside it. Review the [Python requirements](requirements.txt) for full runs. Project initialization requires PyYAML.
+For setup details, see the [operator guide](GUIDE.md#install-for-codex). If GitHub extracted a folder named `Quest2Paper-main`, rename that folder to `quest2paper`. Copy the clean folder to `~/.codex/skills/quest2paper` only if that location is unused. Keep your project outside it. Review the [Python requirements](requirements.txt) for full runs. Project initialization requires PyYAML.
 
 From the installed skill folder, preview the agent files for a new example project on macOS or Linux.
 
 ```sh
-PROJECT="$HOME/rpp-example"
+PROJECT="$HOME/quest2paper-example"
 mkdir -p "$PROJECT"
 python3 -B scripts/install_agents.py --scope project --project "$PROJECT" --dry-run
 ```
@@ -116,7 +116,7 @@ Open the project in a fresh Codex session. On first use, the skill asks which mi
 Edit `project.yaml` with your research direction and permissions. Set any time or call limits you need. Full runs have no default cap. Try this first:
 
 ```text
-Use $research-paper-pipeline-v3 to review project.yaml.
+Use $quest2paper to review project.yaml.
 Show me the proposed question, the evidence required to answer it,
 missing dependencies and the first decision I need to make.
 Stop after the plan. Ask me before downloading or running anything.
@@ -127,7 +127,7 @@ Stop after the plan. Ask me before downloading or running anything.
 ### Start with a research direction and data
 
 ```text
-Use $research-paper-pipeline-v3 to investigate how urban tree cover
+Use $quest2paper to investigate how urban tree cover
 relates to summer heat. I have neighborhood temperature records,
 canopy maps and a data dictionary. Start by checking what the data
 can establish and which alternative explanations we can test.
@@ -142,7 +142,7 @@ submission.
 ### Compare two models on unseen data
 
 ```text
-Use $research-paper-pipeline-v3 to plan a comparison of the baseline
+Use $quest2paper to plan a comparison of the baseline
 and the proposed model. Several rows belong to each participant.
 Identify the sampling unit, check for leakage across splits and define
 what improvement would be meaningful before looking at test results.
@@ -153,7 +153,7 @@ what improvement would be meaningful before looking at test results.
 ### Test a conjecture
 
 ```text
-Use $research-paper-pipeline-v3 to investigate the conjecture in notes.tex.
+Use $quest2paper to investigate the conjecture in notes.tex.
 List the assumptions, try small counterexamples and separate proven
 steps from open lemmas. Ask an independent reviewer to check the
 weakest step before drafting a theorem.
@@ -164,7 +164,7 @@ weakest step before drafting a theorem.
 ### Reproduce a published figure
 
 ```text
-Use $research-paper-pipeline-v3 to inspect my scripts and the source
+Use $quest2paper to inspect my scripts and the source
 data for Figure 2. Identify missing inputs and propose a clean rebuild.
 Explain how to compare the regenerated values with the reported ones.
 Wait for approval before executing project code.
@@ -261,8 +261,8 @@ A complete package includes editable manuscript sources, PDFs, figures, reproduc
 To run the tests on macOS or Linux, use an isolated environment outside the source tree. Installing the three test dependencies may require network access.
 
 ```sh
-python3 -m venv ../rpp-test-env
-. ../rpp-test-env/bin/activate
+python3 -m venv ../quest2paper-test-env
+. ../quest2paper-test-env/bin/activate
 python -m pip install "pytest>=8,<10" "PyYAML>=6,<7" "pypdf>=5,<8"
 python -B -m pytest -q
 ```
@@ -312,7 +312,7 @@ For a bug report, include the command, expected result, actual result and a mini
 
 ## Acknowledgments and citation
 
-The four workflow illustrations come from slides 5–8 of the ResearchOS presentation. The [credits](docs/CREDITS.md) distinguish upstream projects, adaptations and related research. In a methods section, record the pipeline revision, relevant settings and the actual tools and skill versions used. Follow each upstream project’s citation instructions, including [K-Dense’s citation file](https://github.com/K-Dense-AI/scientific-agent-skills/blob/49c6e97775eaa18ba791bebe23162a70ae601c18/CITATION.cff).
+The four workflow illustrations were adapted from slides 5–8 of the original project presentation. The [credits](docs/CREDITS.md) distinguish upstream projects, adaptations and related research. In a methods section, record the pipeline revision, relevant settings and the actual tools and skill versions used. Follow each upstream project’s citation instructions, including [K-Dense’s citation file](https://github.com/K-Dense-AI/scientific-agent-skills/blob/49c6e97775eaa18ba791bebe23162a70ae601c18/CITATION.cff).
 
 ## Sharing and license
 

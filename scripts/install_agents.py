@@ -1,4 +1,4 @@
-"""Install and validate Research Paper Pipeline's native Codex custom agents.
+"""Install and validate Quest2Paper's native Codex custom agents.
 
 Codex discovers standalone TOML files in project .codex/agents or
 $CODEX_HOME/agents. This installer does not edit config.toml or credentials.

@@ -1,4 +1,4 @@
-# V3 researcher metadata and semantic palette
+# Quest2Paper researcher metadata and semantic palette
 
 Use explicit current project/user instructions first, then an expressly selected private saved profile, then style defaults. Private profiles remain outside the skill/release; never hard-code identities or infer authors/funding/ethics/conflicts from reference papers. Save personal changes only if requested. Publication contact metadata is not authorization to open/send mail. Never store credentials.
 

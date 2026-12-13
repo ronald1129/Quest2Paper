@@ -22,7 +22,7 @@ Delicate methods need independent algorithms/oracles, refinement and higher prec
 
 ## Fresh reproduction for numerical and theoretical work
 
-Schema-3 `run_reproduction(project, spec_path, timeout_seconds=...)` requires declared input/code hashes and output SHA256 or JSON tolerance expectations. Start with outputs absent in a clean declared-material workspace. Execute and record environment/commands/freshness/comparisons. Reject undeclared inputs, stale/missing outputs and mismatches. Legacy specs may be readable without being V3-certified. Required independent review remains necessary.
+Schema-3 `run_reproduction(project, spec_path, timeout_seconds=...)` requires declared input/code hashes and output SHA256 or JSON tolerance expectations. Start with outputs absent in a clean declared-material workspace. Execute and record environment/commands/freshness/comparisons. Reject undeclared inputs, stale/missing outputs and mismatches. Legacy specs may be readable without being Quest2Paper-certified. Required independent review remains necessary.
 
 A temporary workspace is not an OS security sandbox for hostile code. Use an appropriate protected executor under project/host policy for untrusted generated code; do not claim containment from directory separation alone.
 

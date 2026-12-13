@@ -2,7 +2,7 @@ For new projects, [manuscript structure and delivery](manuscript-and-release.md)
 
 > Native-only edition (2026-10-28): historical external-provider passages in this reference are inactive. Every task uses native Codex; all scientific, review and production requirements still apply. See [native-only operation](native-only.md).
 
-# V3 mandatory late graphical abstract
+# Quest2Paper mandatory late graphical abstract
 
 For the explicit frozen DeepSeek hybrid profile, [deepseek-hybrid.md](deepseek-hybrid.md) reserves this complete workflow and its independent reviews to Codex using the exact standalone installed ai-figure-design/scientific-svg-redraw sources. Their actual path/hash and invocations are required. Pipeline evidence, accounting and completion gates still apply; native-default routing below is unchanged.
 
@@ -21,7 +21,7 @@ Published reference images/captions provide design principles only. Inspect actu
 3. Distinct writer creates full composition brief, concise renderer prompt and requirement-specific rubric. Typical 350–650 words is guidance; >900 words requires scientific justification. Separate science from style and detailed export metadata.
 4. Independent checker compares exact compressed prompt against full science/brief/rubric; binds project/run/draft/packet, actual identities/contexts and hashes. Changed prompt/brief/requirements need new checked versions.
 5. Reserve generation before the actual native tool call. Preserve exact prompt/options/reference paths, input/source/copy hashes, native receipt and observed errors/duration. A packet command does not invoke a model.
-6. Current raster review covers scientific fidelity, clarity and visual quality under V3 adaptive risk coverage. Assigned independent reviewers inspect all required scientific/clarity/visual domains against actual evidence/artwork at final size; follow the stored risk count. Approved raster is a prerequisite for editable reconstruction, not approval of SVG/export/layout.
+6. Current raster review covers scientific fidelity, clarity and visual quality under Quest2Paper adaptive risk coverage. Assigned independent reviewers inspect all required scientific/clarity/visual domains against actual evidence/artwork at final size; follow the stored risk count. Approved raster is a prerequisite for editable reconstruction, not approval of SVG/export/layout.
 7. Reconstruct faithful editable SVG using scientific-svg-redraw methodology with scripts retained; inspect original and SVG/PDF/PNG derivatives, typography and scientific labels. Reject bitmap wrappers and fabricated quantitative panels.
 
 ### NeurIPS-style sequence for new full runs
@@ -50,6 +50,6 @@ New runs impose no implicit generation/reconstruction retry caps. Explicit user 
 
 SVG master, vector PDF, PNG≥300 dpi at final dimensions and regeneration source. Arial with Liberation Sans/DejaVu Sans fallbacks; final-size labels 8.2 pt, necessary titles 8.7 pt regular, legends 7 pt, ticks 7.2 pt, uppercase bold panel letters 10 pt. Apply confirmed semantic colors; do not force unnecessary axes/titles/panels. Simplify content/layout instead of shrinking fonts.
 
-Layout evidence binds current manuscript PDF/SVG hashes and actual inspected page/crop artifacts; verify in-abstract placement, absent caption/number, dimensions, fonts, legibility, vector PDF and derivative consistency. Reconstructed stage uses the assigned V3 adaptive review; all three final whole-package reviewers inspect selected integrated visual abstract. Substantive scientific changes invalidate affected draft/visual descendants; presentation changes preserve valid upstream science. Attempts never reset.
+Layout evidence binds current manuscript PDF/SVG hashes and actual inspected page/crop artifacts; verify in-abstract placement, absent caption/number, dimensions, fonts, legibility, vector PDF and derivative consistency. Reconstructed stage uses the assigned Quest2Paper adaptive review; all three final whole-package reviewers inspect selected integrated visual abstract. Substantive scientific changes invalidate affected draft/visual descendants; presentation changes preserve valid upstream science. Attempts never reset.
 
-Live native generation/reconstruction and end-to-end integration are pending until separately authorized/tested. Earlier standalone demos/V2 reports are not V3 validation.
+Live native generation/reconstruction and end-to-end integration are pending until separately authorized/tested. Earlier standalone demos/V2 reports are not Quest2Paper validation.

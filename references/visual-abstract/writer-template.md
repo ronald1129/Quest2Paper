@@ -16,4 +16,4 @@ schematics versus authenticated scientific plots/images assembled separately.
 Record optional devices, exclusions, rationale and unresolved uncertainties.
 No source-specific data, anatomy or causal claims may transfer from examples.
 
-For figure_design_integration:1 use ../ai-figure-design-integration.md: distinct full brief and concise exact prompt, hash-bound design_check in writer handoff; actual_request, renderer_inputs, source_output and copied_image_sha256 in generation output. Use the RPP manifest only.
+For figure_design_integration:1 use ../ai-figure-design-integration.md: distinct full brief and concise exact prompt, hash-bound design_check in writer handoff; actual_request, renderer_inputs, source_output and copied_image_sha256 in generation output. Use the Quest2Paper manifest only.

@@ -30,7 +30,7 @@ def verify_figure_design(directory: str | None = None) -> dict[str, Any]:
         if not path.is_relative_to(root) or not path.is_file() or file_hash(path) != item["sha256"]:
             raise PipelineError("ai-figure-design dependency missing or changed: " + item["path"] + "; install the reviewed snapshot separately or explicitly update the integration pin")
     return {"root": str(root), "pin_sha256": file_hash(pin), "files": expected["files"],
-            "execution": "Instruction-loaded existing RPP roles; native integration not verified by file checks"}
+            "execution": "Instruction-loaded existing Quest2Paper roles; native integration not verified by file checks"}
 
 def validate_writer(project: Path, report: dict, analyst: dict, m: dict) -> dict:
     from .visual_abstract import project_file, read_json

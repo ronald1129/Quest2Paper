@@ -13,7 +13,7 @@ def closure(project, artifacts):
         if not path.is_relative_to(project):
             return
         relative = path.relative_to(project)
-        if any(p.lower() in {'.env', '.git', '.ssh', '.aws', '.researchos'} for p in relative.parts):
+        if any(p.lower() in {'.env', '.git', '.ssh', '.aws', '.researchos', '.quest2paper'} for p in relative.parts):
             raise ValueError('Supporting evidence enters a protected directory')
         if path.name == 'state.json' and path.parent.parent.name == 'deepseek':
             raise ValueError('Live API state cannot be immutable evidence; use a retained snapshot')

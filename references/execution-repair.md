@@ -1,6 +1,6 @@
 > Native-only edition (2026-10-28): historical external-provider passages in this reference are inactive. Every task uses native Codex; all scientific, review and production requirements still apply. See [native-only operation](native-only.md).
 
-# V3 attached execution and durable recovery
+# Quest2Paper attached execution and durable recovery
 
 For native-default runs, the initiating chat is coordinator. For a new frozen DeepSeek hybrid run, DeepSeek owns research coordination and the initiating host is the deterministic bridge described in [deepseek-hybrid.md](deepseek-hybrid.md). `dispatch` emits compact task packets/reservations, not nested Codex/model calls. Foreground `supervise` returns the same attached packet. The chat invokes genuine host specialists and owns receipts/progress/cancellation/checkpoints. No scheduler/guardian/detached coordinator by default.
 
