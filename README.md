@@ -2,9 +2,17 @@
 
 [![Native Codex](docs/badges/host.svg)](references/native-only.md) [![Python 3.11 or later](docs/badges/python.svg)](#quick-start) [![13 agent roles](docs/badges/agents.svg)](#agent-directory) [![208 offline tests passed](docs/badges/tests.svg)](#validation) [![Private review](docs/badges/status.svg)](#sharing-and-license)
 
-**Investigate a research question in Codex, trace each claim to evidence, and rebuild the paper from its sources.**
+**Autonomous scientific research in any field, from a research direction and data to a complete paper.**
 
-Bring a dataset, a conjecture, a notebook, or an unfinished manuscript. A coordinator in your Codex chat assigns work to specialists and sends each result to independent reviewers. If the evidence contradicts your hypothesis, the workflow keeps that finding and records what changed.
+Research Paper Pipeline V3 is a Codex skill designed to carry out a scientific investigation across disciplines. Start with a direction you want to explore and the data you have. You can also bring code, preliminary results or a theoretical conjecture. You don’t need a finished hypothesis or a draft.
+
+- **You set the direction.** Define the question or broad objective, what the agents may access and how much time or computation they may use.
+- **The agents conduct the investigation.** A coordinator assigns specialists to review the literature, develop competing hypotheses, design tests, analyze data or construct proofs. Independent reviewers challenge the findings and send weak claims back for revision.
+- **The team produces the paper when the evidence supports it.** The agents write the manuscript and supplement, create figures and an editable graphical abstract, and verify that the paper and computational results can be rebuilt from their sources.
+
+A negative result can support a complete paper. If essential evidence is missing, the team reports what it found, what remains unresolved and what would settle the question.
+
+By default, the work stays visible in your Codex chat. [Unattended execution](references/unattended-operation.md) requires explicit authorization. You retain control over scope changes and journal submission.
 
 [Quick start](#quick-start) · [Example prompts](#example-prompts) · [Agent directory](#agent-directory) · [Companion skills](#companion-skills) · [Operator guide](GUIDE.md) · [Credits](docs/CREDITS.md)
 
@@ -92,6 +100,21 @@ Stop after the plan. Ask me before downloading or running anything.
 ```
 
 ## Example prompts
+
+### Start with a research direction and data
+
+```text
+Use $research-paper-pipeline-v3 to investigate how urban tree cover
+relates to summer heat. I have neighborhood temperature records,
+canopy maps and a data dictionary. Start by checking what the data
+can establish and which alternative explanations we can test.
+
+Within the approved project scope and budget, carry the investigation
+through analysis, independent review and reproduction. If the evidence
+supports a contribution, prepare a complete paper with figures and
+supplementary methods. Report unresolved limitations and stop before
+submission.
+```
 
 ### Compare two models on unseen data
 
