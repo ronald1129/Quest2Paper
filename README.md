@@ -4,15 +4,27 @@
 
 **Autonomous scientific research across disciplines, from a research direction and data to a complete paper.**
 
-Quest2Paper is a native Codex skill for autonomous scientific research. Bring a question and the data you have, or start with a conjecture, code or research notes. You can begin before you have a precise hypothesis. The skill name in Codex is `$quest2paper`.
+Bring a question and the data you have, or start with a conjecture, code or research notes. In Codex, use `$quest2paper` to coordinate the investigation. You set the scope, permissions and budget.
 
-You set the scope, permissions and budget. Within those limits, the coordinator assigns specialists to review the literature, formulate competing explanations, design tests, analyze data or construct proofs. Independent reviewers can send work back for correction. When the evidence supports a contribution, the team prepares the manuscript, supplement and figures and checks that the package can be rebuilt.
-
-**A negative result can support a complete paper.** If an essential claim remains unresolved, the workflow records what failed and what evidence would settle it. Work stays visible in your chat by default. [Unattended execution](references/unattended-operation.md) and external submission each require separate authorization.
-
-[What makes Quest2Paper different](#what-makes-quest2paper-different) · [Quick start](#quick-start) · [Examples](#example-prompts) · [Agents](#agent-directory) · [Validation](#validation) · [Credits](docs/CREDITS.md)
+[Features](#features) · [What makes Quest2Paper different](#what-makes-quest2paper-different) · [Quick start](#quick-start) · [Examples](#example-prompts) · [Agents](#agent-directory) · [Validation](#validation) · [Credits](docs/CREDITS.md)
 
 > **Private review edition.** The software has passed offline tests. Scientific performance across fields and complete live runs remain unverified. Full production requires [separate companion skills](#companion-skills), including an editing skill with no public installer.
+
+## Features
+
+- 🧭 **Research planning** — Turn a broad direction into testable questions and define what would change the conclusion.
+- 🤖 **13 specialist roles** — A Codex coordinator assigns tasks and runs independent work in parallel when capacity allows.
+- 🔍 **Literature review** — Connect manuscript claims to supporting passages in primary sources.
+- 🧪 **Hypothesis testing** — Compare rival explanations and separate exploratory findings from independent confirmation.
+- 📐 **Mathematical reasoning** — Check assumptions, develop proofs and search for counterexamples.
+- 📊 **Numerical analysis** — Test solvers against known cases and record uncertainty, convergence and failures.
+- 🛡️ **Independent review** — Separate authors from reviewers and send affected claims back for correction.
+- 📝 **Manuscript preparation** — Draft the paper and supplement, then check that edits preserve scientific meaning.
+- 🎨 **Scientific figures** — Build plots from evidence and reconstruct the approved graphical abstract as editable SVG.
+- 🔄 **Reproducibility** — Rebuild outputs in a clean workspace and compare them with the accepted results.
+- 📦 **Research package** — Assemble manuscript sources, PDFs, figures and reproduction code in a verified archive.
+
+**A negative result can support a complete paper.** If essential evidence is missing, the workflow reports what remains unresolved. Work stays visible in chat by default. [Unattended execution](references/unattended-operation.md) and external submission each require separate authorization.
 
 ![Figure 1. The coordinator assigns tasks. Specialists produce work and independent reviewers check it. Accepted claims can advance to a manuscript, while unresolved results return to review or a report.](docs/figures/workflow.svg)
 
@@ -56,6 +68,7 @@ These projects overlap. This comparison describes their documented goals and the
 <details>
 <summary><strong>Contents</strong></summary>
 
+- [Features](#features)
 - [What makes Quest2Paper different](#what-makes-quest2paper-different)
 - [Quick start](#quick-start)
 - [Example prompts](#example-prompts)
