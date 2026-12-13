@@ -391,6 +391,6 @@ The four workflow illustrations were adapted from slides 5–8 of the original p
 
 ## 🔒 Sharing and license
 
-Quest2Paper is in private review. Original software, documentation and skill instructions are licensed under [Apache 2.0](LICENSE). See [NOTICE](NOTICE), [third-party terms and artwork exclusions](docs/THIRD_PARTY_LICENSES.md) and [credits](docs/CREDITS.md). Confirm illustration rights before public release. Keep private data and run directories outside the source tree.
+Quest2Paper is in private review. Original software, documentation, skill instructions and the four workflow illustrations are licensed under [Apache 2.0](LICENSE). See [NOTICE](NOTICE), [third-party terms and artwork provenance](docs/THIRD_PARTY_LICENSES.md) and [credits](docs/CREDITS.md). Keep private data and run directories outside the source tree.
 
 [How to contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Citation](CITATION.cff) · [Changes](CHANGELOG.md)

@@ -1,6 +1,6 @@
 # Scope of the Apache 2.0 license
 
-The [license](../LICENSE) covers original Quest2Paper code, skill instructions, examples and documentation. Preserve [NOTICE](../NOTICE) and the following notices with redistributed copies. The project license grants no rights to third-party services, project inputs or excluded artwork.
+The [license](../LICENSE) covers original Quest2Paper code, skill instructions, examples and documentation. Preserve [NOTICE](../NOTICE) and the following notices with redistributed copies. The project license grants no rights to third-party services, project inputs or third-party artwork.
 
 ## Included materials
 
@@ -8,7 +8,19 @@ The [license](../LICENSE) covers original Quest2Paper code, skill instructions, 
 |---|---|
 | Adapted editorial guidance and retained source | [MIT notice for no-ai-slop](../skills/humanize-scientific-writing/references/no-ai-slop-source/LICENSE) |
 | Vocabulary data and derived editorial checks | [Kobak and González-Márquez MIT notice](../skills/humanize-scientific-writing/references/source/LICENSE_kobak_data.txt) and [Matsui MIT notice](../skills/humanize-scientific-writing/references/source/LICENSE_matsui_data.txt) |
-| Four presentation illustrations under docs/figures | Private review only. Confirm rights to all embedded art and document permission or remove the figures and references before public release. |
+
+## Original artwork
+
+The project creator confirmed on 13 December 2026 that they created the four ResearchOS diagrams and all embedded artwork. The adapted Quest2Paper figures are included under [Apache 2.0](../LICENSE). Each embedded PNG matched its source in the reviewed ResearchOS presentation byte for byte.
+
+| Quest2Paper illustration | Source slide | Embedded PNGs |
+|---|---:|---:|
+| [Workflow](figures/workflow.svg) | 5 | 10 |
+| [Investigation](figures/investigation.svg) | 6 | 13 |
+| [Editing](figures/editing.svg) | 7 | 6 |
+| [Graphical abstract](figures/graphical-abstract.svg) | 8 | 10 |
+
+This statement covers the four included SVG files. It does not extend to the entire slide deck, external reference libraries or future research outputs.
 
 ## Installed separately
 
