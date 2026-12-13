@@ -1,6 +1,6 @@
 # Preserve approved design in editable reconstruction
 
-Give scientific-svg-redraw the approved AI image/hash, scientific packet, selected composition, style spec, label/equation inventory, arrow semantics, real-data plot sources if relevant, intended dimensions and current review reports. Keep approved image immutable. Maximum three reconstruction attempts per approved reference; persist count in redraw/reconstruction_manifest.json and reserve before work. A new approved reference must result from the generation workflow, not renaming a failed image to reset budgets.
+Give quest2paper-svg the approved AI image/hash, scientific packet, selected composition, style spec, label/equation inventory, arrow semantics, real-data plot sources if relevant, intended dimensions and current review reports. Keep approved image immutable. Maximum three reconstruction attempts per approved reference; persist count in redraw/reconstruction_manifest.json and reserve before work. A new approved reference must result from the generation workflow, not renaming a failed image to reset budgets.
 
 Preserve meaningful visual detail and hierarchy rather than simplifying to boxes. Retain scripts, inputs and regeneration instructions. SVG contains editable objects/text rather than a placed screenshot. Raster scientific inserts may remain raster with recorded provenance/effective resolution. Inspect both original and reconstructed artwork; XML compatibility is not scientific fidelity or visual quality.
 

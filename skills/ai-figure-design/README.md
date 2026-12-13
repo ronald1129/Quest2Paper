@@ -10,7 +10,7 @@ Select `instructions.visual_abstract.generator: ai-figure-design` in the project
 
 ## Standalone installation
 
-Copy this folder to `<CODEX_HOME>/skills/ai-figure-design` (normally `~/.codex/skills/ai-figure-design`). Python 3.10+ runs deterministic helpers; Python 3.11+ can independently parse TOML with `tomllib`. No Python package installation is necessary for state helpers. Native agents and image generation require a supported Codex runtime, an authenticated account, and actual tool availability. SVG/PDF rendering is supplied by scientific-svg-redraw and its environment.
+Copy this folder to `<CODEX_HOME>/skills/ai-figure-design` (normally `~/.codex/skills/ai-figure-design`). Python 3.10+ runs deterministic helpers; Python 3.11+ can independently parse TOML with `tomllib`. No Python package installation is necessary for state helpers. Native agents and image generation require a supported Codex runtime, an authenticated account, and actual tool availability. For editable reconstruction use the sibling quest2paper-svg skill and the Quest2Paper rendering environment.
 
 For project-scoped native roles:
 
@@ -36,7 +36,7 @@ Use a project outside the installed skill. Optional project-local JSON passed wi
 
 Dimensions are example settings, not a journal rule. A pipeline caller should pass its actual abstract-box dimensions.
 
-Invoke: `Use $ai-figure-design on <paper>; save everything under <project>; create and review the AI graphical abstract, then use scientific-svg-redraw for editable SVG, PDF, and 300-dpi PNG. Do not run a paper pipeline.`
+Invoke: `Use $ai-figure-design on <paper>; save everything under <project>; create and review the AI graphical abstract, then use quest2paper-svg for editable SVG, PDF, and 300-dpi PNG. Do not run a paper pipeline.`
 
 ## Execution and checkpoints
 
@@ -65,6 +65,6 @@ Run `python -B -m unittest discover -s <skill>/tests -v`. Tests use disposable p
 
 ## Rendering dependencies
 
-Core scripts use the standard library only. The selected redraw installation owns its renderer prerequisites. If it needs Python packages, create a project environment (`python -m venv <project>/.runtime/render-env`) and install the requirements named by that redraw installation with this environment's Python, rather than installing globally. Common choices are Pillow, CairoSVG and pypdf; do not assume these alone supply Windows Cairo system libraries. A missing renderer/font is a reported prerequisite failure. Do not silently install unknown executables or download a replacement image service. Actual PDF font/dimension inspection can use a supported PDF library or installed pdffonts/pdfinfo, with output saved in the project.
+Core scripts use the standard library only. Quest2Paper lists renderer prerequisites in its root requirements.txt. If it needs Python packages, create a project environment (`python -m venv <project>/.runtime/render-env`) and install the requirements named by that redraw installation with this environment's Python, rather than installing globally. Common choices are Pillow, CairoSVG and pypdf; do not assume these alone supply Windows Cairo system libraries. A missing renderer/font is a reported prerequisite failure. Do not silently install unknown executables or download a replacement image service. Actual PDF font/dimension inspection can use a supported PDF library or installed pdffonts/pdfinfo, with output saved in the project.
 
 Source inspiration: https://github.com/dwzhu-pku/PaperBanana (Retriever → Planner → Stylist → Visualizer → Critic). Our workflow additionally maps whole-paper claims and verifies editable reconstruction. It does not claim PaperBanana benchmark equivalence.

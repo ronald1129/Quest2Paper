@@ -110,8 +110,7 @@ def validate_v3(project_path, config_path, value):
         if strict:
             from .visual_abstract import verify_redraw, resolve_corpus
             try:
-                path = Path(visual.get('redraw_skill_dir', str(Path.home()/'.codex/skills/scientific-svg-redraw'))).expanduser()
-                capabilities['redraw'] = verify_redraw(str(path if path.is_absolute() else project_path/path))
+                capabilities['redraw'] = verify_redraw()
             except (OSError,ValueError,PipelineError) as exc:
                 errors.append('Required editable redraw: ' + str(exc))
             if visual.get("generator", "imagegen") != "imagegen" or visual.get("reference_pack_dir"):
@@ -120,7 +119,7 @@ def validate_v3(project_path, config_path, value):
                     capabilities['reference_corpus'] = resolve_corpus(str(path if path.is_absolute() else project_path/path))
                 except (KeyError,OSError,ValueError,PipelineError) as exc:
                     errors.append('Required graphical reference corpus: ' + str(exc))
-        # Optional corpus and redraw availability can be supplied at the draft stage.
+        # Optional corpus availability can be supplied at the draft stage.
         capabilities["image_generation"]="NATIVE_TOOL_CHECK_DEFERRED_TO_VISUAL_STAGE"
         capabilities["editable_reconstruction"]="SKILL_CHECK_REQUIRED_AT_VISUAL_STAGE"
     else: capabilities["image_generation"]="NOT_APPLICABLE"
@@ -138,7 +137,7 @@ def validate_v3(project_path, config_path, value):
             else:
                 try:
                     check = subprocess.run([str(interpreter), '-B', '-c',
-                        'import yaml,numpy,scipy,matplotlib,sympy,fitz,reportlab,svglib,PIL,pypdf;print("available")'],
+                        'import yaml,numpy,scipy,matplotlib,sympy,pypdfium2,reportlab,svglib,PIL,pypdf;print("available")'],
                         capture_output=True, text=True, timeout=60, check=False)
                     if check.returncode: errors.append('Project numerical/PDF/export dependencies are unavailable')
                     capabilities['project_python_imports'] = 'PASS' if not check.returncode else 'FAIL'
@@ -228,7 +227,7 @@ def validate_legacy_config(project_path, config_path, value):
     import importlib.util
     import importlib.metadata
     capabilities["dependency_versions"] = {}
-    for module, distribution in (("reportlab", "reportlab"), ("svglib", "svglib"), ("pymupdf", "PyMuPDF"),
+    for module, distribution in (("reportlab", "reportlab"), ("svglib", "svglib"), ("pypdfium2", "pypdfium2"),
                                  ("matplotlib", "matplotlib"), ("yaml", "PyYAML")):
         if importlib.util.find_spec(module) is None:
             errors.append(f"Required export/runtime dependency unavailable: {distribution}")
@@ -242,7 +241,11 @@ def validate_legacy_config(project_path, config_path, value):
         errors.append("Required figure font unavailable: " + str(exc))
     visual = value.get("instructions", {}).get("visual_abstract", {})
     from .visual_abstract import resolve_corpus, verify_redraw
-    for key, function in (("reference_pack_dir", resolve_corpus), ("redraw_skill_dir", verify_redraw)):
+    try:
+        capabilities["redraw"] = verify_redraw()
+    except (PipelineError, ValueError, OSError) as exc:
+        errors.append(str(exc))
+    for key, function in (("reference_pack_dir", resolve_corpus),):
         if key == "reference_pack_dir" and visual.get("generator", "imagegen") == "imagegen" and not visual.get(key):
             continue
         directory = visual.get(key)

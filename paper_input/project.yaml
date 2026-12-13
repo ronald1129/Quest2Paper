@@ -28,9 +28,8 @@ instructions:
     caption: false
     placement: abstract_box
     generator: imagegen
-    # Supply design corpus and editable-redraw skill at the visual stage.
+    # Supply authorized design corpus if needed at the visual stage.
     # reference_pack_dir: additional_material/visual_abstract_examples
-    # redraw_skill_dir: "~/.codex/skills/scientific-svg-redraw"
 execution:
   mode: foreground
   sandbox: workspace-write

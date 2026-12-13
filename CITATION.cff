@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the software and record the commit used in your study."
+title: Quest2Paper
+type: software
+authors:
+  - name: Quest2Paper contributors
+repository-code: "https://github.com/ronald1129/Quest2Paper"
+license: Apache-2.0

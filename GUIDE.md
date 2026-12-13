@@ -13,12 +13,12 @@ The first command checks the file inventory, SHA-256 digests and common sensitiv
 
 ## Run offline tests
 
-These tests need only three packages and no Codex account. They use real bundled skills and temporary fixtures for external skills. Run the second mode after installing real skills to exercise file discovery with those skills.
+The offline suite includes a real rendering test and requires the packages listed in requirements-test.txt. It needs no Codex account. They use real bundled skills and temporary fixtures for external skills. Run the second mode after installing real skills to exercise file discovery with those skills.
 
 ```sh
 python3 -m venv ../quest2paper-test-env
 . ../quest2paper-test-env/bin/activate
-python -m pip install "pytest>=8,<10" "PyYAML>=6,<7" "pypdf>=5,<8"
+python -m pip install -r requirements-test.txt
 python -B -m pytest -q
 python -B scripts/run_pipeline.py --help
 # Optional after setup
@@ -31,7 +31,7 @@ For full research dependencies, review [requirements.txt](requirements.txt) befo
 
 1. Copy the extracted folder as `~/.codex/skills/quest2paper` only if the destination is unused. Exclude virtual environments, caches and Git metadata. Keep research files elsewhere.
 2. From that folder, preview the 13 project agents with `python scripts/install_agents.py --scope project --project /path/to/project --dry-run`. Review the destination before repeating without `--dry-run`. Start a fresh Codex session in that project.
-3. Run `python -B scripts/setup_skills.py` to choose missing repositories interactively. The dependency cache is under `~/.codex/rpp-v3-dependencies` for K-Dense and Nature. Alternatively, install independently reviewed companion skills under `~/.codex/skills`. See [the task mapping](pipeline/skills.py) for the exact names. Literature, methods, math, statistics, figures, writing and citations use K-Dense and Nature skills in their original nested layout or by individual skill name. [Humanize Scientific Writing](skills/humanize-scientific-writing/README.md) and [AI Figure Design](skills/ai-figure-design/README.md) are included and checked against their inventories. Do not separately install their standalone roles for pipeline runs. Use native imagegen by default or explicitly set `instructions.visual_abstract.generator` to `ai-figure-design` for additional planning. Full production still requires native imagegen and external scientific-svg-redraw. Supply authorized reference materials separately. Missing requirements can block completion.
+3. Run `python -B scripts/setup_skills.py` to choose missing repositories interactively. The dependency cache is under `~/.codex/rpp-v3-dependencies` for K-Dense and Nature. Alternatively, install independently reviewed companion skills under `~/.codex/skills`. See [the task mapping](pipeline/skills.py) for the exact names. Literature, methods, math, statistics, figures, writing and citations use K-Dense and Nature skills in their original nested layout or by individual skill name. [Humanize Scientific Writing](skills/humanize-scientific-writing/README.md) and [AI Figure Design](skills/ai-figure-design/README.md) are included and checked against their inventories. Do not separately install their standalone roles for pipeline runs. Use native imagegen by default or explicitly set `instructions.visual_abstract.generator` to `ai-figure-design` for additional planning. Full production still requires native imagegen and bundled quest2paper-svg. Supply authorized reference materials separately. Missing requirements can block completion.
 4. Copy [the sample configuration](paper_input/project.yaml) to an external project. Set the direction and data permissions. Ask Codex to use `$quest2paper` and review readiness before authorizing work. A full run has no default spending or time cap. Set explicit limits when needed.
 
 ## Prepare a local release
@@ -42,7 +42,7 @@ Use `python3 -B scripts/check_release.py --zip ../review.zip` from the unchanged
 
 Keep personal profiles, source data, API keys and run folders outside the repository. Profile resolution requires an explicit private file. Generated outputs may include author details, machine paths and research data. Inspect them separately. Review project scripts before execution. Use sandboxed workspaces and authorize any dependency installs separately.
 
-No distribution license has been selected for this review copy. Confirm rights to the code and prompts and choose a license before inviting reuse.
+See [Apache 2.0](LICENSE), [NOTICE](NOTICE) and the [third-party inventory](docs/THIRD_PARTY_LICENSES.md) before redistribution.
 
 See the [venue and disclosure worksheet](references/venue-review.md) before choosing a submission format.
 
@@ -59,7 +59,7 @@ An independent scientific workflow organized around a research direction and the
 - One ordinary-artifact review, two high-risk scientific reviews, three distinct final whole-package reviewers. Structural certification reuses accepted current reviews, not an extra LLM.
 - Direction/hypotheses are provisional. Accepted essential contribution unlocks writing; optional extensions can be deferred. Theoretical work does not invent a dataset.
 - No imposed time, call, token, retry, visual-attempt or branch caps by default. Account for actual/unavailable usage; preserve explicit user and legacy frozen limits across recovery.
-- Exact retained V2 typography, approximately 15-page target, separate main/supplement sources and PDFs, six main/five supplementary figures, mandatory native imagegen graphical abstract and scientific-svg-redraw editable master. The inventory is enforced; report conflicting user/venue constraints honestly and never pad or fabricate evidence.
+- Exact retained V2 typography, approximately 15-page target, separate main/supplement sources and PDFs, six main/five supplementary figures, mandatory native imagegen graphical abstract and quest2paper-svg editable master. The inventory is enforced; report conflicting user/venue constraints honestly and never pad or fabricate evidence.
 - Required late final_humanization follows draft approval and passes independent semantic review before graphical-abstract work. submission_package follows final_audit; COMPLETE requires venue/declarations/current outputs/reproduction. Technical reports preserve findings without successful completion.
 
 ## Future authorized project
@@ -110,7 +110,7 @@ Pause/stop signals work and preserves state; confirm actual native/remote termin
 
 `qualify --spec FILE` checks declared exact solver/code against independent cases before outcome-bearing production. Generated controllers use validated authorization/status/exception APIs. `reproduce --spec FILE` starts from declared hashes in a clean workspace with expected outputs initially absent and checks exact/tolerant results. A copied result or exit zero alone is inadequate. Pure theoretical manuscripts still require fresh document/build reproduction. Their reproducibility_code may consist of a TeX build script and proof-source verification; declare actual source/compiler inputs and expected build/verification outputs. No numerical analysis or solver is forced when reviewed applicability marks it unnecessary. Current manuscript acceptance requires fresh PDFs to match the accepted SHA-256 hashes, with actual accepted TeX/BibTeX/supplement source hashes; structural/JSON PDF equivalence is not implemented. SOURCE_DATE_EPOCH/FORCE_SOURCE_DATE are supported, and any approved normalization must be applied consistently so exact bytes still match. Computational deliverables additionally declare analysis_reproduction_outputs. See [numerical qualification](references/numerical-qualification.md).
 
-`skills --task TASK --select PATH... --artifacts OUTPUT...` records selected skill hashes and outputs. Relevant K-Dense/Nature, mathematics, literature/citations, humanization, plotting, LaTeX/PDF, AI design and SVG redraw require separate setup; names in documentation do not prove actual invocation. Load only necessary guidance.
+`skills --task TASK --select PATH... --artifacts OUTPUT...` records selected skill hashes and outputs. Relevant K-Dense/Nature, mathematics, literature/citations, plotting and LaTeX/PDF tools require separate setup. Editing, AI design and SVG instructions ship with this copy; names in documentation do not prove actual invocation. Load only necessary guidance.
 
 The [publication profile](references/publication-profile.md) retains actual fonts, dimensions, pink links and two-column mathematics. Supplement substantiates the main contribution. Quantitative figures require traced data; mandatory contract-1 graphical abstracts are separately checked and reconstructed to genuine editable vectors. A bitmap-only SVG is insufficient. Live tools and third-party rights remain dependencies; verification is pending until exercised.
 

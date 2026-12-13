@@ -31,7 +31,8 @@ def export_svg(project: Path, source: str, *, width_in: float, height_in: float)
     from reportlab.pdfbase.ttfonts import TTFont
     from reportlab.graphics import renderPDF
     from svglib.svglib import svg2rlg
-    import pymupdf
+    import pypdfium2
+    from contextlib import closing
     font=font_manager.findfont(font_manager.FontProperties(family=["Arial","Liberation Sans","DejaVu Sans"]),fallback_to_default=False)
     for family in ("Arial","Liberation Sans","DejaVu Sans"):
         for suffix,weight,style in (("","normal","normal"),("-Bold","bold","normal"),
@@ -46,8 +47,10 @@ def export_svg(project: Path, source: str, *, width_in: float, height_in: float)
     pdf=contained(project,source_path.with_suffix(".pdf"))
     png=contained(project,source_path.with_suffix(".png"))
     renderPDF.drawToFile(drawing,str(pdf))
-    with pymupdf.open(pdf) as document:
-        document[0].get_pixmap(dpi=300).save(png)
+    with closing(pypdfium2.PdfDocument(str(pdf))) as document:
+        with closing(document[0]) as page, closing(page.render(scale=300/72)) as bitmap:
+            with bitmap.to_pil() as preview:
+                preview.save(png, dpi=(300, 300))
     from .isolation import sha
     return {"pdf":str(pdf),"png":str(png),"dpi":300,"font_file":font,
             "source_sha256":sha(source_path),"pdf_sha256":sha(pdf),"png_sha256":sha(png)}

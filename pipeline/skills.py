@@ -16,14 +16,14 @@ TASK_SKILLS = {
     "supplement": ["vendor/skills/k-dense/skills/scientific-writing/SKILL.md"],
     "citations": ["vendor/skills/nature/skills/nature-citation/SKILL.md"],
     "visual_abstract_concept": ["skills/ai-figure-design/SKILL.md"],
-    "visual_abstract": [str(Path.home()/".codex/skills/scientific-svg-redraw/SKILL.md")],
+    "visual_abstract": ["skills/quest2paper-svg/SKILL.md"],
     "final_humanization": ["skills/humanize-scientific-writing/SKILL.md"],
 }
 
 
 def verify_bundle(name, directory=None):
     """Validate the skill and its support files before reading instructions."""
-    if name not in {"humanize-scientific-writing", "ai-figure-design"}:
+    if name not in {"humanize-scientific-writing", "ai-figure-design", "quest2paper-svg"}:
         raise PipelineError("Unknown bundled skill")
     pin = ROOT / "references" / (name + "-dependency.json")
     spec = json.loads(pin.read_text(encoding="utf-8"))

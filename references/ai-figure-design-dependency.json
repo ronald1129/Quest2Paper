@@ -4,11 +4,11 @@
   "files": [
     {
       "path": "README.md",
-      "sha256": "21ba5252671061d58044ebfc1e898a9fff1b3df23018e28f016cbae5c624cad3"
+      "sha256": "17b222f0babbce6d7fb274f75ff1f336cedeaec9b0f0580b8063d6a64ef5047c"
     },
     {
       "path": "SKILL.md",
-      "sha256": "a8fdcbe7c82b0e980de6ee17a83c85b4ae088c176648001c5e7215ec99ed990e"
+      "sha256": "6be7265484905675eee14226fadf33f7ad6536b1bb5135e2337816438886c17c"
     },
     {
       "path": "agents/afd_certifier.toml",
@@ -68,7 +68,7 @@
     },
     {
       "path": "references/redraw-handoff.md",
-      "sha256": "7381beee5599ef0c9014885667f613ce51fa9fb82e51c2394eaa0b4dda771aac"
+      "sha256": "f7f7d954d7a24977533cb660464668ec35aaf0bd06a1ef36a6ef68f5da465c7b"
     },
     {
       "path": "references/review-rubric.md",

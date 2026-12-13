@@ -6,7 +6,7 @@ Use [submission production contract](submission-production.md) for new submissio
 
 ## Provider-aware independence
 
-Native-default runs retain genuine Codex host captures. Explicit hybrid runs follow [deepseek-hybrid.md](deepseek-hybrid.md): actual API request/response captures and separate task/session/context identities bind DeepSeek work; the compatibility native_agent_id field identifies an API session and does not certify native execution. Codex retains mathematics/theory and proof review, plus exact ai-figure-design/scientific-svg-redraw workflows and their review. Distinct API sessions can share correlated biases. Provider identity and structural validation never establish scientific validity. No hidden provider fallback or self-approval is allowed.
+Native-default runs retain genuine Codex host captures. Explicit hybrid runs follow [deepseek-hybrid.md](deepseek-hybrid.md): actual API request/response captures and separate task/session/context identities bind DeepSeek work; the compatibility native_agent_id field identifies an API session and does not certify native execution. Codex retains mathematics/theory and proof review, plus exact ai-figure-design/quest2paper-svg workflows and their review. Distinct API sessions can share correlated biases. Provider identity and structural validation never establish scientific validity. No hidden provider fallback or self-approval is allowed.
 
 ## Scientific substance
 

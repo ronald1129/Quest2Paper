@@ -3,8 +3,14 @@
 !*/
 !/.gitattributes
 !/.gitignore
+!/CHANGELOG.md
+!/CITATION.cff
+!/CONTRIBUTING.md
 !/GUIDE.md
+!/LICENSE
+!/NOTICE
 !/README.md
+!/SECURITY.md
 !/SKILL.md
 !/agents/openai.yaml
 !/agents/rpp_v3_coordinator.toml
@@ -21,6 +27,7 @@
 !/agents/rpp_v3_science_reviewer.toml
 !/agents/rpp_v3_statistics.toml
 !/docs/CREDITS.md
+!/docs/THIRD_PARTY_LICENSES.md
 !/docs/badges/agents.svg
 !/docs/badges/host.svg
 !/docs/badges/python.svg
@@ -30,6 +37,7 @@
 !/docs/figures/graphical-abstract.svg
 !/docs/figures/investigation.svg
 !/docs/figures/workflow.svg
+!/examples/eeg_leakage.py
 !/paper_input/project.yaml
 !/pipeline/__init__.py
 !/pipeline/budgets.py
@@ -86,8 +94,8 @@
 !/references/post-acceptance-combination.md
 !/references/previous-agent-hashes.json
 !/references/publication-profile.md
+!/references/quest2paper-svg-dependency.json
 !/references/redraw-adapter.md
-!/references/redraw-source-comparison.json
 !/references/reproduction-spec-example.json
 !/references/researcher-profile-and-palette.md
 !/references/sharing-release.md
@@ -177,11 +185,13 @@
 !/skills/humanize-scientific-writing/tests/fixtures.json
 !/skills/humanize-scientific-writing/tests/test_catalogue_checks.py
 !/skills/humanize-scientific-writing/tests/test_review_tools.py
+!/skills/quest2paper-svg/SKILL.md
 !/tests/conftest.py
 !/tests/test_bundled_skills.py
 !/tests/test_companions.py
 !/tests/test_distribution.py
 !/tests/test_native_only_retirement.py
+!/tests/test_preview.py
 !/tests/test_submission_contract.py
 !/tests/test_submission_scheduler.py
 !/tests/test_unlimited_usage.py

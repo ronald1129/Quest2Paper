@@ -175,7 +175,7 @@ def bootstrap(project: str | Path, run: str | Path, *, install_system: bool) -> 
                 report["errors"].append(f"Python dependencies could not be installed from {requirement}")
                 break
         if not report["errors"]:
-            action = _run([str(python_path), "-c", "import yaml,numpy,scipy,pandas,matplotlib,sklearn,sympy,PIL,pypdf,docx,reportlab,svglib,pymupdf"],
+            action = _run([str(python_path), "-c", "import yaml,numpy,scipy,pandas,matplotlib,sklearn,sympy,PIL,pypdf,docx,reportlab,svglib,pypdfium2"],
                           timeout=30)
             report["actions"].append(action)
             if not action["ok"]:

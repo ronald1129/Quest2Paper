@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT))
 
 def dependencies():
     for spec in (ROOT / "requirements.txt").read_text().splitlines():
-        name, low, high = re.fullmatch(r"([\w-]+)>=([\d.]+),<(\d+)", spec).groups()
+        name, low, high = re.fullmatch(r"([\w-]+)>=([\d.]+),<([\d.]+)", spec).groups()
         try:
             current = version(name)
         except PackageNotFoundError:

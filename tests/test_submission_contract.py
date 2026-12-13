@@ -174,4 +174,4 @@ def test_skills_follow_late_editorial_and_visual_order():
     assert "humanize-scientific-writing" not in {s["name"] for s in select("manuscript_text")}
     assert "humanize-scientific-writing" in {s["name"] for s in select("final_humanization")}
     assert "imagegen" in {s["name"] for s in select("visual_abstract_concept")}
-    assert "scientific-svg-redraw" in {s["name"] for s in select("visual_abstract")}
+    assert "quest2paper-svg" in {s["name"] for s in select("visual_abstract")}

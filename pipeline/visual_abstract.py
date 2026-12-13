@@ -16,7 +16,6 @@ from typing import Any
 from .core import PipelineError, file_hash
 
 STRICT_STAGES = {"draft_approval", "visual_abstract_concept", "visual_abstract"}
-REDRAW_COMMIT = "ae2a9e8b582deada4206fab254810be1070bad1d"
 REVIEW_DOMAINS = {1: "scientific_fidelity", 2: "clarity", 3: "visual_quality"}
 LEDGER_FIELDS = {"claim_id", "evidence_location", "element_id", "classification",
                  "reason", "representation", "required_labels", "arrow_semantics",
@@ -91,32 +90,11 @@ def resolve_corpus(directory: str) -> dict[str, Any]:
         {"path": name, "sha256": file_hash(root / name)} for name in required]}
 
 
-def verify_redraw(directory: str) -> dict[str, Any]:
-    """Require an externally inspected pin and exact file hashes; no install."""
-    root = Path(directory).expanduser().resolve()
-    pin_path = root / "REVIEWED_SOURCE.json"
-    if not pin_path.is_file():
-        raise PipelineError("Redraw prerequisite missing: pinned skill and REVIEWED_SOURCE.json")
-    pin = json.loads(pin_path.read_text())
-    from .external import APPROVED_ARCHIVE
-    archive_ok = pin.get("source_type") == "reviewed_archive" and pin.get("archive_sha256") == APPROVED_ARCHIVE
-    if (pin.get("commit") != REDRAW_COMMIT and not archive_ok) or not pin.get("files"):
-        raise PipelineError("Redraw source pin must identify the previously reviewed commit")
-    if archive_ok:
-        comparison = json.loads((Path(__file__).resolve().parents[1] / "references/redraw-source-comparison.json").read_text())
-        expected = {r["path"]: r["archive_sha256"] for r in comparison["files"]}
-        actual = {r["path"]: r["sha256"] for r in pin["files"]}
-        if actual != expected:
-            raise PipelineError("Redraw file hashes do not match the independently reviewed archive")
-    for item in pin["files"]:
-        path = (root / item["path"]).resolve()
-        if not path.is_relative_to(root) or not path.is_file() or file_hash(path) != item["sha256"]:
-            raise PipelineError("Redraw prerequisite file hash mismatch")
-    required = {"SKILL.md", "scripts/svg_primitives.py", "scripts/ai_svg_check.py"}
-    if not required.issubset({item["path"] for item in pin["files"]}):
-        raise PipelineError("Redraw source review omits required instruction/helper files")
-    return {"root": str(root), "commit": pin.get("commit"), "archive_sha256": pin.get("archive_sha256"),
-            "pin_sha256": file_hash(pin_path), "files": pin["files"]}
+
+
+def verify_redraw(directory=None):
+    from .skills import verify_bundle
+    return verify_bundle("quest2paper-svg", directory)
 
 
 def prepare(pipe: Any, spec_path: str) -> dict[str, Any]:
@@ -128,7 +106,7 @@ def prepare(pipe: Any, spec_path: str) -> dict[str, Any]:
         required = {"abstract", "research_question", "methods", "mathematical_framework",
                     "scope", "supported_findings", "limitations", "claim_evidence",
                     "terminology", "exact_labels", "equations", "semantic_colors",
-                    "line_styles", "typography", "width_in", "height_in", "reference_pack_dir", "redraw_skill_dir"}
+                    "line_styles", "typography", "width_in", "height_in", "reference_pack_dir"}
         direct = m.get("visual_generator") == "imagegen"
         if direct: required.discard("reference_pack_dir")
         if not required.issubset(spec):
@@ -144,10 +122,9 @@ def prepare(pipe: Any, spec_path: str) -> dict[str, Any]:
             if claim["support_type"] not in {"measured", "mathematical", "hypothesis", "prediction", "schematic"}:
                 raise PipelineError("Unknown claim support type")
         corpus_path = Path(spec.get("reference_pack_dir", ".")).expanduser()
-        redraw_path = Path(spec["redraw_skill_dir"]).expanduser()
         corpus = (resolve_corpus(str((corpus_path if corpus_path.is_absolute() else project / corpus_path).resolve()))
                   if spec.get("reference_pack_dir") else {"root": str(project), "available_assets": []})
-        redraw = verify_redraw(str((redraw_path if redraw_path.is_absolute() else project / redraw_path).resolve()))
+        redraw = verify_redraw()
         design_dependency = None
         if m.get("figure_design_integration") == 1:
             from .figure_design import verify_figure_design
@@ -698,7 +675,8 @@ def acceptance_errors(m: dict[str, Any], contract: dict[str, Any]) -> list[str]:
                 report = read_json(project, record["report_path"])
                 if report.get("visual_abstract_hash") != reconstruction["sha256"]:
                     errors.append("Whole-paper review omits the current visual abstract")
-        verify_redraw(packet["redraw"]["root"])
+        if verify_redraw() != packet["redraw"]:
+            errors.append("SVG skill changed since approval. Rebuild the packet.")
     except (PipelineError, KeyError, TypeError, ValueError, OSError) as exc:
         errors.append("Visual abstract acceptance: " + str(exc))
     return sorted(set(errors))

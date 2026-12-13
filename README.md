@@ -1,6 +1,6 @@
 # Quest2Paper
 
-[![Native Codex](docs/badges/host.svg)](references/native-only.md) [![Python 3.11 or later](docs/badges/python.svg)](#quick-start) [![13 agent roles](docs/badges/agents.svg)](#agent-directory) [![276 offline tests passed](docs/badges/tests.svg)](#validation) [![Private review](docs/badges/status.svg)](#sharing-and-license)
+[![Native Codex](docs/badges/host.svg)](references/native-only.md) [![Python 3.11 or later](docs/badges/python.svg)](#quick-start) [![13 agent roles](docs/badges/agents.svg)](#agent-directory) [![279 offline tests passed](docs/badges/tests.svg)](#validation) [![Private review](docs/badges/status.svg)](#sharing-and-license)
 
 **Autonomous scientific research across disciplines, from a research direction and data to a complete paper.**
 
@@ -8,7 +8,7 @@ Bring a question and the data you have, or start with a conjecture, code or rese
 
 [Features](#features) · [What makes Quest2Paper different](#what-makes-quest2paper-different) · [Quick start](#quick-start) · [Examples](#example-prompts) · [Agents](#agent-directory) · [Validation](#validation) · [Credits](docs/CREDITS.md)
 
-> **Private review edition.** The software has passed offline tests. Scientific performance across fields and complete live runs remain unverified. The editing and figure design skills are included. Full production still requires [external tools and skills](#companion-skills).
+> **Private review edition.** The software has passed offline tests. Scientific performance across fields and complete live runs remain unverified. The editing, figure design and SVG skills are included. Full production still requires [external tools and skills](#companion-skills).
 
 <a name="features"></a>
 
@@ -147,53 +147,78 @@ Stop after the plan. Ask me before downloading or running anything.
 
 ## 💡 Example prompts
 
-### 🌳 Start with a research direction and data
+### 🧠 Can a decoder generalize to people it has never seen?
 
 ```text
-Use $quest2paper to investigate how urban tree cover
-relates to summer heat. I have neighborhood temperature records,
-canopy maps and a data dictionary. Start by checking what the data
-can establish and which alternative explanations we can test.
+Use $quest2paper to test whether a compact temporal CNN improves
+left versus right motor imagery decoding over common spatial patterns
+with shrinkage LDA. I have de-identified EEG epochs, event markers,
+session IDs, participant IDs and a preprocessing log.
 
-Within the approved project scope and budget, carry the investigation
-through analysis, independent review and reproduction. If the evidence
-supports a contribution, prepare a complete paper with figures and
-supplementary methods. Report unresolved limitations and stop before
-submission.
+Check event timing, overlapping windows and prior use of the test set.
+Keep every session from a participant in the same outer fold. Fit
+preprocessing and tune both models inside training folds only.
+Estimate the paired difference in balanced accuracy per participant
+and bootstrap participants for a 95% interval. Check whether removing
+frontal channels changes the result before interpreting neural activity.
+
+Within the approved budget, continue through independent review and
+reproduction. Write the paper and supplement if the evidence supports
+a contribution, including a well-supported null result. Report missing
+evidence and unresolved limitations. Stop before external submission.
 ```
 
-### 📈 Compare two models on unseen data
+**What would change the conclusion?** If the advantage vanishes when entire participants are held out, the experiment provides little support for deploying the decoder on new people. A frontal-channel sensitivity analysis alone cannot establish the source of a signal.
+
+### 🔬 Try a synthetic split audit
+
+Run `python3 -B examples/eeg_leakage.py` from the repository root. The [example](examples/eeg_leakage.py) generates five windows per synthetic participant. Each person has a stable eight-feature fingerprint and a randomly assigned label. A nearest-neighbor classifier sees only the features.
+
+| Test split | People shared with training | Correct windows |
+|---|---:|---:|
+| Last window of every participant | 80 | 80/80 (100%) |
+| All windows from 16 unseen participants | 0 | 38/80 (47.5%) |
+
+The classifier can recognize an individual and recall their arbitrary label. The second split removes that shortcut. These numbers come from one fixed synthetic example. There are only 16 independent test participants in the second row. A real study needs participant-level uncertainty estimates.
+
+### 🤖 Does pretraining help with limited labels?
 
 ```text
-Use $quest2paper to plan a comparison of the baseline
-and the proposed model. Several rows belong to each participant.
-Identify the sampling unit, check for leakage across splits and define
-what improvement would be meaningful before looking at test results.
+Use $quest2paper to compare a masked EEG encoder against the same
+architecture trained from scratch at 5%, 20% and 100% of labeled trials.
+Audit subject overlap with the pretraining corpus. Freeze a held-out
+site and use matched seeds, training budgets and tuning trials.
+Prespecify the 20% contrast as primary. Report performance by site,
+calibration and training cost. If pretraining provenance is unavailable,
+flag the limit on claims about unseen participants.
 ```
 
-**Look for** a split by participant, a baseline and a rule for interpreting small differences. If the test set already guided model selection, the plan should flag that limitation.
-
-### 📐 Test a conjecture
+### 📐 When does a graph model lose spatial information?
 
 ```text
-Use $quest2paper to investigate the conjecture in notes.tex.
-List the assumptions, try small counterexamples and separate proven
-steps from open lemmas. Ask an independent reviewer to check the
-weakest step before drafting a theorem.
+Use $quest2paper to study repeated averaging over a connected,
+undirected EEG electrode graph with positive self-loops. Derive
+the limit of row-normalized propagation and bound convergence using
+the second-largest eigenvalue magnitude. Test a disconnected graph
+and a bipartite graph without self-loops. Ask an independent reviewer
+which conclusions survive nonlinear layers and learned weights.
 ```
 
-**Look for** a proof, a counterexample, a narrower claim or a precise record of the unresolved step.
-
-### 🔄 Reproduce a published figure
+### 🔄 Reproduce a time-resolved decoding figure
 
 ```text
-Use $quest2paper to inspect my scripts and the source
-data for Figure 2. Identify missing inputs and propose a clean rebuild.
-Explain how to compare the regenerated values with the reported ones.
-Wait for approval before executing project code.
+Use $quest2paper to reconstruct the reported decoding curve from
+trial predictions, fold assignments and event timestamps. Verify
+the time origin, chance line, participant weighting and correction
+for multiple time points. Compare numeric values before plotting.
+Record missing inputs and wait for approval before executing my code.
 ```
 
-**Look for** an input inventory, a reproducible command and a comparison rule agreed on before rebuilding.
+### ⏱️ Will it keep working until the paper is finished?
+
+The [default project](paper_input/project.yaml) runs in the foreground. The coordinator advances while the Codex session is active and work is permitted. Closing the session can interrupt progress. Resume from the saved project state and check the next pending action.
+
+[Unattended execution](pipeline/supervisor.py) requires explicit authorization, a running supervisor and an available Codex CLI. Both modes respect budgets and review gates. Missing inputs, exhausted limits, failed checks or a decision requiring human judgment can stop progress. A defensible outcome may be a narrower finding or a blocker report. Neither mode guarantees a finished paper or authorizes submission.
 
 <a name="how-independent-review-works"></a>
 
@@ -248,12 +273,13 @@ These are roles the coordinator can call as needed. The default project template
 
 - ✍️ **[Humanize Scientific Writing](skills/humanize-scientific-writing/SKILL.md)** runs after draft approval. It checks 185 vocabulary entries and 32 patterns in context, records editing decisions and protects scientific claims. [See a sample audit](skills/humanize-scientific-writing/examples/demo-audit.json).
 - 🎨 **[AI Figure Design](skills/ai-figure-design/SKILL.md)** is optional. It plans the visual story, reviews the design and prepares the handoff for editable artwork. In the existing [project template](paper_input/project.yaml), change `instructions.visual_abstract.generator` from `imagegen` to `ai-figure-design` before initialization to select it. Native image generation still requires host access.
+- 📐 **[Quest2Paper SVG](skills/quest2paper-svg/SKILL.md)** reconstructs approved graphics as editable vectors and checks the PDF and PNG against the source.
 
-Both skills load directly from this repository. Quest2Paper verifies their support files before use. No separate installation or download is needed for these two skills.
+All three skills load directly from this repository. Quest2Paper verifies their support files before use. No separate installation or download is needed for these skills.
 
 ### External dependencies
 
-**No K-Dense or Nature Skills library is bundled.** The installer offers three pinned public repositories. It fetches a shallow snapshot and keeps selected files and attribution records. See the [source map](docs/CREDITS.md) for revisions, licenses and individual contributions.
+**No K-Dense or Nature Skills library is bundled.** The installer offers two pinned public repositories. It fetches a shallow snapshot and keeps selected files and attribution records. See the [source map](docs/CREDITS.md) for revisions, licenses and individual contributions.
 
 | Source | Selected skills | What they contribute |
 |---|---|---|
@@ -261,10 +287,9 @@ Both skills load directly from this repository. Quest2Paper verifies their suppo
 | K-Dense | `sympy`, `statistical-analysis`, `scientific-writing` | Symbolic checks, statistical methods and supplementary writing |
 | [Nature Skills](https://github.com/Yuan1z0825/nature-skills) | `nature-academic-search`, `nature-citation` | Source discovery and claim-level citations |
 | Nature Skills | `nature-figure`, `nature-writing` | Figure composition and manuscript structure |
-| [Scientific SVG Redraw](https://github.com/ShiweiWu-545/Scientific-Svg-Redraw) | `scientific-svg-redraw` | Editable reconstruction of approved artwork |
 | Codex host | `imagegen` | Initial graphical abstract and visual corrections |
 
-K-Dense and Nature Skills go under `~/.codex/rpp-v3-dependencies/`. SVG Redraw goes under `~/.codex/skills/scientific-svg-redraw/`. Download consent covers the selected repositories only. Review third-party instructions and scripts before use.
+K-Dense and Nature Skills go under `~/.codex/rpp-v3-dependencies/`. Download consent covers the selected repositories only. Review third-party instructions and scripts before use.
 
 <a name="manuscript-and-figure-production"></a>
 
@@ -296,18 +321,18 @@ A complete package includes editable manuscript sources, PDFs, figures, reproduc
 
 ## ✅ Validation
 
-**276 offline tests passed** in the review build. The suite covers workflow state, review decisions, numerical checks, reproduction, installer consent and release integrity. The test count is a snapshot. It does not measure scientific accuracy or confirm live agent execution.
+**279 offline tests passed** in the review build. The suite covers workflow state, review decisions, numerical checks, reproduction, installer consent and release integrity. The test count is a snapshot. It does not measure scientific accuracy or confirm live agent execution.
 
-To run the tests on macOS or Linux, use an isolated environment outside the source tree. Installing the three test dependencies may require network access.
+To run the tests on macOS or Linux, use an isolated environment outside the source tree. Installing the test dependencies may require network access.
 
 ```sh
 python3 -m venv ../quest2paper-test-env
 . ../quest2paper-test-env/bin/activate
-python -m pip install "pytest>=8,<10" "PyYAML>=6,<7" "pypdf>=5,<8"
+python -m pip install -r requirements-test.txt
 python -B -m pytest -q
 ```
 
-The default suite tests both included skills and uses temporary fixtures for external skills. To check discovery with real companions installed, run `python -B -m pytest -q --installed-skills`. Neither mode launches a paper run.
+The default suite tests all three included skills and uses temporary fixtures for external skills. To check discovery with real companions installed, run `python -B -m pytest -q --installed-skills`. Neither mode launches a paper run.
 
 ### 🧪 Try three offline demonstrations
 
@@ -330,9 +355,9 @@ Expect **3 passed**. Each test passes when the pipeline catches a problem. The f
 
 | Study | Proposed task | What independent reviewers would check |
 |---|---|---|
-| Theoretical mathematics | Test a finite graph conjecture with a known counterexample held back from the agents | Is the counterexample valid? Does the manuscript distinguish exhaustive search over small graphs from a general proof? |
-| Computational science | Solve a heat equation with a known analytical solution and rebuild its error plot | Does the solver converge at the expected rate? Can a reviewer regenerate the figure from the extracted archive? |
-| Empirical research | Estimate the association between tree canopy and urban heat using public records, holding out neighborhoods | Are geographic splits independent? Do uncertainty estimates and causal language match the study design? |
+| Graph theory | Derive the limit of electrode graph averaging and test disconnected and periodic cases | Can a reviewer reproduce the proof and identify which assumptions each counterexample breaks? |
+| Machine learning | Compare a pretrained encoder with a matched model trained from scratch across sites | Does pretraining include any test participants? Are compute budgets and tuning opportunities matched? |
+| EEG decoding | Compare a temporal CNN and a spatial-filter baseline on held-out participants | Are folds independent, preprocessing fitted inside folds and intervals computed across people? |
 
 For each study, publish the original prompt, permitted inputs, code, environment, manuscript or blocker report, review history and reproduction instructions. Freeze the evaluation criteria before running the study. Compare with a single-agent baseline under the same model, materials, tools and budget. Repeat each condition and include every attempt.
 
@@ -366,4 +391,6 @@ The four workflow illustrations were adapted from slides 5–8 of the original p
 
 ## 🔒 Sharing and license
 
-This is a private review copy. A distribution license has not been selected. Confirm reuse rights for code, prompts and artwork before public release. Keep author profiles, credentials, unpublished data and run directories outside this repository. Inspect generated files and metadata separately. External submission requires explicit authorization.
+Quest2Paper is in private review. Original software, documentation and skill instructions are licensed under [Apache 2.0](LICENSE). See [NOTICE](NOTICE), [third-party terms and artwork exclusions](docs/THIRD_PARTY_LICENSES.md) and [credits](docs/CREDITS.md). Confirm illustration rights before public release. Keep private data and run directories outside the source tree.
+
+[How to contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Citation](CITATION.cff) · [Changes](CHANGELOG.md)

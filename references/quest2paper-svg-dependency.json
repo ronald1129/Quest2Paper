@@ -1,0 +1,10 @@
+{
+  "name": "quest2paper-svg",
+  "source": "Quest2Paper sanitized distribution",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "62e9aaf8fac79ce0544d27d4b04e42ff84067064b216d5b5ab4d4e4c385313fd"
+    }
+  ]
+}

@@ -13,7 +13,7 @@ def fresh(monkeypatch, tmp_path):
 
 @pytest.mark.parametrize("interactive,answers,expected", [
     (False, "yes\nyes\nyes\n", []), (True, "\nno\n", []),
-    (True, "yes\nno\ny\n", ["k-dense","redraw"])])
+    (True, "yes\ny\n", ["k-dense","nature"])])
 def test_consent(fresh, monkeypatch, interactive, answers, expected):
     stream = io.StringIO(answers)
     stream.isatty = lambda: interactive

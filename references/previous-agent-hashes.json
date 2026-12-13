@@ -69,5 +69,14 @@
   "rpp_statistics.toml": [
     "4f3ed2920d29a20b156a4f21ad7b4b9c36c39223b071660b2ce3cc8afb2aa206",
     "742b67026ebdd7162b2ad0411fdb6fa150d810612eb908f7c8f4f4752980e1b2"
+  ],
+  "rpp_v3_coordinator.toml": [
+    "5a1565770f6b0e0c62f28b77bd8dcac594cbfeed526becc5c8fdfdb5973cf29b"
+  ],
+  "rpp_v3_final_auditor.toml": [
+    "356e6270537f3c6738c28f86110d96c0f08e2f2bc595e7b3650cb373b523c839"
+  ],
+  "rpp_v3_editable_figure.toml": [
+    "d1e74aa7a58e38bbed240ceedd89b36ea6771fa823c0727291681e7be7cd2980"
   ]
 }

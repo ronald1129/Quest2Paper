@@ -17,7 +17,6 @@ Setup asks before fetching each repository. It fetches a shallow Git snapshot at
 | Nature Skills | `nature-citation` | Connects manuscript claims with supporting sources |
 | Nature Skills | `nature-figure` | Guides the layout and presentation of evidence |
 | Nature Skills | `nature-writing` | Guides argument structure and scientific prose |
-| [Scientific SVG Redraw by ShiweiWu-545](https://github.com/ShiweiWu-545/Scientific-Svg-Redraw/tree/ae2a9e8b582deada4206fab254810be1070bad1d) | `scientific-svg-redraw` | Reconstructs reviewed artwork with editable text, paths and shapes |
 
 K-Dense provides [citation instructions](https://github.com/K-Dense-AI/scientific-agent-skills/blob/49c6e97775eaa18ba791bebe23162a70ae601c18/CITATION.cff) and an MIT license. The original development copy used an adaptation credited to [Mubuky/nature-skills](https://github.com/Mubuky/nature-skills) in its documentation. Its recorded derivative revision could not be verified publicly. This edition selects the documented upstream Apache-2.0 snapshot instead. Guidance may differ. Nature Skills is a community project. No journal affiliation or endorsement is implied.
 
@@ -29,13 +28,16 @@ K-Dense provides [citation instructions](https://github.com/K-Dense-AI/scientifi
 | Native `imagegen` | Produces the graphical abstract after manuscript approval. Requires host access. |
 | `humanize-scientific-writing` | The [included editing skill](../skills/humanize-scientific-writing/README.md) adapts guidance from [Peter Yang’s no-ai-slop](https://github.com/petergyang/no-ai-slop). The pipeline requires a change audit and independent semantic review. The [MIT notice](../skills/humanize-scientific-writing/references/no-ai-slop-source/LICENSE), [Kobak and González-Márquez notice](../skills/humanize-scientific-writing/references/source/LICENSE_kobak_data.txt) and [Matsui notice](../skills/humanize-scientific-writing/references/source/LICENSE_matsui_data.txt) accompany the source material. |
 | `ai-figure-design` | [Included design skill](../skills/ai-figure-design/README.md) inspired by [PaperBanana](https://github.com/dwzhu-pku/PaperBanana). Selected explicitly. Reference datasets and published artwork are excluded. |
+| [Quest2Paper SVG](../skills/quest2paper-svg/SKILL.md) | Bundled instructions for reconstructing approved artwork, preserving source evidence and inspecting the output. |
 
 ## Earlier resources and related work
+
+Earlier versions used [Scientific SVG Redraw by ShiweiWu-545](https://github.com/ShiweiWu-545/Scientific-Svg-Redraw). This edition excludes its files and installer. See [license notes](THIRD_PARTY_LICENSES.md).
 
 The original development library included [SciFig](https://github.com/lilingm963/scifig-ai-scientific-figure-skill) and additional K-Dense and Nature skills, including hypothesis generation. They are outside the default selection in this edition. The original project presentation also discussed [AI Scientist](https://github.com/SakanaAI/AI-Scientist), [AI Scientist v2](https://github.com/SakanaAI/AI-Scientist-v2), [Lean](https://github.com/leanprover/lean4) and [vLLM](https://github.com/vllm-project/vllm). These are background references, not installation requirements.
 
 ## Python tools and artwork
 
-[Package requirements](../requirements.txt) cover configuration (PyYAML), numerical and statistical work (NumPy, SciPy, pandas, scikit-learn, statsmodels, SymPy), plots and images (Matplotlib, Pillow), documents and vector rendering (ReportLab, svglib, PyMuPDF, pypdf, python-docx). pytest runs the offline checks. Typesetting also requires a compatible TeX environment.
+[Package requirements](../requirements.txt) cover configuration (PyYAML), numerical and statistical work (NumPy, SciPy, pandas, scikit-learn, statsmodels, SymPy), plots and images (Matplotlib, Pillow), documents and vector rendering (ReportLab, svglib, pypdfium2, pypdf, python-docx). pytest runs the offline checks. Typesetting also requires a compatible TeX environment.
 
-Figures 1–4 adapt the workflow illustrations from slides 5–8 of the original project presentation for Quest2Paper. They document the design at that time. The second figure mentions the earlier bundled library. This edition includes the two project skills above and excludes external skill collections. Confirm illustration reuse rights before public distribution.
+Figures 1–4 adapt the workflow illustrations from slides 5–8 of the original project presentation for Quest2Paper. They document the design at that time. The second figure mentions the earlier bundled library. This edition includes the three project skills above and excludes external skill collections. Confirm illustration reuse rights before public distribution.

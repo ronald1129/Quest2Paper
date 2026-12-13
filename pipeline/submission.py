@@ -11,7 +11,7 @@ REQUIRED = {"main_figures": 6, "supplementary_figures": 5,
             "visual_abstract": True, "supplement_required": True}
 SKILLS = {"final_humanization": "humanize-scientific-writing",
           "visual_abstract_concept": "ai-figure-design",
-          "visual_abstract": "scientific-svg-redraw"}
+          "visual_abstract": "quest2paper-svg"}
 
 
 def new_options(value=None):

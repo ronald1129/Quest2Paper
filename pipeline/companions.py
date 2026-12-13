@@ -13,22 +13,17 @@ SOURCES = {
                 ("literature-review", "experimental-design", "statistical-analysis", "sympy", "scientific-writing")),
     "nature": ("Yuan1z0825/nature-skills", "fac88c419fa0ad642014609e3084f52629cfee52",
                ("nature-academic-search", "nature-writing", "nature-citation", "nature-figure")),
-    "redraw": ("ShiweiWu-545/Scientific-Svg-Redraw", "ae2a9e8b582deada4206fab254810be1070bad1d",
-               ("scientific-svg-redraw",)),
 }
 
 
 def destination(key):
-    if key == "redraw":
-        return Path.home()/".codex/skills/scientific-svg-redraw"
     return Path.home()/".codex/rpp-v3-dependencies"/key
 
 
 def locate(key, name):
     base = Path.home()/".codex/skills"
     candidates = [base/name/"SKILL.md"]
-    if key != "redraw":
-        candidates.extend([base/key/"skills"/name/"SKILL.md",
+    candidates.extend([base/key/"skills"/name/"SKILL.md",
                            destination(key)/"skills"/name/"SKILL.md"])
     return next((p for p in candidates if p.is_file()), candidates[0])
 
@@ -46,7 +41,7 @@ def describe(stream):
         print("  Destination", destination(key).relative_to(Path.home()), file=stream)
     if not pending:
         print("All public companion skill files are present.", file=stream)
-    print("Included with Quest2Paper: humanize-scientific-writing and ai-figure-design. Run scripts/doctor.py to verify them.", file=stream)
+    print("Included with Quest2Paper: humanize-scientific-writing, ai-figure-design and quest2paper-svg. Run scripts/doctor.py to verify them.", file=stream)
     return pending
 
 
@@ -88,7 +83,7 @@ def install(key):
             meta, raw = entry.split(b"\t", 1)
             mode, kind, oid = meta.split()
             name = raw.decode()
-            if key != "redraw" and name not in {"LICENSE", "LICENSE.md", "NOTICE", "CITATION.cff"} and not any(
+            if name not in {"LICENSE", "LICENSE.md", "NOTICE", "CITATION.cff"} and not any(
                     name.startswith("skills/"+n+"/") for n in names):
                 continue
             if kind != b"blob" or mode not in {b"100644", b"100755"}:
@@ -99,14 +94,7 @@ def install(key):
             with file.open("xb") as out:
                 out.write(data)
             hashes[name] = hashlib.sha256(data).hexdigest()
-        if key == "redraw":
-            info = json.loads((ROOT/"references/redraw-source-comparison.json").read_text())
-            expected = {f["path"]: f["commit_sha256"] for f in info["files"]}
-            if any(hashes.get(k) != v for k, v in expected.items()):
-                raise ValueError("Redraw checksums differ from reviewed source")
-            with (staged/"REVIEWED_SOURCE.json").open("x") as f:
-                json.dump({"commit": revision, "files": [{"path": k, "sha256": v} for k,v in expected.items()]}, f)
-        elif any("skills/"+n+"/SKILL.md" not in hashes for n in names):
+        if any("skills/"+n+"/SKILL.md" not in hashes for n in names):
             raise ValueError("Missing selected skill")
         with (staged/"RPP_SOURCE.json").open("x") as f:
             json.dump({"source":repo,"revision":revision,"files":hashes}, f, indent=2)
